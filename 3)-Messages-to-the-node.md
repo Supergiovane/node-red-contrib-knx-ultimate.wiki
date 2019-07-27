@@ -21,10 +21,13 @@ The Node Device accepts flow's input and transmits flow's output. Below, an expl
 > Overrides or sets the <b>Datapoint</b> option. (Datapoints can be sent as 9 , "9" , "9.001" or "DPT9.001")
 
 
+This is an example. All the properties (except the Payload) are optional.
+
 ```js
 return ({
       payload: true,
       knx: {
-        destination: "0/0/1"}
+        destination: "0/0/1",
+        dpt: "1.001"}
     });
 ```
