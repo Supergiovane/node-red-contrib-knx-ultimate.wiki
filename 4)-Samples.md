@@ -1,12 +1,20 @@
 # Samples
 
-## Assuming you send a message from a function node, to the knx-ultimate
+### Assuming you send a message from a **function node**, to a knx-ultimate node with Group Address and Datapoint properties set.
 
-**Turn on/off to a Lamp
+**Turn on/off a Lamp**
 ```js
 return {payload:true}
 ```
 ```js
 return {payload:false}
 ```
+
+**Read Lamp Status**
+```js
+return ({
+      readstatus: true,
+    });
+```
+> You'll expect a "response" from the KNX bus, that you can read using a knx-ultimate node set to react to "response" messages. [[link to Google!](http://google.com)](1)-Node-Setting)
 
