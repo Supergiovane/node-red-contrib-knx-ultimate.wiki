@@ -2,11 +2,11 @@ Node's settings is divided in 3 parts: common settings, input settings (Node use
 
 ### COMMON SETTINGS
 
-`Gateway`
-
-Selected KNX gateway.
+`Gateway`: Selected KNX gateway.
 
 <dt>Group Address (topic)
+***
+
 <span class="property-type">Example 0/0/1</span>
 </dt>
 <dd> KNX Group address to read/write to. It's not mandatory if you import the ETS csv file and select <i>Listen to all Group Addresses (using ETS file)</i>. Please note that the Group Address will then transmitted to the flow as <code>msg.topic</code>. It can be overridden by <code>msg.knx.destination</code>.</dd>
