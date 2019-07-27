@@ -24,7 +24,7 @@ The Node Device accepts flow's input and transmits flow's output. Below, an expl
 This is an example. All the properties (except the Payload) are optional.
 
 ```js
-return ({
+node.send ({
       payload: true,
       knx: {
         destination: "0/0/1",
