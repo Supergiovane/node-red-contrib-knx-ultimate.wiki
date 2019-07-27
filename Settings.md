@@ -1,9 +1,9 @@
 Node's settings is divided in 3 parts: common settings, input settings (Node used as input device) and output settings (Node used as output device).
-<p>
-<h3>COMMON SETTINGS</h3>
-<dl class="message-properties">
-<dt>Gateway</dt>
-<dd> Selected KNX gateway. </dd>
+
+#COMMON SETTINGS
+
+#Gateway
+Selected KNX gateway.
 
 <dt>Group Address (topic)
 <span class="property-type">Example 0/0/1</span>
