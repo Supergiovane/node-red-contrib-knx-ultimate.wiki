@@ -12,3 +12,5 @@ Node's settings is divided in 3 parts: common settings, input settings (Node use
 * **Datapoint**: KNX datapoint type (DPT). It's not mandatory if you import the ETS csv file and select <i>Listen to all Group Addresses (using ETS file)</i>. It can be overridden by <code>msg.knx.dpt</code>.</dd>
 
 * **Listen to all Group Addresses (using ETS file)**: The node will react to all group addresses when used as INPUT, and will notify a message containing a payload correctly decoded using the datapoints specified in the ETS csv file. When used as OUTPUT, it automatically decodes the payload using the right datapoint specified in the ETS csv file.
+
+* **Name**: Node's name.
