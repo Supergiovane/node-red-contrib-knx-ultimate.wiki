@@ -2,7 +2,7 @@ Node's settings is divided in 3 parts: common settings, input settings (Node use
 
 # COMMON SETTINGS
 
-## Gateway
+** Gateway
 Selected KNX gateway.
 
 <dt>Group Address (topic)
