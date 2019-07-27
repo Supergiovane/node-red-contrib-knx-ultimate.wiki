@@ -1,5 +1,7 @@
 Node's settings is divided in 3 parts: common settings, input settings (Node used as input device) and output settings (Node used as output device).
 
+<img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/simple2.png" width="50%"><br/>
+
 ### COMMON SETTINGS
 
 * **Gateway**: Selected KNX gateway.
