@@ -7,7 +7,7 @@ I'ts important that the group address, doesn't belong to any real KNX device in 
 
 **Diagram**
 
-<img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/virtualdevice/01.png" width="50%"><br/>
+<img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/virtualdevice/01.png" width="90%"><br/>
 
 
 
