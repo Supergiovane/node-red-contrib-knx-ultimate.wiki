@@ -1,56 +1,197 @@
 # Samples
 
-A Virtual device node is a knx-ultimate node acting as a real KNX device. 
-It can react to a read requests from bus and respond with the current node's status. It's very powerful. Let's see how to implement it.
+A Virtual device node is a knx-ultimate node acting as a real KNX device. <br/>
+It can react to a read requests from bus and respond with the current node's status. It's very powerful. Let's see how to implement it.<br/>
+I'ts important that the group address, doesn't belong to any real KNX device in your installation, otherwise you may interfere with that.<br/>
 
 
-**Set KNX bus Date**
+**Diagram**
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/virtualdevice/01.png" width="50%"><br/>
 
-> Set the datapoint of the 'Date' device to 11.001
+
+
+
+**Copy this code and paste it into your flow**
+
+> For each node, you can see the configuration by double clicking on it.
 ```js
-return {payload:new Date()}
-```
-
-**Set KNX bus Time**
-
-> Set the datapoint of the 'Time' device to 10.001
-```js
-return {payload:new Date()}
-```
-
-
-
-
-**Sample ETS csv file to paste into your config for testing pourposes**
-
-> Copy/Paste this into your configuration node.
-```js
-"Group name"	"Address"	"Central"	"Unfiltered"	"Description"	"DatapointType"	"Security"
-"Attuatori luci"	"0/-/-"	""	""	"Attuatori luci"	""	"Auto"
-"Luci primo piano"	"0/0/-"	""	""	"Luci primo piano"	""	"Auto"
-"Camera da letto luce"	"0/0/1"	""	""	"Camera da letto luce"	"DPST-1-8"	"Auto"
-"Loggia camera da letto"	"0/0/2"	""	""	"Loggia camera da letto"	"DPST-1-1"	"Auto"
-"Camera armadi luce"	"0/0/3"	""	""	"Camera armadi luce"	"DPST-1-1"	"Auto"
-"Bagno grande luce"	"0/0/4"	""	""	"Bagno grande luce"	"DPST-1-1"	"Auto"
-"Loggia bagno grande"	"0/0/5"	""	""	"Loggia bagno grande"	"DPST-1-1"	"Auto"
-"Bagno grande specchio (switch)"	"0/0/6"	""	""	"Bagno grande specchio switch"	"DPST-1-1"	"Auto"
-"Lavanderia luce"	"0/0/7"	""	""	"Lavanderia luce"	"DPST-1-1"	"Auto"
-"Lavanderia specchio (switch)"	"0/0/8"	""	""	"Lavanderia specchio switch"	"DPST-1-1"	"Auto"
-"Studio luce"	"0/0/9"	""	""	"Studio luce"	"DPST-1-1"	"Auto"
-"Soggiorno luce (switch)"	"0/0/10"	""	""	"Soggiorno luce switch"	"DPST-1-1"	"Auto"
-"Soggiorno aplique (switch)"	"0/0/11"	""	""	"Soggiorno aplique switch"	"DPST-1-1"	"Auto"
-"Loggia soggiorno cucina"	"0/0/12"	""	""	"Loggia soggiorno-cucina"	"DPST-1-1"	"Auto"
-"Cucina luce"	"0/0/13"	""	""	"Cucina luce"	"DPT-1"	"Auto"
-"Cucina luce pensili"	"0/0/14"	""	""	"Cucina luce pensili"	"DPT-1"	"Auto"
-"Corridoio luce"	"0/0/15"	""	""	"Corridoio luce"	"DPST-1-1"	"Auto"
-"Scala LED"	"0/0/16"	""	""	"Scala LED"	"DPST-1-1"	"Auto"
-"Soggiorno aplique brighness value"	"0/0/17"	""	""	""	"DPST-5-1"	"Auto"
-"Bagno grande specchio (dim)"	"0/0/18"	""	""	"Bagno grande specchio dim"	"DPST-3-7"	"Auto"
-"Soggiorno luce brighness value"	"0/0/19"	""	""	""	"DPST-5-1"	"Auto"
-"Lavanderia specchio (dim)"	"0/0/20"	""	""	"Lavanderia specchio dim"	"DPST-3-7"	"Auto"
-"Scala LED cambiacolori RGB"	"0/0/21"	""	""	""	"DPST-1-1"	"Auto"
-"Bagno grande specchio brightness value"	"0/0/22"	""	""	""	"DPST-5-1"	"Auto"
-"Soggiorno luce (dim)"	"0/0/23"	""	""	"Soggiorno luce dim"	"DPST-3-7"	"Auto"
+[
+    {
+        "id": "16008ddc.e536aa",
+        "type": "knxUltimate",
+        "z": "a3f1427.39288c",
+        "server": "123ea2c2.4a920d",
+        "topic": "15/0/1",
+        "dpt": "1.001",
+        "initialread": false,
+        "notifyreadrequest": false,
+        "notifyresponse": true,
+        "notifywrite": false,
+        "notifyreadrequestalsorespondtobus": true,
+        "notifyreadrequestalsorespondtobusdefaultvalueifnotinitialized": "0",
+        "listenallga": false,
+        "name": "Light Status",
+        "outputtype": "write",
+        "outputRBE": false,
+        "inputRBE": false,
+        "x": 430,
+        "y": 240,
+        "wires": [
+            [
+                "77a09b0c.e52c8c"
+            ]
+        ]
+    },
+    {
+        "id": "6534702.5ef911",
+        "type": "inject",
+        "z": "a3f1427.39288c",
+        "name": "",
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "x": 90,
+        "y": 280,
+        "wires": [
+            [
+                "16008ddc.e536aa"
+            ]
+        ]
+    },
+    {
+        "id": "c0770803.2989e8",
+        "type": "inject",
+        "z": "a3f1427.39288c",
+        "name": "",
+        "topic": "",
+        "payload": "false",
+        "payloadType": "bool",
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "x": 90,
+        "y": 320,
+        "wires": [
+            [
+                "16008ddc.e536aa"
+            ]
+        ]
+    },
+    {
+        "id": "77a09b0c.e52c8c",
+        "type": "debug",
+        "z": "a3f1427.39288c",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": true,
+        "complete": "true",
+        "targetType": "full",
+        "x": 570,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "9fa2b51.051e348",
+        "type": "knxUltimate",
+        "z": "a3f1427.39288c",
+        "server": "123ea2c2.4a920d",
+        "topic": "15/0/1",
+        "dpt": "1.001",
+        "initialread": false,
+        "notifyreadrequest": true,
+        "notifyresponse": true,
+        "notifywrite": true,
+        "notifyreadrequestalsorespondtobus": true,
+        "notifyreadrequestalsorespondtobusdefaultvalueifnotinitialized": "0",
+        "listenallga": false,
+        "name": "Light Status",
+        "outputtype": "write",
+        "outputRBE": false,
+        "inputRBE": false,
+        "x": 90,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6026b0c2.01986",
+        "type": "comment",
+        "z": "a3f1427.39288c",
+        "name": "This is the Virtual device node. The Group Address must not belong to any real KNX device.",
+        "info": "",
+        "x": 340,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "d534985d.c8889",
+        "type": "function",
+        "z": "a3f1427.39288c",
+        "name": "Read",
+        "func": "return {readstatus:true};",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 210,
+        "y": 240,
+        "wires": [
+            [
+                "16008ddc.e536aa"
+            ]
+        ]
+    },
+    {
+        "id": "5d348222.98124c",
+        "type": "inject",
+        "z": "a3f1427.39288c",
+        "name": "Read",
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "x": 90,
+        "y": 240,
+        "wires": [
+            [
+                "d534985d.c8889"
+            ]
+        ]
+    },
+    {
+        "id": "7b3ea20f.7a5d9c",
+        "type": "comment",
+        "z": "a3f1427.39288c",
+        "name": "Simulate the read request and the setting of the node's status",
+        "info": "",
+        "x": 240,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "123ea2c2.4a920d",
+        "type": "knxUltimate-config",
+        "z": "",
+        "host": "224.0.23.12",
+        "port": "3671",
+        "physAddr": "15.15.22",
+        "suppressACKRequest": false,
+        "csv": "\"Group name\"\t\"Address\"\t\"Central\"\t\"Unfiltered\"\t\"Description\"\t\"DatapointType\"\t\"Security\"\n\"Attuatori luci\"\t\"0/-/-\"\t\"\"\t\"\"\t\"Attuatori luci\"\t\"\"\t\"Auto\"\n\"Luci primo piano\"\t\"0/0/-\"\t\"\"\t\"\"\t\"Luci primo piano\"\t\"\"\t\"Auto\"\n\"Camera da letto luce\"\t\"0/0/1\"\t\"\"\t\"\"\t\"Camera da letto luce\"\t\"DPST-1-8\"\t\"Auto\"\n\"Loggia camera da letto\"\t\"0/0/2\"\t\"\"\t\"\"\t\"Loggia camera da letto\"\t\"DPST-1-1\"\t\"Auto\"\n\"Camera armadi luce\"\t\"0/0/3\"\t\"\"\t\"\"\t\"Camera armadi luce\"\t\"DPST-1-1\"\t\"Auto\"\n\"Bagno grande luce\"\t\"0/0/4\"\t\"\"\t\"\"\t\"Bagno grande luce\"\t\"DPST-1-1\"\t\"Auto\"\n\"Loggia bagno grande\"\t\"0/0/5\"\t\"\"\t\"\"\t\"Loggia bagno grande\"\t\"DPST-1-1\"\t\"Auto\"",
+        "KNXEthInterface": "Auto",
+        "KNXEthInterfaceManuallyInput": "",
+        "statusDisplayLastUpdate": true,
+        "statusDisplayDeviceNameWhenALL": true,
+        "statusDisplayDataPoint": false
+    }
+]
 ```
