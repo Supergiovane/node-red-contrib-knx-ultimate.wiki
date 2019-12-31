@@ -40,29 +40,6 @@ return ({
     });
 ```
 
-**Read all Group Addresses Statuses**
-```js
-return ({readstatus: true});
-```
-
-**Set KNX bus Date**
-
-<img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/datetime.png" width="50%"><br/>
-
-> Set the datapoint of the 'Date' device to 11.001
-```js
-return {payload:new Date()}
-```
-
-**Set KNX bus Time**
-
-> Set the datapoint of the 'Time' device to 10.001
-```js
-return {payload:new Date()}
-```
-
-
-
 
 **Sample ETS csv file to paste into your config for testing pourposes**
 
