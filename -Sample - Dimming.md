@@ -5,6 +5,7 @@ Assuming you send a message from a **function node**, to a knx-ultimate node wit
 ## RELATIVE DIMMING
 To DIM a lamp or other devices, such as blind for example, you need to pass the direction of the dimming (increase/decrease) and the value of the dimming (the realative %)<br/>
 Create a knx-ultimate node with the Group Address to be dimmed, with the Datapooint set to 3.007.<br/>
+Please note that you need to uncheck **"Send payload to BUS only if changed (RBE filter)"** in the "OUTPUT (send datagram to the KNX BUS)" section of the knx-ultimate config advanced options.
 Then add a function node, and paste this code<br/>
 
 **Increase the light/open blind**
