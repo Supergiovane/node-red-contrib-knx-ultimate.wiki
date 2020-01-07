@@ -5,16 +5,16 @@
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/datetime.png" width="50%"><br/>
 
 > Set the datapoint of the 'Date' device to 11.001
-```js
+<code>
 return {payload:new Date()}
-```
+</code>
 
 **Set KNX bus Time**
 
 > Set the datapoint of the 'Time' device to 10.001
-```js
+<code>
 return {payload:new Date()}
-```
+</code>
 
 
 
@@ -22,7 +22,7 @@ return {payload:new Date()}
 **Sample ETS csv file to paste into your config for testing pourposes**
 
 > Copy/Paste this into your configuration node.
-```js
+<code>
 "Group name"	"Address"	"Central"	"Unfiltered"	"Description"	"DatapointType"	"Security"
 "Attuatori luci"	"0/-/-"	""	""	"Attuatori luci"	""	"Auto"
 "Luci primo piano"	"0/0/-"	""	""	"Luci primo piano"	""	"Auto"
@@ -49,4 +49,4 @@ return {payload:new Date()}
 "Scala LED cambiacolori RGB"	"0/0/21"	""	""	""	"DPST-1-1"	"Auto"
 "Bagno grande specchio brightness value"	"0/0/22"	""	""	""	"DPST-5-1"	"Auto"
 "Soggiorno luce (dim)"	"0/0/23"	""	""	"Soggiorno luce dim"	"DPST-3-7"	"Auto"
-```
+</code>

@@ -15,7 +15,7 @@ I'ts important that the group address, doesn't belong to any real KNX device in 
 **Copy this code and paste it into your flow**
 
 > For each node, you can see the configuration by double clicking on it.
-```js
+<code>
 [
     {
         "id": "16008ddc.e536aa",
@@ -194,4 +194,4 @@ I'ts important that the group address, doesn't belong to any real KNX device in 
         "statusDisplayDataPoint": false
     }
 ]
-```
+</code>
