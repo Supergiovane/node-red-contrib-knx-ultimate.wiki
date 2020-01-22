@@ -6,14 +6,14 @@
 
 > Set the datapoint of the 'Date' device to 11.001
 ```javascript
-return {payload:new Date()}
+return {payload:new Date().toString()};
 ```
 
 **Set KNX bus Time**
 
 > Set the datapoint of the 'Time' device to 10.001
 ```javascript
-return {payload:new Date()}
+return {payload:new Date().toString()};
 ```
 
 
