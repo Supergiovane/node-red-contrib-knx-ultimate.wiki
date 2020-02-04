@@ -1,10 +1,10 @@
-# Change the KNX/IP Settings on the fly using setGatewayConfig
+# Change the KNX/IP Settings on the fly using setGatewayConfig of the WatchDog Node
 
-## PROGRAMMATICALLY CHANGE THE KNX/IP INTERFACE OR ROUTER PARAMETER ON THE FLY
 With **msg.setGatewayConfig**, you can change the IP, Port, Physical Address and so on of your KNX/IP Interface or Router, previously set in the Config-Node<br/>
 The Config-Node will change the settings and reconnect with new parameters.<br/>
 Be careful, if you restart node-red, the new settings are reverted to the settings specified in the Config-Node.<br/>
-ALL parameters are OPTIONAL <br>
+ALL parameters are OPTIONAL <br/>
+Please use the **WatchDog** node for that.<br/>
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/setGatewayConfig.png" width="90%"><br/>
 
