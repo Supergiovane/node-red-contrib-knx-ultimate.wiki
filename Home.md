@@ -30,6 +30,10 @@ On the navigation bar, you can select the wiki page of your interest.
 
 * **SUPPRESS ACK REQUEST** >This option help compatibility with very old IP Interfaces, like the Siemens SWG1 148-1AB22 IP Interface firmware.
 
+* **WATCHDOG NODE FOR KNX CONNECTION BACKUP AND NOTIFICATION** >You can check the healty of your KNX Bus connection and switch over to anoter KNX/IP Router if the primary fails.
+
+* **PROGRAMMATICALLY CHANGE THE KNX/IP INTERFACE/ROUTER CONFIG** >Programmatically change the IP, Port etc... of the KNX/IP Interface or router, via msg.
+
 * **VERY GRANULAR OPTIONS** >The node is very simple to use "out of the box", but you can plasmate it to achieve any goal you want.
 
 * **ACTIVE DEVELOPED** >I personally use my node at home, so i put a lot of effort to develop it and i respond to your "github issues" very quickly.
