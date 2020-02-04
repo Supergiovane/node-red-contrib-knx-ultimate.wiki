@@ -6,7 +6,7 @@ Be careful, if you restart node-red, the new settings are reverted to the settin
 ALL parameters are OPTIONAL <br/>
 Please use the **WatchDog** node for that.<br/>
 
-<img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/setGatewayConfig.png" width="90%"><br/>
+<img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/setGatewayConfig_WatchDog.png" width="90%"><br/>
 
 ```javascript
 // IP: IP of your KNX/IP Router or Interface
