@@ -8,13 +8,14 @@ ALL parameters are OPTIONAL <br>
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/setGatewayConfig.png" width="90%"><br/>
 
-<code>
+```javascript
 // IP: IP of your KNX/IP Router or Interface
 // Port: Port of your KNX/IP Router or Interface
 // PhysicalAddress: Physical address your KNX/IP Router or Interface (this is not a Group Address, this is a physical address indicating the physical device in your KNX installation)
 // BindToEthernetInterface: If you've set the config node to bind to one of your local Ethernet cards, you can reset it to "Auto" select the ethernet interface.
 msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindToEthernetInterface:"Auto"};
-</code>
+return msg;
+```
 
 **Copy this code and paste it into your flow**
 
