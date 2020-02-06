@@ -1,46 +1,5 @@
 [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki)
 * [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md)
-<details><summary>KNX-Ultimate</summary>
-<code>[Gateway configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration)
-</code>
-</details>
-* Examples
-  * [Air Purifier](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-AirPurifier)
-  * [Air Quality Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Air-Quality-Sensor)
-   * [Battery Service](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/BatteryService)
-   * Camera Control
-   * [Camera RTP Stream Management](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/CameraRTPStreamManagement)
-   * [Carbon Dioxide Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Dioxide-Sensor)
-   * [Carbon Monoxide Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Monoxide)
-   * [Contact Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/ContactSensor)
-   * [Door](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Door)
-   * [Doorbell](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Doorbell)
-   * [Fan V2](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Fan-V2)
-   * [Garage door](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Garage-Door)
-   * [Humidity Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/HumiditySensor)
-   * [Leak Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/LeakSensor)
-   * [Light Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/LightSensor)
-   * [Light Bulb / Dimmer](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Bulb-Dimmer)
-   * Lock Management
-   * [Lock Mechanism](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/LockMechanism)
-   * [Microphone](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Microphone)
-   * [Motion Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/MotionSensor)
-   * [Occupancy detector](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Occupancy-Sensor)
-   * [Outlet](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Outlet)
-   * Relay
-   * [Security System](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Security-System)
-   * [Speaker](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Speaker)
-   * [Stateless Programmable Switch](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Stateless-Programmable-Switch)
-   * Stateful Programmable Switch
-   * [Smoke Detector](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/SmokeSensor)
-   * [Switch](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Switch)
-   * [Temperature Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Temperature-Sensor)
-   * [Thermostat](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Thermostat)
-   * Time Information
-   * [Valve](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Valve)
-   * [Washing Machine Monitor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Washing-Machine-Monitor)
-   * [Window](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Window)
-   * [Window Covering](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Window-Covering)
-* [Services](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Services)
-* [Characteristics](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Characteristics)
-* [Credits](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Credits)
+* KNX-Ultimate
+  * [Gateway configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration)
+  * [Node configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/2.-Node-Configuration)
