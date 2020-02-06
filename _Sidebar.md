@@ -1,7 +1,8 @@
 [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki)
 * [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md)
 <details><summary>KNX-Ultimate</summary>
-* [Gateway configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration)
+<code>[Gateway configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration)
+</code>
 </details>
 * Examples
   * [Air Purifier](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-AirPurifier)
