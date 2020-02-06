@@ -1,11 +1,11 @@
 [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki)
 * [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md)
 * KNX-Ultimate
-  * [Gateway configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration)
+ * [Gateway configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration)
 
 * Examples
-   * [Air Purifier](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-AirPurifier)
-   * [Air Quality Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Air-Quality-Sensor)
+  * [Air Purifier](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-AirPurifier)
+  * [Air Quality Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Air-Quality-Sensor)
    * [Battery Service](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/BatteryService)
    * Camera Control
    * [Camera RTP Stream Management](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/CameraRTPStreamManagement)
