@@ -7,6 +7,7 @@ The Config-Node will change the settings and reconnect with new parameters.<br/>
 Be careful, if you restart node-red, the new settings are reverted to the settings specified in the Config-Node.<br/>
 ALL parameters are OPTIONAL <br/>
 Please use the **WatchDog** node for that.<br/>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog" target="_blank">Here, instead</a>, you can learn how to start/stop the Watchdog and how to react to Watchdog messages with useful ideas.<br/>
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/setGatewayConfig_WatchDog.png" width="90%"><br/>
 

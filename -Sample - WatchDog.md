@@ -3,7 +3,9 @@
 ## Email Notification if the BUS connection is broken and useful samples
 
 You can enjoy using wht WatchDog by notify you if a KNX Bus error occurs. You can start/stop the watchdog manually, or you can switch to a backup KNX/IP Router in case the main fails.<br/>
-Please read the WatchDog related Wiki (points 7, 8, and 9 on the right wiki navigation's panel).
+Please read the WatchDog related Wiki (points 7, 8, and 9 on the right wiki navigation's panel).<br/>
+In this sandbox example, you can learn how to manually start/stop the watchdog, how to manually change the knx-ultimate gateway configuration and how to send, for example, an email in case of KNX connection problem and how to, for example, change the KNX Gateway configuration to a backup Gateway.<br/>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Change-KNX-IP-config-parameters-on-the-fly" target="_blank">Here, instead</a>, you can learn how to automatic set the  KNX Gateway configuration as soon as node-red starts.<br/>
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/setGatewayConfig_WatchDog2.png" width="90%"><br/>
 
