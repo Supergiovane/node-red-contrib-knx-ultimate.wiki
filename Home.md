@@ -7,7 +7,7 @@ On the navigation bar, you can select the wiki page of your interest.
 
 ## Highlights
 
-<details><summary>Stand alone or with ETS exported file</summary>
+<details><summary>Stand alone or with ETS exported file in either CSV or ESF format (ETS Inside friendly)</summary>
 
 You can set you own group address, datapoint and device name, or you can import the ETS Group Address list and have datapoint and device name auto populated while typing in the group address.
 
