@@ -22,7 +22,7 @@
 * **SCENE CONTROLLER**
   * [Scene node CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration)
   * [Message from Node]()
-  * [Message to the Node]()
+  * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-MSG-to-the-node)
   * *SAMPLES*
     * [Sample Scene Controller]()
 * **WATCHDOG**
