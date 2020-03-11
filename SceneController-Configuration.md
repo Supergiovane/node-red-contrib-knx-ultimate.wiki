@@ -6,85 +6,44 @@
 
   > Selected KNX gateway.
 
-- **Group Addr.**
+- **Scene Recall**
 
-  > Group Address. Example 0/0/1, KNX Group address to read/write to. It can be overridden by passing an input msg with <code>msg.knx.destination</code>.
+  > Group Address for scene recall. Example 0/0/1. The scene controller will react to telegrams coming from this group address, to start or stop a scene.
 
 - **Datapoint**
 
-  > KNX datapoint type (DPT). It can be overridden by <code>msg.knx.dpt</code>.</dd>
+  > KNX datapoint type (DPT) of the *scene recall* group address.
 
-- **Universal mode (listen to all Group Addresses)**
+- **Scene Save**
 
-  > The node will react to all group addresses. As INPUT, and will notify a message containing a payload correctly decoded using the datapoints specified in the ETS csv file. As OUTPUT, it automatically decodes the payload using the right datapoint specified in the ETS csv file.
-  > **If you haven't imported the ETS csv file**, the node acts as blind receiver/transmitter. In this case, beside the payload, you need to specity the datapoint to be transmitted to the KNX bus. As soon a telegram from the KNX bus arrives, beside RAW datagram, the node will try to automatic decode the datagram and outputs a payload.
+  > Group Address for saving a scene. Example 0/0/2. The scene controller will react to telegrams coming from this group address, by saving all the current values of all devices in the scene, that can be recalled later. Every time you press, or long press a real knx pushbutton in your building, the scene controller will read the values of all devices in the scene and save it in a non volatile storage.
 
-- **Node ame**
+- **Datapoint**
 
-  > Node's name.
+  > KNX datapoint type (DPT) of the *scene save* group address.
+
+- **Node name**
+
+  > Node name, in the format "Recall: device name used to recall the scene / Save: device name for saving the scene". But you can set whatever name you want.
 
 - **Topic**
-  > Node's topic. If empty, _Group Address_ value will be used.
+  > Node's topic.
 
-## ADVANCED OPTIONS
+## SCENE CONFIURATION
 
----
+You need to add devices to the scene, like a standard real scene controller knx device. This is a list, each row represents a device.
 
-### OUTPUT (sends datagram to the KNX bus)
+- **ADD button**
 
-- **Output Type**
+  > Add a row to the list.
 
-  > <code>Write</code>: the node will send the payload to the KNX bus as a 'write' message (standard). <code>Response</code>: the node will send the payload to the KNX bus as a 'response' message (in case you wish to create your own 'response', in response to a read request).
+- **Row's fields**
 
-- **Send payload to KNX bus only if changed (RBE filter)**
+  > First field is the group address, second is the datapoint, third is the default value for this device in the scene (this can be overridden by the *scene save* function)
 
-  > The RBE (Report by Exception) filter, only passes on data if the payload has changed. The node writes to KNX bus only if the received msg.payload differs from the current value. For example, if the kitchen light is on (true) and you send again a msg.payload=true to the node, the value will not be written again to the bus. This is useful to avoid loops.
+- **Remove button**
 
-- **Send a GrpValue read once on connection/reconnect**
-  > On connection/reconnection, the node will send a 'read' request to the group address specified on the <b>Group Address</b> or, if <i>Universal mode (listen to all Group Addresses) (using ETS file)</i> is selected, on all group addresses specified on the ETS csv file.
-
-
-
-### INPUT (listen to datagram from the KNX bus)
-
-- **React only if payload from KNX Bus is changed (RBE filter)**
-
-  > The RBE (Report by Exception) filter, only passes on data on the flow if the KNX Telegram coming from BUS has changed. The node starts a flow only if the received KNX Telegram differs from the current Payload. This is useful to avoid loops.
-
-- **React to event GroupValue write**
-
-  > When checked, received writeRequests will be notified
-
-- **React to event GroupValue response**
-
-  > When checked, received responses will be notified
-
-- **React to event GroupValue read**
-
-  > When checked, received read requests will be notified, this can be used to create your own response with a <i>Output Type</i> set to 'Response'. Messages for received **read** requests have a <code>msg.payload</code> and
-  > <code>msg.knx.rawValue</code> with value <code>null</code>.
-
-- **Auto send node value as response to the KNX Bus**
-  > Only enabled if "Universal mode (listen to all Group Addresses)" is not selected, it works in conjunction with **React to event GroupValue read** . When checked, whenever the node receives a read request from bus, it sends a response to the KNX Bus with the stored payload value. If the value is unknown/not initialized, it sends a default value you've selected in the text box.
-
----
-
-## CUSTOM KNX MESSAGE VALUE FORMATTING
-
-This section allow you to manipulate the value coming from KNX BUS and to output a formatted payload to the flow.</p>
-### NUMERIC VALUES (operations are performed in order)
-
-- **Multiply**
-
-    > Multiply or divide the value.
-
-- **Decimals**
-
-    > Select how many decimals to keep. The value will then be rounded.
-
-- **Negatives**
-
-    > It can be sometime necessary to manipulate the negative values, if these doesn't make sense. For example, if you have a washing machine that is off, and a power meter attached to it, sometime the watt-meter shows a negative value, for example -0,4 Watt. With this option, you can send 0 everytime the value is negative.
+  > Remove a device from the list.
 
 <br/>
 <br/>
