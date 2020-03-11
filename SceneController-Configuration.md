@@ -6,13 +6,13 @@
 
   > Selected KNX gateway.
 
-- **Scene Recall** and **Datapoint**
+- **Scene Recall**, **Datapoint** and **Trigger Value**
 
-  > Group Address for scene recall. Example 0/0/1. The scene controller will react to telegrams coming from this group address, to start or stop a scene. The datapoint is the datapoint type (DPT) of the *scene recall* group address.
+  > Group Address for scene recall. Example 0/0/1. The scene controller will react to telegrams coming from this group address, to recall the scene. The datapoint is the datapoint type (DPT) of the *scene recall* group address. The Trigger Value is the value that must be reveived, to trigger the scene recall.
 
-- **Scene Save** and **Datapoint**
+- **Scene Save**, **Datapoint** and **Trigger Value**
 
-  > Group Address for saving a scene. Example 0/0/2. The scene controller will react to telegrams coming from this group address, by saving all the current values of all devices in the scene, that can be recalled later. Every time you press, or long press a real knx pushbutton in your building, the scene controller will read the values of all devices in the scene and save it in a non volatile storage. The datapoint is the datapoint type (DPT) of the *scene save* group address.
+  > Group Address for saving a scene. Example 0/0/2. The scene controller will react to telegrams coming from this group address, by saving all the current values of all devices in the scene, that can be recalled later. Every time you press, or long press a real knx pushbutton in your building, the scene controller will read the values of all devices in the scene and save it in a non volatile storage. The datapoint is the datapoint type (DPT) of the *scene save* group address. The Trigger Value is the value that must be reveived, to trigger the scene saving.
 
 - **Node name**
 
