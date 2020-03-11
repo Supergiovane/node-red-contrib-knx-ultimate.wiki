@@ -24,7 +24,7 @@
   * [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-MSG-from-the-node)
   * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-MSG-to-the-node)
   * *SAMPLES*
-    * [Sample Scene Controller]()
+    * [Sample Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)
 * **WATCHDOG**
   * [Watchdod CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/7.-WatchDog-Configuration)
   * [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/8.-WatchDog-Messages-from-the-node)
