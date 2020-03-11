@@ -21,7 +21,7 @@
     * [Sample Google Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Google-Assistant)
 * **SCENE CONTROLLER**
   * [Scene node CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration)
-  * [Message from Node]()
+  * [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-MSG-from-the-node)
   * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-MSG-to-the-node)
   * *SAMPLES*
     * [Sample Scene Controller]()
