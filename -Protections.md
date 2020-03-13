@@ -46,7 +46,7 @@ For example, if you link the **output** pin of a node having Group Address 0/1/1
 <br/>
 
 
-# GETING TOTALLY RID OF CIRCULAR REFERENCE PROTECTION
+# GETTING TOTALLY RID OF CIRCULAR REFERENCE PROTECTION
 
 In some cases, it may be useful to disable the circular protection. Use this function node and put it in front of the node giving you circular reference problem.
 
