@@ -44,7 +44,7 @@ For example, if you link the **output** pin of a node having Group Address 0/1/1
 </details>
 
 <br/>
-<br/>
+
 
 # GETING TOTALLY RID OF CIRCULAR REFERENCE PROTECTION
 
@@ -56,7 +56,8 @@ In some cases, it may be useful to disable the circular protection. Use this fun
 
 > Put this function node before the node that give you the circular reference protection issue.
 
-<code>[
+<code>
+[
     {
         "id": "83826587.ff1df8",
         "type": "function",
@@ -68,9 +69,7 @@ In some cases, it may be useful to disable the circular protection. Use this fun
         "x": 570,
         "y": 180,
         "wires": [
-            [
-                "58bd6a1a.e1c04c"
-            ]
+            []
         ]
     }
 ]
