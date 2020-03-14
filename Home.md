@@ -5,11 +5,11 @@ For this to happen, a KNX ETH Router is mandatory and if you're here, you probab
 I hope you enjoy this one, because i've put big effort to do what i really needed, a copy/paste friendly node, with many functions and the possibility to use the ETS csv exported Group Addresses.
 On the navigation bar, you can select the wiki page of your interest.
 
-**Please, select your Language**
+**Please, select your Language (English, Deutsch, Italiano)**
 
-[English](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Overview)
-![Logo](https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/germany.png)[Deutch](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Overview)
-[Italiano](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Overview)
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Overview"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/europe.png"/><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/uk.png"/><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Overview"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Overview"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
 
-
+<!-- https://www.flaticon.com/packs/flags-3 -->
 
