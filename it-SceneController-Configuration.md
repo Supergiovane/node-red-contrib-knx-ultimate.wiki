@@ -1,0 +1,38 @@
+<!-- <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/simple2.png" width="40%"><br/> -->
+
+## IMPOSTAZIONI DEL CONTROLLER SCENE
+
+- **Gateway**
+
+> Gateway KNX selezionato.
+
+- **Richiamo scena**, **Datapoint** e **Valore trigger**
+
+> Indirizzo di gruppo per il richiamo della scena. Esempio 0/0/1. Il controller di scena reagirà ai telegrammi provenienti da questo indirizzo di gruppo, per richiamare la scena. Il datapoint è il tipo di datapoint (DPT) dell'indirizzo di gruppo *Richiamo scena*. Il valore di trigger è il valore che deve essere inviato sul BUS KNX per attivare la scena.
+
+- **Salvataggio scena**, **Datapoint** e **Valore trigger**
+
+> Indirizzo di gruppo per il salvataggio di una scena. Esempio 0/0/2. Il controller di scena reagirà ai telegrammi provenienti da questo indirizzo di gruppo, salvando tutti i valori correnti di tutti i dispositivi nella scena. Ogni volta che si preme un reale pulsante knx, ad esempio di una pulsantiera in soggiorno, il controller di scena leggerà i valori di tutti i dispositivi nella scena e lo salverà in una memoria non volatile. Il datapoint è il tipo di datapoint (DPT) dell'indirizzo di gruppo *Salvataggio scena*. Il valore di trigger è il valore che deve essere inviato sul BUS KNX per salvare la scena.
+
+- **Nome**
+
+> Nome nodo, nel formato "*Richiama:* nome dispositivo utilizzato per richiamare la scena / *Salva:* nome dispositivo per salvare la scena". Ma puoi impostare qualsiasi nome tu voglia.
+
+- **Topic**
+> Topic del nodo.
+
+## CONFIGURARE UNA SCENA
+
+Devi aggiungere dispositivi alla scena, come un normale dispositivo reale di controllo scena. Questo è un elenco, ogni riga rappresenta un dispositivo.
+
+- **Pulsante AGGIUNGI**
+
+> Aggiungi una riga all'elenco.
+
+- **Righe dei dispositivi**
+
+> Il primo campo è l'indirizzo del gruppo, il secondo è il datapoint, il terzo è il valore predefinito per questo dispositivo nella scena (questo valore verrà ignorato se hai salvato una scena tramite l'indirizzo di gruppo del campo **salvataggio scena**). Sotto, c'è il nome del dispositivo, che puoi cambiare a piacimento.
+
+- **Pulsante Rimuovi**
+
+> Rimuove un dispositivo dalla scena.
