@@ -73,17 +73,10 @@ Sie können den Zustand Ihrer KNX-Busverbindung überprüfen und auf einen ander
 Ändern Sie programmgesteuert die IP, den Port usw. der KNX / IP-Schnittstelle oder des Routers über msg.
 
 </details>
-<details> <summary> ACTIVE DEVELOPED </ summary>
-
-Ich persönlich benutze meinen Knoten zu Hause, daher habe ich mich sehr bemüht, ihn zu entwickeln, und ich reagiere sehr schnell auf Ihre "Github-Probleme"
-
-</details>
-
-
 
 <br/>
 
-### ARBEITEN MIT DER ETS CSV-DATEI
+### ARBEITEN MIT DER ETS CSV ODER ESF DATEI
 Anstatt für jede zu steuernde Gruppenadresse einen knx-ultimativen Knoten zu erstellen, können Sie Ihre ETS-CSV-Gruppenadressen-Datei importieren.
 Dank dessen wird der knx-ultimative Knoten, auf dem Sie ** Alle Gruppenadressen abhören ** ausgewählt haben, zu einem universellen Eingabe- / Ausgabeknoten, der alle Datenpunkte, Gruppenadressen und den Gerätenamen kennt (z. B. Wohnzimmerlampe). Senden Sie die Nutzdaten einfach an den knx-Ultimate-Knoten, und er codiert sie mit dem richtigen Datenpunkt und sendet sie an den Bus. Wenn der knx-Ultimate-Knoten ein Telegramm vom Bus empfängt, gibt er ebenfalls eine rechtsdecodierte Nutzlast unter Verwendung des in der ETS-Datei angegebenen Datenpunkts aus.
 > Sie können mit einer Mischung aus knx-ultimativen Knoten arbeiten, von denen einige ** Alle Gruppenadressen abhören ** aktiviert haben und andere nicht. Du bist absolut frei! Sehen Sie dieses Youtube-Video,

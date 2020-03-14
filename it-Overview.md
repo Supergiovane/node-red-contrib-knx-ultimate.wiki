@@ -6,87 +6,80 @@ Perché ciò accada, un router ETH KNX è obbligatorio e se sei qui, probabilmen
 Spero che questo ti piaccia, perché ho fatto un grande sforzo per fare ciò di cui avevo veramente bisogno, un nodo copy/paste friendly, con molte funzioni e la possibilità di utilizzare gli indirizzi di gruppo esportati da ETS.
 Sulla barra di navigazione, puoi selezionare la pagina wiki di tuo interesse.
 
-## Punti principalu
+## Funzionalità principali
 
 <details> <summary> Stand alone o con file esportato da ETS in formato CSV o ESF (ETS Inside friendly) </summary>
 
-È possibile impostare i tuoi indirizzi di gruppo, i datapoints e il nome dei dispositivi manualmente, oppure è possibile importare l'elenco degli indirizzi di gruppo ETS e fare in modo che il datatpoint e il nome dei dispositivi vengano popolati automaticamente durante la digitazione dell'indirizzo del gruppo.
+Puoi impostare i tuoi indirizzi di gruppo, i datapoints e il nome dei dispositivi, o manualmente, oppure puoi importare l'elenco degli indirizzi di gruppo ETS e fare in modo che il datatpoint e il nome dei dispositivi vengano popolati automaticamente.
 
 </details>
-<details> <summary> Suggerimento di compilazione automatico </summary>
+<details> <summary> Suggerimento di compilazione automatico</summary>
 
-Se importi il ​​tuo file CSV ETS, inizia a digitare l'indirizzo del gruppo o il nome del dispositivo nella casella di testo "Indirizzo gruppo" e verrà visualizzato un elenco di possibili corrispondenze. Basta selezionare un elemento nell'elenco per fare in modo che il datapoint e il nome del dispositivo vengano popolati automaticamente. È quindi possibile accettare i campi popolati automaticamente o modificarli.
+Se importi il ​​tuo file ETS, inizia a digitare l'indirizzo del gruppo o il nome del dispositivo nella casella di testo "Indirizzo gruppo" e verrà visualizzato un elenco di possibili corrispondenze. Basta selezionare un elemento nell'elenco per fare in modo che il datapoint e il nome del dispositivo vengano popolati automaticamente. È quindi possibile accettare i campi popolati automaticamente o modificarli.
 
 </details>
-<details> <summary> Codifica / decodifica automatica dei datagrammi KNX </summary>
+<details> <summary> Codifica/decodifica automatica dei datagrammi KNX </summary>
 
 Passa semplicemente un payload  al nodo (true, false, una stringa o qualsiasi valore numerico) e ricevi semplicemente un payload  (true, false, una stringa o qualsiasi valore numerico) da utilizzare nel tuo flow.
 
 </details>
-<details> <summary> Doppia personalità </summary>
+<details> <summary>Doppia personalità </summary>
 
-Il nodo può agire come un singolo dispositivo (ad esempio con Indirizzo di gruppo 0/0/1) o può essere utilizzato come nodo universale, catturando tutti i messaggi provenienti dal bus KNX (in questo caso il nodo genererà un flusso globale di messaggi al flusso , contenente l'indirizzo del gruppo, il nome del dispositivo, il payload decodificato automatico e altre informazioni utili). Il nodo può fungere anche da mittente KNX universale (è possibile passare un messaggio al nodo, contenente l'indirizzo del gruppo di destinazione, il tipo di datapont e il payload).
+Il nodo può agire come un singolo dispositivo (ad esempio con Indirizzo di gruppo 0/0/1) o può essere utilizzato come nodo universale, catturando tutti i messaggi provenienti dal bus KNX, contenenti l'indirizzo del gruppo, il nome del dispositivo, il payload decodificato automaticamente e altre informazioni utili. Il nodo può fungere anche da trasmettitore KNX universale (è possibile passare un messaggio al nodo, contenente l'indirizzo del gruppo di destinazione, il tipo di datapont e il payload).
 
 </details>
-<details> <summary> Emula il vero dispositivo KNX </summary>
+<details> <summary>Emula un vero dispositivo KNX </summary>
 
 È possibile utilizzare il nodo per emulare un dispositivo KNX fisicamente inesistente. Il nodo si comporterà esattamente come un normale dispositivo KNX e risponderà anche alle richieste di lettura provenienti dal bus KNX, inviando il valore del payload corrente al bus KNX.
 
 </details>
-<details> <summary> Visualizzazione dello stato personalizzabile </summary>
+<details> <summary>Visualizzazione dello stato personalizzabile </summary>
 
-Puoi selezionare cosa vedere nello stato (la riga sotto il nodo). Ad esempio, è possibile selezionare per visualizzare il valore del payload corrente e l'ultima volta modificata o anche il nome del dispositivo.
-
-</details>
-<details> <summary> Autoprotezione </summary>
-
-Il Nodo ti protegge da te stesso. [Node Protections] (https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Protections)
+Puoi selezionare cosa vedere nello stato (la riga sotto il nodo). Ad esempio, è possibile selezionare per visualizzare il valore del payload corrente e l'ora dell'ultima modificata, o anche il nome del dispositivo.
 
 </details>
-<details> <summary> Filtro di input / output RBE incorporato </summary>
+<details> <summary>Autoprotezione </summary>
 
-È possibile selezionare per attivarlo o disattivarlo. Se attivo, il nodo reagisce solo se viene modificato il payload dal bus KNX o dall'input msg.
+Il Nodo ti protegge da te stesso. [Vedi qui](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it--Protections)
 
 </details>
-<details> <summary> Tipo di interfaccia KNX automatica </summary>
+<details> <summary>Filtro RBE input / output incorporato </summary>
+
+Se attivi l'RBE, il nodo reagisce solo se viene modificato il payload dal bus KNX o dal messaggio in ingresso dal tuo flow.
+
+</details>
+<details> <summary>Riconoscimento automatico del tipo di interfaccia KNX</summary>
 
 Supporto completo per interfacce IP e router IP. Si consiglia l'uso di router IP a causa della semplice configurazione e stabilità in un ambiente di grandi dimensioni.
 
 </details>
-<details> <summary> Vecchie interfacce amichevoli </summary>
+<details> <summary>Compatibile con vecchie interfacce</summary>
 
-L'opzione "Sopprimere ACK" consente la compatibilità con le vecchie interfacce IP, come il firmware dell'interfaccia IP SWG1 148-1AB22 di Siemens, ecc ...
-
-</details>
-<details> <summary> Opzioni granulari </summary>
-
-Il nodo è molto semplice da usare "pronto all'uso", ma è possibile plasmarlo per raggiungere qualsiasi obiettivo desiderato.
+L'opzione "Sopprimere ACK" consente la compatibilità con le vecchie interfacce IP, come ad esempio l' IP SWG1 148-1AB22 di Siemens, ecc ...
 
 </details>
-<details> <summary> Nodo WATCHDOG per connessione di backup e notifica KNX </summary>
+<details> <summary>Opzioni granulari </summary>
 
-È possibile verificare la salute della connessione del bus KNX e passare al router KNX / IP di un altro dispositivo in caso di guasto del primario.
-
-</details>
-<details> <summary> Nodo WATCHDOG per modificare al volo la configurazione del gateway KNX </summary>
-
-Modifica a livello di codice IP, porta ecc ... dell'interfaccia o del router KNX / IP, tramite msg.
+Il nodo è molto semplice da usare, "pronto all'uso", ma è possibile plasmarlo per raggiungere qualsiasi obiettivo desiderato.
 
 </details>
-<details> <summary> ATTIVO SVILUPPATO </summary>
+<details> <summary>Nodo WATCHDOG per connessione di backup e notifica KNX </summary>
 
-Personalmente uso il mio nodo a casa, quindi mi impegno molto per svilupparlo e rispondo molto rapidamente ai tuoi "problemi di github"
+È possibile verificare lo stato della connessione del bus KNX ed attivare un router KNX/IP secondario, in caso di guasto del primario.
 
 </details>
+<details> <summary>Nodo WATCHDOG per modificare al volo la configurazione del gateway KNX </summary>
 
+Modifica IP, porta ecc ... dell'interfaccia o del router KNX/IP, tramite msg.
 
+</details>
 
 <br/>
 
-### LAVORARE CON IL FILE CSV ETS
-Invece di creare un nodo knx-ultimate per ogni indirizzo di gruppo da controllare, è possibile importare il file di indirizzi di gruppo CSV ETS.
-Grazie a ciò, il nodo knx-ultimate in cui è stato selezionato ** Ascolta tutti gli indirizzi di gruppo **, diventa un nodo di input / output universale, consapevole di tutti i punti dati, indirizzi di gruppo e nome del dispositivo (ad esempio: Lampada da soggiorno). Basta inviare il payload al nodo knx-ultimate e lo codificherà con il punto dati corretto e lo invierà al bus. Allo stesso modo, quando il nodo knx-ultimate riceve un telegramma dal bus, genera un payload decodificato a destra usando il punto dati specificato nel file ETS.
-> Puoi lavorare con un mix di nodi knx-ultimate, alcuni con ** Ascolta tutti gli indirizzi di gruppo ** selezionati e altri no. Sei assolutamente libero! Guarda questo video di YouTube,
+### LAVORARE CON IL FILE CSV O ESF di ETS
+Invece di creare un nodo knx-ultimate per ogni indirizzo di gruppo da controllare, è possibile importare il file di indirizzi di gruppo ETS.
+Grazie a ciò, il nodo knx-ultimate in cui è stato selezionato **Modalità universale**, diventa un nodo di input / output universale, in grado di decodificare tutti i datapoints, indirizzi di gruppo e nomi dei dispositivi (ad esempio: Lampada soggiorno). Basta inviare il payload al nodo knx-ultimate; lo codificherà con il datapoint corretto e lo invierà al bus. Allo stesso modo, quando il nodo knx-ultimate riceve un telegramma dal bus, invierà al tuo flow un payload decodificato  usando il datapoint specificato nel file ETS.
+> Puoi lavorare con un mix di nodi knx-ultimate, alcuni con **Modalità universale** selezionati e altri no. Sei assolutamente libero! Guarda questo video di YouTube
 
 <a href="https://youtu.be/I32_qG7yhFc"><img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/yt.png' width='60%'></a>
 
