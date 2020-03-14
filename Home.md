@@ -5,7 +5,7 @@ For this to happen, a KNX ETH Router is mandatory and if you're here, you probab
 I hope you enjoy this one, because i've put big effort to do what i really needed, a copy/paste friendly node, with many functions and the possibility to use the ETS csv exported Group Addresses.
 On the navigation bar, you can select the wiki page of your interest.
 
-![Logo](https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/madeinitaly.png)
+![Logo](https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/madeinitaly.png)
 
 **Please, select your Language (English, Deutsch, Italiano)**
 
