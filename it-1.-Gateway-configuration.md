@@ -1,4 +1,4 @@
-Per poter interagire con il BUX KNX, devi configurare un gateway, che comunicherà con l'interfaccia o il router KNX/IP.
+Per poter interagire con il BUS KNX, devi configurare un gateway, che comunicherà con l'interfaccia o il router KNX/IP.
 Se usi un Router KNX/IP, lascia pure i valori predefiniti.
 
 * **Nome**
@@ -13,7 +13,7 @@ Se usi un Router KNX/IP, lascia pure i valori predefiniti.
 * **Utilizza l'interfaccia locale**
 > Il nodo utilizzerà questa interfaccia locale per le comunicazioni. Lascia "Auto" per la selezione automatica. Se si dispone di più di una connessione LAN, ad esempio Ethernet e Wifi, si consiglia vivamente di selezionare manualmente l'interfaccia, altrimenti non tutti i telegrammi UDP raggiungeranno node-red, quindi il nodo potrebbe non funzionare come previsto.
 
-##OPZIONI AVANZATE##
+## OPZIONI AVANZATE
 
 * **Indirizzo fisico KNX**
 > Indirizzo fisico locale KNX, che identifica il dispositivo KNX. Questo non è un indirizzo di gruppo, ma rappresenta l'indirizzo KNX univoco del nodo in un'installazione konnex.
