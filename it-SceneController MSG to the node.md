@@ -1,4 +1,4 @@
-# MESSAGGI AL NODO
+# MESSAGGI IN INGRESSO AL NODO
 
 Il nodo controller scena, reagisce principalmente ai telegrammi KNX per richiamare e salvare scene. <br/>
 Tuttavia, è possibile richiamare e salvare scene anche inviando un messaggio al nodo.
