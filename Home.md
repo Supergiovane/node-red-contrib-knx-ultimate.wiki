@@ -6,7 +6,8 @@ I hope you enjoy this one, because i've put big effort to do what i really neede
 On the navigation bar, you can select the wiki page of your interest.
 
 **Please, select your Language (English, Deutsch, Italiano)**
-## Currently, onli ENGLISH is active. We're working for other languages, please be patient
+## Currently, only ENGLISH is active. 
+## We're working for other languages, please be patient
 
 
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Overview"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/europe.png"/><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/uk.png"/><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
