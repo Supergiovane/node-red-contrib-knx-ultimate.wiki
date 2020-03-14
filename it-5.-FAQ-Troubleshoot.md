@@ -95,26 +95,25 @@ Vedrai che TUTTI i dispositivi, i software di controllo, i sistemi di visualizza
 
 </details>
 
-<details> <summary> PARTECIPA LA PROTEZIONE CIRCOLARE DI RIFERIMENTO. CHE COSA È L'INFERNO? </summary>
+<details> <summary>SI ATTIVA LA CIRCULAR REFERENCE PROTECTION. CHE COS'E'? </summary>
 
 #### Segui questa lista di controllo
 
-La protezione circolare di riferimento evita che l'interfaccia utente rossa del nodo non risponda e che l'installazione di KNX venga inondata, disabilitando due nodi con lo stesso link di indirizzo di gruppo insieme. <br/>
-Ad esempio, se si collega il pin ** output ** di un nodo con indirizzo di gruppo 0/1/1, al ping ** input ** di un altro nodo con lo stesso indirizzo di gruppo 0/1/1, la protezione verrà entra. <br/>
-[Vedi qui] (https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Protections)
+La protezione ai riferimenti circolari evita che l'interfaccia utente node-red non risponda e che l'installazione di KNX venga inondata di telegrammi, disabilitando due nodi aventi lo stesso indirizzo di gruppo, che sono uniti insieme.<br/>
+Ad esempio, se si collega il pin **output** di un nodo con indirizzo di gruppo 0/1/1, al ping **input** di un altro nodo con lo stesso indirizzo di gruppo 0/1/1, la protezione verrà attivata. <br/>
+[Vedi qui](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it--Protections)
 
-- Rivedi il tuo flusso. Stacca i due nodi identici o cerca qualcosa tra di loro, fungendo da "moderatore".
-- Utilizzare il filtro RBE per eliminare i messaggi con un payload uguale al payload del nodo corrente.
-
-</details>
-
-<details> <summary> SONO ANCORA UN PROBLEMA </summary>
-
-#### Usa uno dei canali di seguito per raggiungermi (preferisco mai gitHub)
-
-- Apri un problema su [Github] (https://github.com/Supergiovane/node-red-contrib-knx-ultimate/issues). Ogni volta che apri un problema, ricevo un'email e posso risolverlo immediatamente.
-- Inviami un PM su [Knx-User-Forum] (https://knx-user-forum.de). Sono qui come TheMax74. Mein Deutsch è così gentile, daher bitte auf Englisch schreiben!
+- Rivedi il tuo flow. Scollega i due nodi identici.
+- Utilizza il filtro RBE per scartare i messaggi con un payload uguale al payload corrente.
 
 </details>
 
-Ora che il problema è stato risolto, puoi [! [Donare tramite PayPal] (https://img.shields.io/badge/Donate-PayPal-blue.svg?style=flat-square)] (https: // www.paypal.me/techtoday) e <a href="http://eepurl.com/gJm095" target="_blank"> iscriviti al mio canale </a>, per le ultime notizie e lavori in corso sui miei nodi, niente spam, niente pubblicità. Sono uno sviluppatore di github, non un commerciante.
+<details> <summary>FIDE NON VA ANCORA!</summary>
+
+#### Usa uno dei canali di seguito per raggiungermi
+
+- Apri una segnalazione su [Github](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/issues). Ogni volta che apri una segnalazione, ricevo un'email e posso vederla immediatamente.
+
+</details>
+
+Ora che il problema è stato risolto, puoi [![Donare tramite PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg?style=flat-square)](https://www.paypal.me/techtoday) ed <a href="http://eepurl.com/gJm095" target="_blank"> iscriverti al mio canale</a>, per le ultime news.
