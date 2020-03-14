@@ -75,16 +75,16 @@
 
 <details><summary>Italiano</summary>
 
-* [Overview](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Overview)
+* [Iniziamo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Overview)
 * [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md)
-* [FAQ + Troubleshoot](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-5.-FAQ-Troubleshoot)
-* [Security best practices](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/SECURITY.md)
+* [FAQ e risoluzione problemi](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-5.-FAQ-Troubleshoot)
+* [Sicurezza domotica](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/it-SECURITY.md)
 * **KNX-ULTIMATE**
   * [Gateway CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration)
   * [Knx-Ultimate CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/2.-Node-Configuration)
   * [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/3.-Messages-from-the-node)
   * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/4.-Messages-to-the-node)
-  * [Node Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Protections)
+  * [Protezioni del nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it--Protections)
   * *SAMPLES*
     * [Sample Switch Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Switch-light)
     * [Sample Dimming](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Dimming)
