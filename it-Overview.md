@@ -1,26 +1,26 @@
 ![Logo](https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/logo-big.png)
 
 
-Questo nodo utilizza la libreria knx.js per eseguire l'oparazione e leggere il telegramma dal bus KNX.
-Perché ciò accada, un router ETH KNX è obbligatorio e se sei qui, probabilmente ne hai già uno e probabilmente hai già provato altri nodi knx da npm.
-Spero che ti piaccia questo, perché ho fatto un grande sforzo per fare ciò di cui avevo veramente bisogno, un nodo amichevole copia / incolla, con molte funzioni e la possibilità di utilizzare gli indirizzi di gruppo esportati CSV ETS.
+KNX-Ultimate è un nodo che permette di controllare la tua installazione KNX tramite node-red.
+Perché ciò accada, un router ETH KNX è obbligatorio e se sei qui, probabilmente ne hai già uno e probabilmente hai già provato altri nodi knx.
+Spero che questo ti piaccia, perché ho fatto un grande sforzo per fare ciò di cui avevo veramente bisogno, un nodo copy/paste friendly, con molte funzioni e la possibilità di utilizzare gli indirizzi di gruppo esportati da ETS.
 Sulla barra di navigazione, puoi selezionare la pagina wiki di tuo interesse.
 
-## Punti salienti
+## Punti principalu
 
-<details> <summary> Stand alone o con file esportato ETS in formato CSV o ESF (ETS Inside friendly) </summary>
+<details> <summary> Stand alone o con file esportato da ETS in formato CSV o ESF (ETS Inside friendly) </summary>
 
-È possibile impostare il proprio indirizzo di gruppo, il punto dati e il nome del dispositivo oppure è possibile importare l'elenco degli indirizzi di gruppo ETS e fare in modo che il nome del dispositivo e il nome del dispositivo vengano popolati automaticamente durante la digitazione dell'indirizzo del gruppo.
-
-</details>
-<details> <summary> Riempimento degli aiutanti </summary>
-
-Se importi il ​​tuo file CSV ETS, inizia a digitare l'indirizzo del gruppo o il nome del dispositivo nella casella di testo Indirizzo gruppo e verrà visualizzato un elenco di possibili corrispondenze. Basta selezionare un elemento nell'elenco e fare in modo che il punto dati e il nome del dispositivo vengano popolati automaticamente. È quindi possibile accettare i campi popolati automaticamente o modificarlo.
+È possibile impostare i tuoi indirizzi di gruppo, i datapoints e il nome dei dispositivi manualmente, oppure è possibile importare l'elenco degli indirizzi di gruppo ETS e fare in modo che il datatpoint e il nome dei dispositivi vengano popolati automaticamente durante la digitazione dell'indirizzo del gruppo.
 
 </details>
-<details> <summary> Codifica / decondizione automatica dei datagrammi KNX </summary>
+<details> <summary> Suggerimento di compilazione automatico </summary>
 
-Passa semplicemente un payload normale al nodo (true, false, una stringa o qualsiasi nymber) e ricevi semplicemente un payload normale (true, false, una stringa o qualsiasi nymber) da utilizzare nel tuo flusso.
+Se importi il ​​tuo file CSV ETS, inizia a digitare l'indirizzo del gruppo o il nome del dispositivo nella casella di testo "Indirizzo gruppo" e verrà visualizzato un elenco di possibili corrispondenze. Basta selezionare un elemento nell'elenco per fare in modo che il datapoint e il nome del dispositivo vengano popolati automaticamente. È quindi possibile accettare i campi popolati automaticamente o modificarli.
+
+</details>
+<details> <summary> Codifica / decodifica automatica dei datagrammi KNX </summary>
+
+Passa semplicemente un payload  al nodo (true, false, una stringa o qualsiasi valore numerico) e ricevi semplicemente un payload  (true, false, una stringa o qualsiasi valore numerico) da utilizzare nel tuo flow.
 
 </details>
 <details> <summary> Doppia personalità </summary>
