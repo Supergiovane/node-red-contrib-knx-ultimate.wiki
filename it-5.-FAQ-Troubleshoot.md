@@ -1,4 +1,7 @@
 # FAQ E RISOLUZIONE DEI PROBLEMI
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/5.-FAQ-Troubleshoot"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-5.-FAQ-Troubleshoot"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-5.-FAQ-Troubleshoot"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
 
 *Prima di tutto, grazie per acer scelto uno dei miei nodi! Ho lavorato molto su questo progetto e spero che apprezzerai i miei sforzi nell'offrire il mio lavoro a tutti gli utenti. <br/>
 Se sei qui, vuol dire che è probabile che tu abbia dei problemi. Mi dispiace. <br/> **Non preoccuparti e rilassati**, scopriremo qual è il tuo problema, perchè **knx-ultimate FUNZIONA**, ha  migliaia di installazioni nel mondo e l'ho installato anche per la mia casa. Quindi, per favore segui le FAQ e se hai ancora problemi, contattami.*
