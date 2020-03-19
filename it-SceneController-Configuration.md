@@ -11,11 +11,12 @@
 
 - **Richiamo scena**, **Datapoint** e **Valore trigger**
 
-> Indirizzo di gruppo per il richiamo della scena. Esempio 0/0/1. Il controller di scena reagirà ai telegrammi provenienti da questo indirizzo di gruppo, per richiamare la scena. Il datapoint è il tipo di datapoint (DPT) dell'indirizzo di gruppo *Richiamo scena*. Il valore di trigger è il valore che deve essere inviato sul BUS KNX per attivare la scena.
+> Indirizzo di gruppo per il richiamo della scena. Esempio 0/0/1. Il controller di scena reagirà ai telegrammi provenienti da questo indirizzo di gruppo, per richiamare la scena. Il datapoint è il tipo di datapoint (DPT) dell'indirizzo di gruppo *Richiamo scena*. Il valore di trigger è il valore che deve essere inviato sul BUS KNX per attivare la scena. **Ricorda**: richiamare o salvare una scena tramite un comando DIM, inserisci nel **Valore Trigger**, la stringa corretta ({decr_incr:1,data:5} se dim a cresere, {decr_incr:0,data:5} se dim a diminuire).
+
 
 - **Salvataggio scena**, **Datapoint** e **Valore trigger**
 
-> Indirizzo di gruppo per il salvataggio di una scena. Esempio 0/0/2. Il controller di scena reagirà ai telegrammi provenienti da questo indirizzo di gruppo, salvando tutti i valori correnti di tutti i dispositivi nella scena. Ogni volta che si preme un reale pulsante knx, ad esempio di una pulsantiera in soggiorno, il controller di scena leggerà i valori di tutti i dispositivi nella scena e lo salverà in una memoria non volatile. Il datapoint è il tipo di datapoint (DPT) dell'indirizzo di gruppo *Salvataggio scena*. Il valore di trigger è il valore che deve essere inviato sul BUS KNX per salvare la scena.
+> Indirizzo di gruppo per il salvataggio di una scena. Esempio 0/0/2. Il controller di scena reagirà ai telegrammi provenienti da questo indirizzo di gruppo, salvando tutti i valori correnti di tutti i dispositivi nella scena. Ogni volta che si preme un reale pulsante knx, ad esempio di una pulsantiera in soggiorno, il controller di scena leggerà i valori di tutti i dispositivi nella scena e lo salverà in una memoria non volatile. Il datapoint è il tipo di datapoint (DPT) dell'indirizzo di gruppo *Salvataggio scena*. Il valore di trigger è il valore che deve essere inviato sul BUS KNX per salvare la scena. **Ricorda**: richiamare o salvare una scena tramite un comando DIM, inserisci nel **Valore Trigger**, la stringa apposita ({decr_incr:1,data:5} se dim a cresere, {decr_incr:0,data:5} se dim a diminuire).
 
 - **Nome**
 
