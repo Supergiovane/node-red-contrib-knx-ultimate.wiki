@@ -82,8 +82,8 @@
 * **KNX-ULTIMATE**
   * [CONFIG Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration)
   * [CONFIG nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-2.-Node-Configuration)
-  * [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/3.-Messages-from-the-node)
-  * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/4.-Messages-to-the-node)
+  * [MSG dal nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-3.-Messages-from-the-node)
+  * [MSG al nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-4.-Messages-to-the-node)
   * [Protezioni del nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it--Protections)
   * *SAMPLES*
     * [Sample Switch Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Switch-light)
