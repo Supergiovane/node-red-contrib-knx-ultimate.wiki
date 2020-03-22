@@ -1,32 +1,38 @@
-The WatchDog node accepts flow's input and transmits flow's output. Below, an explanation of the message's format to be sent to or trasmitted from the node.
+# MESSAGGI
 
-# FLOW MESSAGE
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/9.-WathDog-Messages-to-the-node"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-9.-WathDog-Messages-to-the-node"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-9.-WathDog-Messages-to-the-node"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
 
-## START AND STOP THE WATCHDOG
-To start and stop the watchdog, you can pass this as message to the node<br/>
+Il nodo WatchDog accetta msg di input ed emette msg di output. Di seguito, una spiegazione del formato del messaggio da inviare al nodo.
 
-**START WATCHDOG** <br/>
+
+
+## AVVIO ED ARRESTO DEL WATCHDOG
+Per avviare ed arrestare il watchdog, devi utilizzare:<br/>
+
+**AVVIO WATCHDOG** <br/>
 <pre>
-// Start the WatchDog
+// Avvio del WatchDog
 msg.start = true;
 return msg;
 </pre>
 
-**STOP WATCHDOG** <br/>
+**ARRESTO WATCHDOG** <br/>
 <pre>
-// Start the WatchDog
+// Arresto del WatchDog
 msg.start = false;
 return msg;
 </pre>
 
 
-## CHANGE THE KNX/IP ROUTER/INTERFACE SETTINGS ON THE FLY
+## MODIFICA IMPOSTAZIONI ROUTER/INTERFACCIA KNX/IP
 
-With **msg.setGatewayConfig**, you can change the IP, Port, Physical Address and so on of your KNX/IP Interface or Router, previously set in the Config-Node<br/>
-The Config-Node will change the settings and reconnect with new parameters.<br/>
-Be careful, if you restart node-red, the new settings are reverted to the settings specified in the Config-Node.<br/>
-ALL parameters are OPTIONAL <br/>
-Please <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog" target="_blank">see here for other examples.</a>.
+Con **msg.setGatewayConfig**, è possibile modificare l'IP, la porta, l'indirizzo fisico e così via, dell'interfaccia o router KNX/IP, precedentemente impostati.<br/>
+Il nodo modificherà le impostazioni e si riconnetterà con nuovi parametri. <br/>
+Fai attenzione: se riavvii node-red, le nuove impostazioni vengono ripristinate a quelle specificate nella finestra di configurazione. <br/>
+TUTTI i parametri sono OPZIONALI <br/>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog" target="_blank"> vedi qui per altri esempi. </a>
 
 ```javascript
 
