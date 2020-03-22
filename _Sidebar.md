@@ -29,7 +29,7 @@
   * *SAMPLES*
     * [Sample Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)
 * **WATCHDOG**
-  * [Watchdod CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/7.-WatchDog-Configuration)
+  * [Watchdog CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/7.-WatchDog-Configuration)
   * [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/8.-WatchDog-Messages-from-the-node)
   * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/9.-WathDog-Messages-to-the-node)
   * *SAMPLES*
@@ -66,7 +66,7 @@
   * *SAMPLES*
     * [Sample Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)
 * **WATCHDOG**
-  * [Watchdod CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/7.-WatchDog-Configuration)
+  * [Watchdog CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/7.-WatchDog-Configuration)
   * [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/8.-WatchDog-Messages-from-the-node)
   * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/9.-WathDog-Messages-to-the-node)
   * *SAMPLES*
@@ -85,7 +85,7 @@
   * [MSG dal nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-3.-Messages-from-the-node)
   * [MSG al nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-4.-Messages-to-the-node)
   * [Protezioni del nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it--Protections)
-  * *SAMPLES*
+  * *ESEMPI*
     * [Sample Switch Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Switch-light)
     * [Sample Dimming](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Dimming)
     * [Sample RGB color](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---RGB-Color)
@@ -96,17 +96,17 @@
     * [Sample Alexa](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Alexa)
     * [Sample Apple Homekit](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Apple-Homekit)
     * [Sample Google Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Google-Assistant)
-* **SCENE CONTROLLER**
+* **CONTROLLER SCENE**
   * [CONFIG Nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SceneController-Configuration)
   * [Messaggi dal nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SceneController-MSG-from-the-node)
   * [Messagi al nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SceneController-MSG-to-the-node)
-  * *SAMPLES*
+  * *ESEMPI*
     * [Sample Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)
 * **WATCHDOG**
-  * [Watchdod CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/7.-WatchDog-Configuration)
-  * [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/8.-WatchDog-Messages-from-the-node)
-  * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/9.-WathDog-Messages-to-the-node)
-  * *SAMPLES*
+  * [CONFIG Watchdog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-7.-WatchDog-Configuration)
+  * [Messaggi dal Nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-8.-WatchDog-Messages-from-the-node)
+  * [Messaggi al Nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-9.-WathDog-Messages-to-the-node)
+  * *ESEMPI*
     * [Sample WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)
 </details>
 
