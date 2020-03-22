@@ -15,7 +15,7 @@ Se usi un Router KNX/IP, lascia pure i valori predefiniti.
 > Porta dell'interfaccia/router KNX/IP; default 3671.
 
 * **Utilizza l'interfaccia locale**
-> Il nodo utilizzerà questa interfaccia locale per le comunicazioni. Lascia "Auto" per la selezione automatica. Se si dispone di più di una connessione LAN, ad esempio Ethernet e Wifi, si consiglia vivamente di selezionare manualmente l'interfaccia, altrimenti non tutti i telegrammi UDP raggiungeranno node-red, quindi il nodo potrebbe non funzionare come previsto.
+> Il nodo utilizzerà questa interfaccia locale per le comunicazioni. Lascia "Auto" per la selezione automatica. Se hai di più di una connessione LAN, ad esempio Ethernet e Wifi, ti consiglio vivamente di selezionare manualmente l'interfaccia, altrimenti non tutti i telegrammi UDP raggiungeranno node-red, quindi il nodo potrebbe non funzionare come previsto.
 
 ## OPZIONI AVANZATE
 
@@ -46,8 +46,8 @@ Se usi un Router KNX/IP, lascia pure i valori predefiniti.
 
 ### LAVORARE CON IL FILE ETS CSV O ESF
 Invece di creare un nodo knx-ultimate per ogni indirizzo di gruppo da controllare, puoi importare il tuo file di indirizzi di gruppo **CSV** ETS o, a partire da V 1.1.35, anche un file **ESF** (se, ad esempio, hai solo ETS Inside) . Versioni ETS supportate: ETS 4 e successive. <br/>
-Grazie a ciò, il nodo knx-ultimate in cui hai selezionato **Modalità universale**, diventa un nodo di input / output universale, che conosce  tutti i datapoints, gli indirizzi di gruppo e i nomi dei dispositivi (es: lampada soggiorno). Basta inviare il payload al nodo knx-ultimate che lo codificherà con il datapoint corretto e lo invierà al bus. Allo stesso modo, quando il nodo knx-ultimate riceve un telegramma dal bus, genera un payload decodificato usando il datapoint specificato nel file CSV o ESF ETS.
-A partire da **Versione 1.1.11**, è possibile utilizzare l'opzione **Modalità universale** senza la necessità di un file ETS CSV o ESF. È sufficiente passare un messaggio al nodo, contenente il tipo di datapoint e un valore. Inoltre, non appena il nodo riceve un telegramma dal bus KNX, emetterà un msg con un valore RAW e, inoltre, proverà a decodificare il valore senza conoscere il tipo di datapoint. <br />
+Il nodo knx-ultimate in cui hai selezionato **Modalità universale**, diventa un nodo di input/output universale, che conosce tutti i datapoints, gli indirizzi di gruppo e i nomi dei dispositivi (es: lampada soggiorno). Basta inviare il payload al nodo knx-ultimate che lo codificherà con il datapoint corretto e lo invierà al bus. Allo stesso modo, quando il nodo knx-ultimate riceve un telegramma dal bus, genera un payload decodificato usando il datapoint specificato nel file CSV o ESF ETS.
+A partire da **Versione 1.1.11**, è possibile utilizzare l'opzione **Modalità universale** senza la necessità di un file ETS CSV o ESF. È sufficiente passare un messaggio al nodo, contenente il tipo di datapoint e un valore. Inoltre, non appena il nodo riceve un telegramma dal bus KNX, proverà a decodificare il valore senza conoscere il tipo di datapoint. <br />
 **Nota**: * Il file esportato dell'indirizzo del gruppo CSV ETS *è l'opzione migliore, poiché contiene datapoints precisi che comprendono anche il sottotipo.* Il file esportato ESF, invece *è più semplice e non ha il sottotipo.*<br />
 Se puoi sceglieree entrambi, preferisci il **file CSV**, poiché l'ESF può portare a valori di output falsi. Controlla manualmente ed eventualmente modifica i datapoints ogni volta che importi il file **ESF**.
 

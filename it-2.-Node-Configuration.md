@@ -24,7 +24,7 @@
 
 - **Nome**
 
-  > Nome del nodo. Normalmente viene autocompilato usando il device name preso dal file EST, se presente.
+  > Nome del nodo. Normalmente viene autocompilato usando il device name preso dal file ETS, se presente.
 
 - **Topic**
   > Il topic del nodo. Se vuoto, verrà usato l'**indirizzo di gruppo** (comportamento di Default).
