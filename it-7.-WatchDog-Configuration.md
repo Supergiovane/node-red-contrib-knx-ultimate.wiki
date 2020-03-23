@@ -14,7 +14,7 @@ Il WatchDog ha due livelli di controllo. Il primo controlla solo la connessione 
 
 
 Il nodo WatchDog è un nodo potente per la segnalazione di errori e problemi di connessione. <br/>
-È quindi possibile inviare un'e-mail all'installatore KNX responsabile per il proprio edificio oppure passare automaticamente a un router / interfaccia KNX / IP di backup nell'installazione, <a href = "https://github.com/Supergiovane/node- red-contrib-knx-ultimate / wiki / -Sample --- WatchDog "target =" _ blank "> usando questo metodo </a>.
+È quindi possibile inviare un'e-mail all'installatore KNX responsabile per il proprio edificio oppure passare automaticamente a un router / interfaccia KNX / IP di backup nell'installazione, <a href = "https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sampl---WatchDog" target ="_ blank"> usando questo metodo </a>.
 
 
 ## IMPOSTAZIONI
