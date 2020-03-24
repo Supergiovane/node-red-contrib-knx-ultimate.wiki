@@ -1,122 +1,125 @@
-# FAQ E RISOLUZIONE DEI PROBLEMI
+# FAQ AND TROUBLESHOOT
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/5.-FAQ-Troubleshoot"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-5.-FAQ-Troubleshoot"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-5.-FAQ-Troubleshoot"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
 
-*Prima di tutto, grazie per acer scelto uno dei miei nodi! Ho lavorato molto su questo progetto e spero che apprezzerai i miei sforzi nell'offrire il mio lavoro a tutti gli utenti. <br/>
-Se sei qui, vuol dire che è probabile che tu abbia dei problemi. Mi dispiace. <br/> **Non preoccuparti e rilassati**, scopriremo qual è il tuo problema, perchè **knx-ultimate FUNZIONA**, ha  migliaia di installazioni nel mondo e l'ho installato anche per la mia casa. Quindi, per favore segui le FAQ e se hai ancora problemi, contattami.*
+*First of all, thank you to use one of my node-red nodes! I worked a lot on this node and i hope you'll enjoy my efforts in offering my work to all users.<br/> 
+If you're here, you may have some issues. I'm sorry about that.<br/>**Don't worry and relax**, we'll find what your problem is, because the **knx-ultimate node WORKS**, it has about thousand installations around the world and i have it installed as well for my home. So please follow the FAQ and if you "i'm still having problem", contact me.*
 
-<details><summary>IL NODO NON FUNZIONA</summary>
+<details><summary>THE NODE DOESN'T WORK</summary>
 
-#### Segui questa checklist
+#### Follow this checklist
 
-- Hai creato il [nodo di configurazione Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration) con l'IP e la porta che puntano al tuo KNX / Router / interfaccia IP?
-- Se disponi di un **router KNX/IP**, devi inserire il campo **Host**, l'indirizzo IP KNX multicast **224.0.23.12** e la porta **3671**
-- Se hai un'**interfaccia KNX/IP**, devi inserire nel campo **Host**, l'indirizzo IP dell'interfaccia, ad esempio **192.168.1.22** e la porta **3671**
-- Se hai **due o più interfacce Ehternet** (come il Raspberry PI), specifica l'interfaccia Ethernet da utilizzare nel [nodo di Configurazione gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration) o disabilita totalmente l'interfaccia WIFI.
-- Utilizzare solo router KNX/IP certificati (preferibili) o interfacce KNX/IP. Non utilizzare dispositivi "tutto in uno" o proxy o dispositivi che, oltre ad altre funzioni, facciano anche il routing KNX/IP. Una connessione stabile tra **LAN e KNX è la cosa più importante** e deve funzionare. Spendi qualcosa in più per un Router KNX/IP e non te ne pentirai.
-- Se si dispone di **un'interfaccia IP**, prova a disabilitare l'ACK selezionando *Sopprimi richieste ACK* nel [nodo di Configurazione gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration).
-- Segui il punto **POSSO RICEVERE SOLO TELEGRAMMI, MA NON INVIARLI - O VICE VERSA** 
-- Se stai eseguendo Node-Red in un container (o una VM), **ritarda l'avvio di node-red, dopo l'avvio del container**. Alcuni utenti segnalano che la scheda Ethernet è ancora inattiva all'avvio di node-red. Puoi prove arrestando manualmente node-red, disabilitando l'avvio automatico di node-red all'avvio, riavviare il contenitore, attendere 2-3 minuti e avviare manualmente node-red. Se KNX-Ultimate funziona, il problema è quello.
-
-</details>
-
-<details><summary>DOPO UN PO', IL NODO SMETTE DI FUNZIONARE</summary>
-
-#### Segui questa checklist
-
-- Leggi le faq **IL NODO NON FUNZIONA**.
-- Controlla ed eventualmente **disabilita la protezione DDOS o la protezione da UDP flood sui tuoi switch/router. Questo come regola generale. In caso contrario, i pacchetti UDP KNX potrebbero venir bloccati.
-- Prova a collegare **direttamente** il tuo router / interfaccia KNX/IP e il tuo PC con node-red.
-- Se hai un'interfaccia KNX/IP economica, specialmente se si tratta di un dispositivo "all in onde", può bloccarsi. Consiglio di acquistare un vero router KNX/IP.
-- Se usi un'interfaccia KNX/IP, assicurati di non aver raggiunto il limite massimo di connessione (consulta il manuale utente dell'interfaccia KNX/IP). **Preferisci sempre i router KNX / IP**, che non hanno limiti di connessione.
-</details>
-
-<details><summary>POSSO RICEVERE SOLO TELEGRAMMI, MA NON INVIARLI - O VICE VERSA</summary>
-
-#### Segui questa checklist
-
-La tua interfaccia KNX/IP potrebbe avere il filtro sugli indirizzi di gruppo o indirizzi fisici.
-
-- Controlla in ETS se il router ha il filtro abilitato. Se sì, consenti **l'inoltro** in tutte le pagine di configurazione del tuo router KNX o modifica l'indirizzo fisico del nodo di configurazione knx-ultimate in base alle tabelle dei filtri del router.
-- Se usi **knxd**, controlla le tabelle di filtro e modifica di conseguenza l'indirizzo fisico del nodo di configurazione KNX.
+- Do you have created the [Gateway configuration node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration) with the IP and Port pointing to your KNX/IP Router/Interface?
+- If you've a KNX/IP **Router**, you need to put in the **Host** field, the multicast KNX IP address **224.0.23.12** and port **3671**
+- If you've a KNX/IP **Interface**, you need to put in the **Host** field, the Interface's IP address, for example **192.168.1.22** and port **3671**
+- If you have **two or more Ehternet interfaces** (like Raspberry PI), either specify the Ethernet interface to use in the [Gateway configuration node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration), or totally disable the WIFI interface. Remember to **restart node-red**!
+- Use only certified pure KNX/IP Router (preferable) or pure KNX/IP Interfaces. Do not use "all in one" devices, or proxies, or devices that, besides other functions, do KNX/IP routing as well. A stable connection between **LAN and KNX is the most important thing**, and it need to work. Spend money on that and you'll setup and forget it.
+- If you have **an IP interface** try to disable the ACK by selecting *Suppress ACK request* in the [Gateway configuration node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration).
+- Follow the **I CAN ONLY RECEIVE TELEGRAMS, NOT SEND - OR VICE VERSA** checklist
+- If you're running Node-Red in a container, **delay the start of node-red after the container boots up**. Some users report that the Ethernet card is still DOWN when node-red starts. You can try it by manually stop node-red, disabling auto start of noder-red at boot, reboot the container, wait 2-3 minutes and manually start node-red. If KNX-Ultimate works, the issue is that.
 
 </details>
 
-<details><summary>VALORI ERRATI DAL NODO</summary>
+<details><summary>AFTER SOME TIME THE NODE STOPS WORKING</summary>
 
-#### Segui questa checklist
+#### Follow this checklist
 
-- Assicurati di utilizzare il datapoint corretto. Ad esempio, per la temperatura, utilizzare 9.001
-- Se possibile, importa il file csv ETS nel nodo di configurazione del gateway. Avrai sempre i Datapoints giusti!
-- Assicurati di non avere due o più nodi knx-ultimate, con **lo stesso indirizzo di gruppo** ma **diverso Datapoint**.
-
-</details>
-
-<details><summary>SE INVIO UN MESSAGGIO A UN NODO DA NODE-RED, ALTRI NODI NEI FLOWS CHE HANNO LO STESSO INDIRIZZO DI GRUPPO, NON RICEVONO/NON REAGISCONO A QUESTO MESSAGGIO</summary>
-
-#### Questo accade se usi una connessione tunneling/unicast, come fanno ad esempio le interfacce KNX/IP o knxd.
-
-- Abilita il **Echo messaggi inviati su tutti i nodi con lo stesso indirizzo di gruppo** nel nodo di configurazione del gateway, sotto le opzioni avanzate.
-</details>
-
-<details> <summary>FUNZIONA CON ROUTER/INTERFACCE KNX "SECURE"? </summary>
-
-#### Segui questa lista di controllo
-
-Secure IP Router/Interfaces non funzionano se impostate su "sicure". Funzionano, invece, se si consentono connessioni non sicure al router.
-
-- Assicurati di disabilitare il routing sicuro o di consentire connessioni non sicure.
-- Se hai paura di poter essere hackerato, puoi utilizzare una seconda scheda Ethernet, collegando direttamente la macchina node-red al tuo router/interfaccia KNX con un cavo LAN dedicato. Nel nodo di configurazione del gateway, cambia l'opzione **Utilizza l'interfaccia locale** e seleziona l'interfaccia che è collegata direttamente al gateway KNX/IP.
-- La connessione sicura verrà implementata, un giorno, forse molto lontano.
+- Read the **THE NODE DOESN'T WORK** faq.
+- Check and eventually **disable** DDOS protection or UDP flood protection on your switches/routers. This as general rule. UDP KNX packets can be blocked otherwise.
+- Try to directly connect your KNX/IP Router/Interface and your node-red PC.
+- If you've a cheap KNX/IP Interface, specially if is an "all in onde" device, it can hangs. Go buy a real KNX/IP Router.
+- If you use an KNX/IP Interface, be sure that you haven't reached the maximum connection limit (see your KNX/IP Interface's user manual). **KNX/IP Routers** are preferable instead, they doesn't have connection limits.
 
 </details>
 
-<details> <summary>SI ATTIVA LA FLOOD PROTECTION, CHE CAVOLO E'? </summary>
+<details><summary>I CAN ONLY RECEIVE TELEGRAMS, NOT SEND - OR VICE VERSA</summary>
 
-#### Segui questa lista di controllo
+#### Follow this checklist
 
-La protezione da Flood Protection evita che l'interfaccia utente node-red smetta di rispondere, a causa di una quantità troppo elevata di messaggi inviati al pin di input del nodo, in un intervallo di tempo specificato di 1 secondo.<br/>
-Il numero massimo di msg che è possibile inviare a un nodo è 120 al secondo. <br/>
-[Vedi qui](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it--Protections)
+Your KNX/IP Router/Interface may have filtering active.
 
-- Correggi il tuo flow. Invia meno messaggi al nodo o usa un nodo **delay**.
-- Utilizza il filtro RBE per eliminare i messaggi con un payload uguale al payload corrente.
+- Check in ETS if the router has filtering enabled. If yes, either allow **forwarding** in all configuration pages of your KNX Router, or change the physical address of the knx-ultimate config node according to your router's filter tables.
+- If you're using **knxd**, please check the filtering tables and change the KNX config node physycal address accordingly.
 
 </details>
 
-<details> <summary>HO IMPORTATO IL FILE DI ETS MA CI SONO AVVERTENZE SUI DATAPOINTS </summary>
+<details><summary>WRONG VALUES FROM THE NODE</summary>
 
-#### Segui questa lista di controllo
+#### Follow this checklist
 
-In un'installazione ETS, l'impostazione di Datapoints è obbligatoria, almeno se vuoi essere un *professionista*.<br/>
-Con i Datapoints, tutti i tuoi dispositivi di visualizzazione e controllo sanno come gestire i telegrammi e come eseguire una corretta decodifica dei valori. <br/>
-Vedrai che TUTTI i dispositivi, i software di controllo, i sistemi di visualizzazione e tutto il mondo KNX hanno bisogno di Datapoints, quindi perché non ringraziare knx-ultimate, per averti costretto a sistemare finalmente la tua installazione ETS, che aspetta da così tanto tempo di essere sistemata? :-) <br/>
-
-- Metti una cuffia in testa, con buona musica, apri ETS e inizia ad aggiungere datapointss.
-- Oppure ... importa il file csv ETS selezionando l'opzione **Se l'indirizzo di gruppo non ha datapoint**, su **Importa con un finto datapoint 1.001 (Non raccomandato)**.
+- Make sure to use the right datapoint. For example, for temperature, use 9.001
+- When possible, import the ETS csv file in the Gateway configuration node. You'lll have always the right Datapoints!
+- Make sure not to have two or more knx-ultimate nodes, having **same Group Address** but **different Datapoint**.
 
 </details>
 
-<details> <summary>SI ATTIVA LA CIRCULAR REFERENCE PROTECTION. CHE COS'E'? </summary>
+<details><summary>IF I SEND A MESSAGE TO A NODE FROM NODE-RED, OTHER NODES IN THE FLOWS HAVING THE SAME GROUP ADDRESS, DOESN'T RECEIVE/DON'T REACT TO THIS MESSAGE</summary>
 
-#### Segui questa lista di controllo
+#### This happens if you use a tunneling/unicast connection, like KNX/IP Interfaces or knxd does.
 
-La protezione ai riferimenti circolari evita che l'interfaccia utente node-red non risponda e che l'installazione di KNX venga inondata di telegrammi, disabilitando due nodi aventi lo stesso indirizzo di gruppo, che sono uniti insieme.<br/>
-Ad esempio, se si collega il pin **output** di un nodo con indirizzo di gruppo 0/1/1, al ping **input** di un altro nodo con lo stesso indirizzo di gruppo 0/1/1, la protezione verrà attivata. <br/>
-[Vedi qui](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it--Protections)
-
-- Rivedi il tuo flow. Scollega i due nodi identici.
-- Utilizza il filtro RBE per scartare i messaggi con un payload uguale al payload corrente.
+- Enable the **Echo sent message to all node with same Group Address** in the gateway config-node, under advanded options.
 
 </details>
 
-<details> <summary>FIDE NON VA ANCORA!</summary>
+<details><summary>DOES IT WORK WITH SECURE KNX ROUTER/INTERFACES?</summary>
 
-#### Usa uno dei canali di seguito per raggiungermi
+#### Follow this checklist
 
-- Apri una segnalazione su [Github](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/issues). Ogni volta che apri una segnalazione, ricevo un'email e posso vederla immediatamente.
+Secure IP Router/Interfaces doesn't work if set to secure. It works, instead, if you allow unsecure connections to you router.
+
+- Make sure to disable the secure routing or to allow unsecure connections.
+- If you feel that you can be hacked, you can use a second ethernet card, straight connecting node-red machine to your KNX Router/Inteface with a dedicated LAN cable. In the knx-ultimate config node **Bind to local interface** option, you can then set this interface to be the default KNX/IP interface.
+- Secure connection will be implemented one day.
 
 </details>
 
-Ora che il problema è stato risolto, puoi [![Donare tramite PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg?style=flat-square)](https://www.paypal.me/techtoday) ed <a href="http://eepurl.com/gJm095" target="_blank"> iscriverti al mio canale</a>, per le ultime news.
+<details><summary>FLOOD PROTECTION KICKS IN. WHAT THE HELL IS THAT?</summary>
+
+#### Follow this checklist
+
+Flood protection avoids your node-red UI to become unresponsive, due to a too high amount of messages sent to te input pin of the node in a specified time frame of 1 second.<br/>
+The max number of msg you can send to a node is 120 each second. If you need to send a lot of msg to the node, please consider a "delay" node, to delay each message a bit.<br/>
+[See here](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Protections)
+
+- Review your flow. Send less messages to the node or use a **delay** node.
+- Use RBE filter, to discard messages having the payload equal to the current node's payload.
+
+</details>
+
+<details><summary>I'VE IMPORTED ETS FILE BUT THERE ARE WARNINGS ABOUT DATAPOINTS</summary>
+
+#### Follow this checklist
+
+In a ETS installation, setting Datapoints is mandatory, at least for professional one.<br/>
+With Datapoints, all youd visualization and control devices know how to handle the telegram and how to perform a right decondinf of values.<br/>
+You'll see that ALL devices, control software, visualization systems and all the entire KNX world need Datapoints, so why not to thanks knx-ultimate, to force you to finally fix your ETS installation, that wait so long to be fixed? :-)<br/>
+
+- Put an headphone on your head, with good music, open ETS and start adding datapoints.
+- Or... import ETS csv file by selecting the option "if Group Address has no Datapoint", to "Import with a fake 1.001 datapoint (Not recommended)". 
+
+</details>
+
+<details><summary>CIRCULAR REFERENCE PROTECTION KICKS IN. WHAT THE HELL IS THAT?</summary>
+
+#### Follow this checklist
+
+Circular reference protection avoids your node-red UI to become unresponsive and your KNX installation to be flooded, by disabling two nodes with same Group Address link toghether.<br/>
+For example, if you link the **output** pin of a node having Group Address 0/1/1, to the **input** ping of another node having the same Group Address 0/1/1, the protection will kicks in.<br/>
+[See here](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Protections)
+
+- Review your flow. Detach the two identical nodes or out something inbetween, acting as "moderator".
+- Use RBE filter, to discard messages having the payload equal to the current node's payload.
+
+</details>
+
+<details><summary>I'M STILL HAVING PROBLEM</summary>
+
+#### Use one of the channels below to reach me (i ever prefer gitHub)
+
+- Open an issue on [Github](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/issues). Whenever you open an issue, i receive an email and i can sort it out immediately.
+- Send me a PM on [Knx-User-Forum](https://knx-user-forum.de). I'm here as TheMax74. Mein Deutsch ist nicht so gut, daher bitte auf Englisch schreiben!
+
+</details>
+
+Now that your issue has been resolved, you can [![Donate via PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg?style=flat-square)](https://www.paypal.me/techtoday) and <a href="http://eepurl.com/gJm095" target="_blank">subscribe to my channel</a>, to latest news and work in progress about my nodes, no spam, no ads. I'm a github developer, not a merchant.

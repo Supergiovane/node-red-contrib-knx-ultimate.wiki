@@ -1,134 +1,132 @@
 <!-- <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/simple2.png" width="40%"><br/> -->
 
-## IMPOSTAZIONI NODO KNX-ULTIMATE
+## KNX-ULTIMATE DEVICE NODE SETTINGS
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/2.-Node-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-2.-Node-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-2.-Node-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
 
 - **Gateway**
 
-  > Gateway KNX.
+  > Selected KNX gateway.
 
-- **Indir. Gruppo**
+- **Group Addr.**
 
-  > Indirizzo di gruppo. Per esempio 0/0/1, del node KNX-Ultimate. Può essere cambiato direttamente inviando un messaggio al nodo, specificando <code>msg.knx.destination</code>.
+  > Group Address. Example 0/0/1, KNX Group address to read/write to. It can be overridden by passing an input msg with <code>msg.knx.destination</code>.
 
 - **Datapoint**
 
-  > Datapoint (DPT). Può essere cambiato direttamente inviando un messaggio al nodo, specificando <code>msg.knx.dpt</code>.</dd>
+  > KNX datapoint type (DPT). It can be overridden by <code>msg.knx.dpt</code>.</dd>
 
-- **Modalità Universale (Ascolta tutti gli indirizzi di gruppo)**
+- **Universal mode (listen to all Group Addresses)**
 
-  > Il nodo reagirà ai telegrammi provenienti dal bus KNX, qualsiasi sia il loro indirizzo di gruppo. Il nodo effettuerà automaticamente la codifica/decodifica dei messaggi, secondo i datapoints letti dal file csv o esf di ETS.
-  > ** Se non è stato importato il file ETS **, il nodo fungerà da ricevitore/trasmettitore cieco. In questo caso, oltre al payload, è necessario specificare, mel messaggio passato al nodo, il datapoint da trasmettere al bus KNX. Non appena arriva un telegramma dal bus KNX, il nodo proverà a decodificare automaticamente il datagramma e genererà un payload in uscita verso il Flow.
+  > The node will react to all group addresses. As INPUT, and will notify a message containing a payload correctly decoded using the datapoints specified in the ETS csv file. As OUTPUT, it automatically decodes the payload using the right datapoint specified in the ETS csv file.
+  > **If you haven't imported the ETS csv file**, the node acts as blind receiver/transmitter. In this case, beside the payload, you need to specity the datapoint to be transmitted to the KNX bus. As soon a telegram from the KNX bus arrives, beside RAW datagram, the node will try to automatic decode the datagram and outputs a payload.
 
-- **Nome**
+- **Node ame**
 
-  > Nome del nodo. Normalmente viene autocompilato usando il device name preso dal file ETS, se presente.
+  > Node's name.
 
 - **Topic**
-  > Il topic del nodo. Se vuoto, verrà usato l'**indirizzo di gruppo** (comportamento di Default).
+  > Node's topic. If empty, _Group Address_ value will be used.
 
-## OPZIONI AVANZATE
-
----
-
-### OUTPUT (invio datagrammi sul bus KNX)
-
-- **Tipo Output**
-
-  > <code>Scrittura</code>: il nodo invierà il payload al bus KNX come messaggio di "Scrittura" (standard). <code> Risposta </code>: il nodo invierà il payload al bus KNX come messaggio di "risposta" (nel caso in cui  tu voglia creare la tua "risposta" personalizzata, a una richiesta di lettura).
-
-- **Invia payload al bus KNX solo se modificato (filtro RBE)**
-
-  > Il filtro RBE trasmette i dati solo se il payload cambia. Il nodo scrive sul bus KNX solo se il messaggio ricevuto differisce dal valore corrente. Ad esempio, se la luce della cucina è accesa (true) e si invia nuovamente un messaggio true al nodo, il valore non verrà riscritto sul bus. Questo è utile per evitare loop, ma se devi inviare più volte un messaggio sempre uguale, disattiva il filtro.
-
-- **Leggi il valore alla connessione/riconnessione**
-  
-  > Alla connessione/riconnessione, il nodo invierà una richiesta di "lettura" all'indirizzo di gruppo specificato in <b> Indirizzo di gruppo </b> o, se hai selezionato <i>Modalità Universale</i>, su tutti gli indirizzi di gruppo specificati nel file ETS.
-
-
-
-### INPUT (ricezione datagrammi dal bus KNX)
-
-- **Reagisci solo se il payload del bus KNX è cambiato (filtro RBE)**
-
-  > Con il filtro RBE, il nodo riceve i dati solo se il datagramma che arriva dal bus KNX cambia differisce dal valore corrente. Ad esempio, se la luce della cucina è accesa (true) ed il nodo riceve un altro true dal bus KNX, il valore non verrà inviato al Flow.
-
-- **Reagisci all'evento GroupValue write**
-
-  > Normalmente i devices KNX inviano un "write" quando vogliono inviare un valore sul BUS KNX. Se selezioni questa opzione, le richieste di scrittura ricevute verranno ricevute dal nodo.
-
-- **Reagisci all'evento GroupValue response**
-
-  > I devices KNX inviano un "reponse" ogni qualvolta devono notificare uno stato, come ad esempio la risposta alla richiesta se una luce è accesa Se selezionato, le risposte ricevute verranno ricevute dal nodo.
-
-- **Reagisci all'evento GroupValue read**
-
-  > Puoi inviare una richiesta "read" se vuoi che un device ti risponda in merito al suo stato. Ad esempio puoi chiedere se una luce è accesa. Se selezionato, le richieste di lettura ricevute verranno ricevute dal nodo e questo può essere utilizzato per creare una risposta peronalizzata con un <i>Tipo di output</i>impostato su "Risposta". Guarda la Wiki, c'è un esempio di come creare un Virtual Device.
-
-- **Invio automatico del valore del nodo come risposta al bus KNX**
-
-  > Abilitato solo se l'opzione "Modalità universale" non è selezionata, funziona insieme a **Reagisci all'evento GroupValue read**. Se selezionato, ogni volta che il nodo riceve una richiesta di lettura dal bus, invia una risposta al bus KNX con il valore di payload memorizzato. Se il valore è sconosciuto/non inizializzato, invia il valore predefinito che hai indicato nella casella di testo.
+## ADVANCED OPTIONS
 
 ---
 
-## FORMATTAZIONE DEL VALORE DEI MESSAGGI CUSTOM KNX
+### OUTPUT (sends datagram to the KNX bus)
 
-Questa sezione consente di manipolare il valore proveniente da KNX BUS e di generare un payload formattato.</br>
+- **Output Type**
 
-### VALORI NUMERICI (le operazioni vengono eseguite in questo ordine)
+  > <code>Write</code>: the node will send the payload to the KNX bus as a 'write' message (standard). <code>Response</code>: the node will send the payload to the KNX bus as a 'response' message (in case you wish to create your own 'response', in response to a read request).
 
-- **Moltiplica**
+- **Send payload to KNX bus only if changed (RBE filter)**
 
-  > Moltiplicare o dividere il valore.
+  > The RBE (Report by Exception) filter, only passes on data if the payload has changed. The node writes to KNX bus only if the received msg.payload differs from the current value. For example, if the kitchen light is on (true) and you send again a msg.payload=true to the node, the value will not be written again to the bus. This is useful to avoid loops.
 
-- **Decimali**
+- **Send a GrpValue read once on connection/reconnect**
+  > On connection/reconnection, the node will send a 'read' request to the group address specified on the <b>Group Address</b> or, if <i>Universal mode (listen to all Group Addresses) (using ETS file)</i> is selected, on all group addresses specified on the ETS csv file.
 
-  > Seleziona il numero di decimali. Il valore verrà poi arrotondato.
 
-- **Negativi**
 
-  > A volte può essere necessario manipolare i valori negativi, se questi non hanno senso. Ad esempio, se hai una lavatrice spenta e un misuratore di potenza collegato, a volte il wattmetro mostra un valore negativo, ad esempio -0,4 Watt. Con questa opzione, è possibile inviare 0 ogni volta che il valore è negativo.
+### INPUT (listen to datagram from the KNX bus)
+
+- **React only if payload from KNX Bus is changed (RBE filter)**
+
+  > The RBE (Report by Exception) filter, only passes on data on the flow if the KNX Telegram coming from BUS has changed. The node starts a flow only if the received KNX Telegram differs from the current Payload. This is useful to avoid loops.
+
+- **React to event GroupValue write**
+
+  > When checked, received writeRequests will be notified
+
+- **React to event GroupValue response**
+
+  > When checked, received responses will be notified
+
+- **React to event GroupValue read**
+
+  > When checked, received read requests will be notified, this can be used to create your own response with a <i>Output Type</i> set to 'Response'. Messages for received **read** requests have a <code>msg.payload</code> and
+  > <code>msg.knx.rawValue</code> with value <code>null</code>.
+
+- **Auto send node value as response to the KNX Bus**
+  > Only enabled if "Universal mode (listen to all Group Addresses)" is not selected, it works in conjunction with **React to event GroupValue read** . When checked, whenever the node receives a read request from bus, it sends a response to the KNX Bus with the stored payload value. If the value is unknown/not initialized, it sends a default value you've selected in the text box.
+
+---
+
+## CUSTOM KNX MESSAGE VALUE FORMATTING
+
+This section allow you to manipulate the value coming from KNX BUS and to output a formatted payload to the flow.</p>
+### NUMERIC VALUES (operations are performed in order)
+
+- **Multiply**
+
+    > Multiply or divide the value.
+
+- **Decimals**
+
+    > Select how many decimals to keep. The value will then be rounded.
+
+- **Negatives**
+
+    > It can be sometime necessary to manipulate the negative values, if these doesn't make sense. For example, if you have a washing machine that is off, and a power meter attached to it, sometime the watt-meter shows a negative value, for example -0,4 Watt. With this option, you can send 0 everytime the value is negative.
 
 <br/>
 <br/>
 <p>
     <table style="font-size:12px">
         <tr>
-        <th colspan="2" style="font-size:14px">Spiegazione colori</th>
+        <th colspan="2" style="font-size:14px">Node status colors explanation</th>
         </tr>
         <tr>
         <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greendot.png"></img></td>
-        <td>Reagisci ad un evento Write.</td>
+        <td>React to event GroupValue write</td>
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greenring.png"></img></td>
-            <td>Protezione riferimento circolare. <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki" target="_blank">See this page.</a></td>
+            <td>Circular reference protection. <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki" target="_blank">See this page.</a></td>
         </tr>
         <tr>
         <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/bluedot.png"></img></td>
-        <td>Reagisci ad un evento Response.</td>
+        <td>React to event GroupValue response.</td>
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/bluering.png"></img></td>
-            <td>Invio automatico del valore al bus come "Response" <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Virtual-Device" target="_blank">Vedi Virtual Device.</a></td>
+            <td>Auto send node value as response to the BUS. <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Virtual-Device" target="_blank">See Virtual Device.</a></td>
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greudot.png"></img></td>
-            <td>Reagisci ad un evento read.</td>
+            <td>React to event GroupValue read.</td>
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greyring.png"></img></td>
-            <td>Filtro RBE: nessun telegramma inviato.</td>
+            <td>RBE filter: no telegrams has been sent.</td>
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/reddot.png"></img></td>
-            <td>Errore o disconnessione.</td>
+            <td>Error or disconnected.</td>
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/redring.png"></img></td>
-            <td>Nodo disabilitato per riferimento circolare.</td>
+            <td>Node DISABLED due to a circulare reference. <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki" target="_blank">See this page.</a></td>
         </tr>
     </table>
 </p>

@@ -2,84 +2,81 @@
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-1.-Gateway-configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
 
-Per poter interagire con il BUS KNX, devi configurare un gateway, che comunicherà con l'interfaccia o il router KNX/IP.
-Se usi un Router KNX/IP, lascia pure i valori predefiniti.
+To be able to interact with the KNX bus, you need to configure the Node's gateway. It stores the default ETH/KNX Router's multicast address as well as the default port. It should work with the default values.
 
-* **Nome**
-> Nome del nodo.
+* **Name**
+> Node name.
 
 * **Host**
-> Indirizzo IP dell'interfaccia KNX/IP, oppure indirizzo multicast di default 224.0.23.12. 
+> ETH/KNX Router/Interface multicast address.
 
 * **Port**
-> Porta dell'interfaccia/router KNX/IP; default 3671.
+> ETH/KNX Router's multicast port.
 
-* **Utilizza l'interfaccia locale**
-> Il nodo utilizzerà questa interfaccia locale per le comunicazioni. Lascia "Auto" per la selezione automatica. Se hai di più di una connessione LAN, ad esempio Ethernet e Wifi, ti consiglio vivamente di selezionare manualmente l'interfaccia, altrimenti non tutti i telegrammi UDP raggiungeranno node-red, quindi il nodo potrebbe non funzionare come previsto.
+* **Bind to local interface**
+> The Node will use this local interface for communications. Leave "Auto" for automatic selection. If you have more than one lan connection, for example Ethernet and Wifi, it's strongly recommended to manually select the interface, otherwise not all UDP telegram will reach your computer, thus the Node may not work as expected.
 
-## OPZIONI AVANZATE
+* **KNX Physical Address**
+> Local KNX physical addres, identifying the KNX device. Default "15.15.22". This is not a group address, this represents the unique address of a konnex device in a konnex installation.
 
-* **Indirizzo fisico KNX**
-> Indirizzo fisico locale KNX, che identifica il dispositivo KNX. Questo non è un indirizzo di gruppo, ma rappresenta l'indirizzo KNX univoco del nodo in un'installazione konnex.
+* **Echo sent message to all node with same Group Address**
+> When the your gateway is an **KNX/IP Interface** (not a KNX/IP Router) or a **knxd in unicast mode** and if you have more than one node on your flows, having the same *group address*, whenever you send a MSG to the node, the other nodes with same *group address* doesn't react to this sent message. Setting this option to *true* (default), the other nodes receive the telegram that has been sent. If you're using an KNX/IP Router as a gateway instead, this behaviour is already built into the gateway and **this option will be ignored**.
 
-* **Echo messaggi inviati su tutti i nodi con lo stesso indirizzo di gruppo**
-> Quando il gateway è **un'interfaccia KNX/IP** (non un router KNX / IP) o **knxd in modalità unicast** e se hai più di un nodo con lo stesso *indirizzo di gruppo*, ogni volta che si invia un MSG al nodo, gli altri nodi con lo stesso *indirizzo di gruppo* non reagiscono al messaggio inviato. Selezionando questa opzione (impostazione predefinita), gli altri nodi ricevono il telegramma che è stato inviato. Se invece usi un router KNX/IP come gateway, questo comportamento è già garantito dal gateway stesso e **questa opzione verrà ignorata**.
+* **Show last update day and time in status**
+> Display last update day and time, in the format (day, hh:mm:ss);
 
-* **Visualizza data e ora ultimo aggiornamento, nello statos**
-> Visualizza il giorno e l'ora dell'ultimo aggiornamento di stato (day, hh:mm:ss);
+* **Show device name in status (require "Listen all Group Address" is checked)**
+> Display device name in node status. This option is only taken in consideration if "Listen all Group Address" is checked. Displays the KNX device name.
 
-* **Visualizza il nome del dispositivo nello stato (richiede "Modalità universale" )**
-> Visualizza il nome del dispositivo, ad esempio "Luce soggiorno".
+* **Show datapoint in status**
+> Display the node's KNX Datapoint. 
 
-* **Visualizza il DPT nello stato**
-> Visualizza i Datapoints. 
+* **Suppress ACK request**
+> This option help compatibility with old Siemens SWG1 148-1AB22 IP Interface firmware and other EHT/KNX interfaces that does'nt like the ACK. Default "unchecked". Check it to help compatibility
 
-* **Sopprimi richieste ACK**
-> Questa opzione aiuta la compatibilità con i vecchi Siemens SWG1 148-1AB22 IP Interface e altre interfacce EHT/KNX, che non supportano l'ACK dei datagrammi.
+* **Loglevel**
+> Define the log level of the underling KNX library. Useful for debugging in case of problem. Normally, you don't need to change this. Normally, it's set to "Info"
 
-* **Livello log**
-> Livello di log dell'API knxultimate-api, che è il motore del nodo. Serve solo per ricercare eventuali problemi.
-
-* **Elenco nodi in tutti i flows**
-> Questa è una lista di tutti i nodi knx-ultimate che hai inserito nei tuoi flows. Ciò è utile, ad esempio, per copiare ciascun indirizzo di gruppo e incollarlo in una tabella di filtri del router KNX. Oppure puoi semplicemente verificare se hai aggiunto erroneamente due nodi knx-ultimate con lo stesso indirizzo di gruppo ma con un diverso datapointi.
+* **List of your nodes in all flows**
+> This is a list of all the knx-ultimate nodes, you inserted into your flows. This is useful, for example, to copy each group address and to paste it into a KNX Router filter table, for example. Or you can just check, if you wrongly added two knx-ultimate node with same Group Address but with different Datapoint.
 
 
-### LAVORARE CON IL FILE ETS CSV O ESF
-Invece di creare un nodo knx-ultimate per ogni indirizzo di gruppo da controllare, puoi importare il tuo file di indirizzi di gruppo **CSV** ETS o, a partire da V 1.1.35, anche un file **ESF** (se, ad esempio, hai solo ETS Inside) . Versioni ETS supportate: ETS 4 e successive. <br/>
-Il nodo knx-ultimate in cui hai selezionato **Modalità universale**, diventa un nodo di input/output universale, che conosce tutti i datapoints, gli indirizzi di gruppo e i nomi dei dispositivi (es: lampada soggiorno). Basta inviare il payload al nodo knx-ultimate che lo codificherà con il datapoint corretto e lo invierà al bus. Allo stesso modo, quando il nodo knx-ultimate riceve un telegramma dal bus, genera un payload decodificato usando il datapoint specificato nel file CSV o ESF ETS.
-A partire da **Versione 1.1.11**, è possibile utilizzare l'opzione **Modalità universale** senza la necessità di un file ETS CSV o ESF. È sufficiente passare un messaggio al nodo, contenente il tipo di datapoint e un valore. Inoltre, non appena il nodo riceve un telegramma dal bus KNX, proverà a decodificare il valore senza conoscere il tipo di datapoint. <br />
-**Nota**: * Il file esportato dell'indirizzo del gruppo CSV ETS *è l'opzione migliore, poiché contiene datapoints precisi che comprendono anche il sottotipo.* Il file esportato ESF, invece *è più semplice e non ha il sottotipo.*<br />
-Se puoi sceglieree entrambi, preferisci il **file CSV**, poiché l'ESF può portare a valori di output falsi. Controlla manualmente ed eventualmente modifica i datapoints ogni volta che importi il file **ESF**.
+### WORKING WITH THE ETS CSV OR ESF FILE
+Instead of create a knx-ultimate node for each Group Address to control, you can import your ETS csv group addresses file or, starting from V 1.1.35, an ESF file as well (If, for example,  you only have ETS Inside). Supported ETS versions: ETS 4 and onwards.<br/>
+Thanks to that, the knx-ultimate node where you selected **Universal mode (listen to all Group Addresses)**, becomes an universal input/output node, aware of all Datapoints, Group Addresses and Device's name (ex: Living Room Lamp). Just send the payload to the knx-ultimate node, and it'll encode it with the right datapoint and send it to the bus. Likewise, when the knx-ultimate node receives a telegram from the bus, it outputs a right decoded payload using the datapoint specified in the ETS CSV or ESF file.
+Starting from **Version 1.1.11**, you can use **Universal mode (listen to all Group Addresses)** option without the need of an imported ETS CSV or ESF File. You need to pass a message to the node, containing datapoint type and a value. As soon as the node receives a telegram from KNX Bus, it will output a RAW value and beside that, it will try to decode the value without knowing the datapoint type.<br />
+**Note**: *ETS CSV Group address exported file* is way the best option, because it contain a precise datapoints with subtype. *ETS ESF exported file* is simpler and it doesn't have the subtype.<br />
+If you can use both, please prefer the **ETS CSV Group address exported file**, because the ESF can lead to a false output values. Please manually check and eventually adjust the datapoints each time you import the **ESF** file.
 
-> Puoi lavorare con un mix di nodi knx-ultimate, alcuni con **Modalità universale** e altri no. Sei assolutamente libero!
+> You can work with a mix of knx-ultimate nodes, some with **Universal mode (listen to all Group Addresses)** checked and some not. You are absolutely free!
 
 
 <a href="https://youtu.be/I32_qG7yhFc"><img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/yt.png'></a>
 
 
 
-* **Importa indirizzi di gruppo ETS**
+* **ETS CSV Group Addresses List import**
 
-**Se l'indirizzo di gruppo non ha datapoint**
-> Se un indirizzo di gruppo che stai importando non ha Datapoint, è possibile decidere se interrompere ed annullare l'intero processo di importazione, oppure se aggiungere l'indirizzo di gruppo con un datapoint 1.001 "fake" e continuare l'importazione.<br/>
+**If Group Address has no Datapoint**
+> If a Group address has no Datapoint set in the ETS, you can select to stop and abort the entire import process, or to add the the affected Group Address with a fake datapoint 1.001 and continue import.<br/>
 
-**Come esportare l'ETS -> CSV <- Elenco indirizzi di gruppo**
-> Su ETS, fai clic sull'elenco degli indirizzi di gruppo, quindi fai clic con il pulsante destro del mouse e seleziona "esporta indirizzi di gruppo". Nella finestra di esportazione, seleziona queste opzioni: <br />
-> **Formato di output**: CSV <br />
-> **Formato CSV**: 1/1 Nome / Indirizzo <br />
-> **Esporta con riga di intestazione**: selezionato <br />
-> **Separatore CSV**: Tabulatore. <br />
-> Quindi incolla qui il contenuto del file. <br />
-> Nota che il FILE CSV ETS deve contenere i datapoints per tutti gli indirizzo di gruppo. <br />
-> Il nodo analizza il tuo FILE CSV ETS prima di usarlo e ti dirà i risultati nella SCHEDA DEBUG della pagina Node-Red. <br />
-> Il risultato può essere di due tipi: **ERRORE** e **AVVISO** <br />
-> **ERRORE** si verifica quando non hai specificato un datapoint per un indirizzo di gruppo. Questo è un errore critico e interrompe il processo di importazione del FILE CSV ETS. <br />
-> **AVVISO** si verifica quando non hai specificato un sottotipo di un Datapoint. In questo caso il parser del nodo ne aggiungerà uno predefinito, ma ti avverte che devi guardare e correggere il Datapoint, aggiungendo un sottotipo. Un sottotipo è il numero che si trova alla destra del "." in un Datapoint (es: 5.**001**).
+**How to export the ETS -> CSV <- Group Addresses List**
+> On ETS, click the group addresses list, then right click, then select 'export group addresses'. On the export window, select these options: <br />
+> **Output Format**: CSV <br />
+> **CSV Format**: 1/1 Name/Address <br />
+> **Export with header line**: checked <br />
+> **CSV Separator**: Tabulator.  <br />
+> Then paste the file content here. <br />
+> Note that the ETS CSV FILE must contain the Datapoints for each Group Address.  <br />
+> The node parses your ETS CSV FILE prior to use it and will tell you the results in the DEBUG TAB of Node-Red page. <br />
+> The result can be of two types: **ERROR** and **WARNING** <br />
+> **ERROR** occurs when a Datapoint is not specified for a Group Address. This is a critical error and stops the process of importing the ETS CSV FILE. <br />
+> **WARNING** occurs when a Datapoint's subtype is not specified. In this case the node parser will append a default one, but warns you that you shoult watch and correct the Datapoint, by adding a subtype. A Subtype is the number staying at the right of the "." in a Datapoint (ex: 5.001).
 
-**Come esportare il file ETS -> ESF <- Elenco indirizzi di gruppo**
-> Nella finestra ETS, seleziona il tuo progetto, quindi fai clic sull'icona di esportazione (l'icona con la freccia su) <br/>
-> Seleziona l'opzione per esportare il progetto nel formato ESF (e **non** il predefinito .knxprod) <br />
-> Quindi copia il contenuto del file e incollalo nel campo "Elenco indirizzi gruppo ETS" della configurazione del gateway.
+**How to export the ETS -> ESF <- Group Addresses List**
+> On ETS window, select your project, then click the export icon (the icon with the up arrow)<br />
+> Select to export the project in ESF format (not the default .knxprod)<br />
+> Then copy the file content and paste it into the gateway config "ETS group address list" field.
 
 
 <p>

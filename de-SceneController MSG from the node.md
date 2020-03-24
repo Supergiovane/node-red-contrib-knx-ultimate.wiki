@@ -1,13 +1,13 @@
-## MESSAGGI IN USCITA DAL CONTROLLER SCENE
+## MESSAGE OUTPUT FROM THE SCENE CONTROLLER NODE
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-MSG-from-the-node"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-SceneController-MSG-from-the-node"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SceneController-MSG-from-the-node"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
 
 <pre>
 msg = {
-    topic: "Controller scene" <i>(Contiene il topic).</i>
-    recallscene: true <i>(<b>true</b> se è stata richiamata una scena, altrimenti <b>false</b>).</i> 
-    savescene: false <i>(<b>true</b> se è stata salvata una scena, altrimenti <b>false</b>).</i> 
+    topic: "Scene Controller" <i>(Contains the node's topic, for example "MyTopic").</i>
+    recallscene: true <i>(<b>true</b> if a scene has been recalled, otherwise <b>false</b>).</i> 
+    savescene: false <i>(<b>true</b> if a scene has been saved, otherwise <b>false</b>).</i> 
 }
 </pre>
 <br/>
