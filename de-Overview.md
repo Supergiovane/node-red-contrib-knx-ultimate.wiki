@@ -1,7 +1,7 @@
 ![Logo](https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/logo-big.png)
 
 
-Dieser Knoten verwendet die Bibliothek knx.js, um eine Operation zum KNX-Bus durchzuführen und ein Telegramm vom KNX-Bus zu lesen.
+Dieser Knoten führen Operationen zum KNX-Bus durch und Telegramme vom KNX-Bus lesen/schreiben.
 Dazu ist ein KNX ETH Router obligatorisch. Wenn Sie hier sind, haben Sie wahrscheinlich bereits einen und Sie haben wahrscheinlich bereits andere knx-Knoten von npm ausprobiert.
 Ich hoffe, Ihnen gefällt dies, denn ich habe große Anstrengungen unternommen, um das zu tun, was ich wirklich brauchte, einen kopier- / einfügefreundlichen Knoten mit vielen Funktionen und der Möglichkeit, die exportierten ETS-CSV-Gruppenadressen zu verwenden.
 In der Navigationsleiste können Sie die gewünschte Wiki-Seite auswählen.
