@@ -1,0 +1,35 @@
+<!-- <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/simple2.png" width="40%"><br/> -->
+# Logger
+
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Logger-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
+
+**What does it do?**
+The Logger node records all telegrams and outputs it in an ETS bus monitor XML compatible file. <br/>
+You can save the file on disk or send it to an FTP server, for example. The file can be then read by your ETS, for example for diagnostic or for a replay of the telegrams.
+<br/> <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample" target="_blank">Examples are here.</a>
+
+
+## SETTINGS
+
+* **Gateway**
+> Selected KNX gateway.
+
+* **Topic**
+> The topic of the node.
+
+* **Name**
+> Node's name.
+
+## ETS compatible BUS Diagnostic File
+***
+
+* **Auto start timer**
+> Starts the timer automatically on deploy or on node-red start.
+
+* **Output new XML every (in minutes)**
+> The time, in minutes, which the Logger will output the ETS XML bus monitor compatible file.
+
+* **Max number of rows in XML (0 = no limit)**
+> This represents the maximum number of line, that the XML file can contain in the interval specified above. Put 0 not to limit the number of rows in the file.
