@@ -37,7 +37,14 @@
 
 - **Tipo Output**
 
-  > <code>Scrittura</code>: il nodo invierà il payload al bus KNX come messaggio di "Scrittura" (standard). <code> Risposta </code>: il nodo invierà il payload al bus KNX come messaggio di "risposta" (nel caso in cui  tu voglia creare la tua "risposta" personalizzata, a una richiesta di lettura).
+  > <code>Scrittura</code>: il nodo invierà il payload al bus KNX come messaggio di "Scrittura" (standard). <br/>
+  > <code> Risposta </code>: il nodo invierà il payload al bus KNX come messaggio di "risposta" (nel caso in cui  tu voglia creare la tua "risposta" personalizzata, a una richiesta di lettura).
+
+- **Passa msg di ingresso sull'uscita**
+
+  > <code>No</code>: il messaggio in ingresso non verrà passato in uscita.<br/>
+  > <code>Si</code>: il messaggio in ingresso, verrà unito al messaggio in uscita.<br/>
+  > <code>Si, ma metti il msg in ingresso, nella proprietà msg.inputmessage del messaggio in uscita</code>: il messaggio in ingresso verrà unito a quello in uscita, ma verrà inserito nella proprietà msg.inputmessage del messaggio in uscita. Questo è utile nel caso le proprietà del messaggio in ingresso, abbiano dei nomi uguali a quelli del messaggio in uscita di knx-ultimata, che potrebbero portare a dei comportamenti non voluti.
 
 - **Invia payload al bus KNX solo se modificato (filtro RBE)**
 
