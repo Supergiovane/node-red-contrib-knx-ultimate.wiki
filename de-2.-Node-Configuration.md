@@ -33,18 +33,18 @@
 
 ---
 
+- **Input msg passthrough**
+
+  > <code>No</code>: the input message will not be passed to the.<br/>
+  > <code>Yes</code>: the input message will be merged with the output message.<br/>
+  > <code>Yes, but put the input msg into msg.inputmessage property of the output message</code>: the input message will be merged with the output message, but into a separate msg.inputmessage property. This is useful if the input message has property names in conflict with the knx-ultimte output message properties.
+
 ### OUTPUT (sends datagram to the KNX bus)
 
 - **Output Type**
 
   > <code>Write</code>: the node will send the payload to the KNX bus as a 'write' message (standard). <br/>
   > <code>Response</code>: the node will send the payload to the KNX bus as a 'response' message (in case you wish to create your own 'response', in response to a read request).
-
-- **Input msg passthrough**
-
-  > <code>No</code>: the input message will not be passed to the.<br/>
-  > <code>Yes</code>: the input message will be merged with the output message.<br/>
-  > <code>Yes, but put the input msg into msg.inputmessage property of the output message</code>: the input message will be merged with the output message, but into a separate msg.inputmessage property. This is useful if the input message has property names in conflict with the knx-ultimte output message properties.
 
 - **Send payload to KNX bus only if changed (RBE filter)**
 
