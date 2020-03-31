@@ -1,4 +1,4 @@
-# Samples
+# Samples / Beispiele / Esempi
 
 **MAIN KNX DEVICE**
   * [Sample Switch Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Switch-light)
