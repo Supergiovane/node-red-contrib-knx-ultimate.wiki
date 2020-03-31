@@ -61,7 +61,7 @@ Se puoi sceglieree entrambi, preferisci il **file CSV**, poiché l'ESF può port
 * **Importa indirizzi di gruppo ETS**
 
 **Se l'indirizzo di gruppo non ha datapoint**
-> Se un indirizzo di gruppo che stai importando non ha Datapoint, è possibile decidere se interrompere ed annullare l'intero processo di importazione, oppure se aggiungere l'indirizzo di gruppo con un datapoint 1.001 "fake" e continuare l'importazione.<br/>
+> Se un indirizzo di gruppo che stai importando non ha Datapoint, è possibile decidere se interrompere ed annullare l'intero processo di importazione, se saltare l'indirizzo di gruppo, oppure se aggiungere l'indirizzo di gruppo con un datapoint booleano e continuare l'importazione.<br/>
 
 **Come esportare l'ETS -> CSV <- Elenco indirizzi di gruppo**
 > Su ETS, fai clic sull'elenco degli indirizzi di gruppo, quindi fai clic con il pulsante destro del mouse e seleziona "esporta indirizzi di gruppo". Nella finestra di esportazione, seleziona queste opzioni: <br />

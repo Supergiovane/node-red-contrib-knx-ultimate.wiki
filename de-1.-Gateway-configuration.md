@@ -58,7 +58,7 @@ If you can use both, please prefer the **ETS CSV Group address exported file**, 
 * **ETS CSV Group Addresses List import**
 
 **If Group Address has no Datapoint**
-> If a Group address has no Datapoint set in the ETS, you can select to stop and abort the entire import process, or to add the the affected Group Address with a fake datapoint 1.001 and continue import.<br/>
+> If a Group address has no Datapoint set in the ETS, you can select to stop and abort the entire import process, to skip the affected group address, or to add the the affected Group Address with a fake datapoint and continue import.<br/>
 
 **How to export the ETS -> CSV <- Group Addresses List**
 > On ETS, click the group addresses list, then right click, then select 'export group addresses'. On the export window, select these options: <br />
