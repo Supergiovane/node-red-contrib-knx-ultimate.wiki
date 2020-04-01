@@ -95,6 +95,7 @@ Vedrai che TUTTI i dispositivi, i software di controllo, i sistemi di visualizza
 
 - Metti una cuffia in testa, con buona musica, apri ETS e inizia ad aggiungere datapointss.
 - Oppure ... importa il file csv ETS selezionando l'opzione **Se l'indirizzo di gruppo non ha datapoint**, su **Importa con un finto datapoint 1.001 (Non raccomandato)**.
+- Ricorda di impostare il datapoint completo (tipo principale + sottotipo), altrimenti verrà impostato un sottotipo di default. Vedi qui ![Subtype pic](https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/subtype.png)
 
 </details>
 

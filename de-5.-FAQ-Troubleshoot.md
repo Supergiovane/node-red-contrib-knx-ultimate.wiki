@@ -97,6 +97,7 @@ You'll see that ALL devices, control software, visualization systems and all the
 
 - Put an headphone on your head, with good music, open ETS and start adding datapoints.
 - Or... import ETS csv file by selecting the option "if Group Address has no Datapoint", to "Import with a fake 1.001 datapoint (Not recommended)". 
+- Remember to set the FULL datapoint (main type + subtype), otherwise the importer will set a default .001 subtype. Please see this image ![Subtype pic](https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/subtype.png)
 
 </details>
 
