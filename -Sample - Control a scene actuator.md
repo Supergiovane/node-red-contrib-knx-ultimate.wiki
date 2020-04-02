@@ -1,13 +1,16 @@
-# Samples
+# Scene actuator controller
 
 ## CONTROLLING A SCENE ACTUATOR
-The node is able to control a scene actuator, having group addres with Datapoint 18.001<br/>
+The node is able to control a scene actuator already present and configured in your KNX installation, having group addres with Datapoint 18.001<br/>
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/scenecontrollerdpt18.png" width="90%"><br/>
 
 
-**Recall and save scenes**
-To recall a scene via a scene actuator, simply pass this to the node:
+**Copy this code and paste it into your flow**
+
+<details><summary>View code</summary>
+
+> Adjust the nodes according to your setup
 
 <code>
 [
@@ -128,5 +131,17 @@ To recall a scene via a scene actuator, simply pass this to the node:
     }
 ]
 </code>
+</details>
 
+<br/>
+<br/>
+<br/>
 
+**Function node to recall or save a scene from/to a scene actuator**
+```javascript
+// To save and recall scene, use payload:{"save_recall":0, "scenenumber":2}
+// save_recall = 0 recalls the scene
+// save_recall = 1 saves the scene
+// scenenumber is the number of the scene to be recalled or saved
+return {payload:{"save_recall":0, "scenenumber":2}};
+```
