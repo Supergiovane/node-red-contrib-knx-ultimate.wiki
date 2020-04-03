@@ -4,7 +4,7 @@
 * [Overview](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki)
 * [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md)
 * [FAQ + Troubleshoot](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/5.-FAQ-Troubleshoot)
-* [Security best practices](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/SECURITY.md)
+* [Security best practices](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY)
 * **KNX-ULTIMATE**
   * [Gateway CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration)
   * [Knx-Ultimate CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/2.-Node-Configuration)
@@ -38,7 +38,7 @@
 * [Overview](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Overview)
 * [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md)
 * [FAQ + Probleme erledigen](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-5.-FAQ-Troubleshoot)
-* [Security best practices](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/de-SECURITY.md)
+* [Security best practices](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-SECURITY)
 * **KNX-ULTIMATE**
   * [Gateway CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-1.-Gateway-configuration)
   * [Knx-Ultimate CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-2.-Node-Configuration)
@@ -72,7 +72,7 @@
 * [Iniziamo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Overview)
 * [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md)
 * [FAQ e risoluzione problemi](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-5.-FAQ-Troubleshoot)
-* [Sicurezza domotica](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/it-SECURITY.md)
+* [Sicurezza domotica](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SECURITY)
 * **KNX-ULTIMATE**
   * [CONFIG Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration)
   * [CONFIG nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-2.-Node-Configuration)
