@@ -13,31 +13,31 @@ To be able to interact with the KNX bus, you need to configure the Node's gatewa
 * **Port**
 > ETH/KNX Router's multicast port.
 
-* **Bind to local interface**
+* **An lokale Netzwerk-Schnittstelle binden**
 > The Node will use this local interface for communications. Leave "Auto" for automatic selection. If you have more than one lan connection, for example Ethernet and Wifi, it's strongly recommended to manually select the interface, otherwise not all UDP telegram will reach your computer, thus the Node may not work as expected.
 
-* **KNX Physical Address**
+* **KNX-Adresse**
 > Local KNX physical addres, identifying the KNX device. Default "15.15.22". This is not a group address, this represents the unique address of a konnex device in a konnex installation.
 
-* **Echo sent message to all node with same Group Address**
+* **Echo von gesendeten Telegram an alle Nodes mit gleichen Gruppenadressen**
 > When the your gateway is an **KNX/IP Interface** (not a KNX/IP Router) or a **knxd in unicast mode** and if you have more than one node on your flows, having the same *group address*, whenever you send a MSG to the node, the other nodes with same *group address* doesn't react to this sent message. Setting this option to *true* (default), the other nodes receive the telegram that has been sent. If you're using an KNX/IP Router as a gateway instead, this behaviour is already built into the gateway and **this option will be ignored**.
 
-* **Show last update day and time in status**
+* **Tag und Uhrzeit des letzten Updates im Status anzeigen**
 > Display last update day and time, in the format (day, hh:mm:ss);
 
-* **Show device name in status (require "Listen all Group Address" is checked)**
+* **Gerätenamen im Status anzeigen ("Alle Gruppenadressen abhören" erforderlich)**
 > Display device name in node status. This option is only taken in consideration if "Listen all Group Address" is checked. Displays the KNX device name.
 
-* **Show datapoint in status**
+* **Datenpunkt im Status anzeigen**
 > Display the node's KNX Datapoint. 
 
-* **Suppress ACK request**
+* **ACK-Anfrage unterdrücken**
 > This option help compatibility with old Siemens SWG1 148-1AB22 IP Interface firmware and other EHT/KNX interfaces that does'nt like the ACK. Default "unchecked". Check it to help compatibility
 
 * **Loglevel**
 > Define the log level of the underling KNX library. Useful for debugging in case of problem. Normally, you don't need to change this. Normally, it's set to "Info"
 
-* **List of your nodes in all flows**
+* **Liste aller KNX-Ultimate Nodes in allen Flows**
 > This is a list of all the knx-ultimate nodes, you inserted into your flows. This is useful, for example, to copy each group address and to paste it into a KNX Router filter table, for example. Or you can just check, if you wrongly added two knx-ultimate node with same Group Address but with different Datapoint.
 
 
@@ -55,9 +55,9 @@ If you can use both, please prefer the **ETS CSV Group address exported file**, 
 
 
 
-* **ETS CSV Group Addresses List import**
+* **Import der ETS-Gruppenadressliste in CSV Format**
 
-**If Group Address has no Datapoint**
+**Wenn die Gruppenadresse keinen Datenpunkt hat**
 > If a Group address has no Datapoint set in the ETS, you can select to stop and abort the entire import process, to skip the affected group address, or to add the the affected Group Address with a fake datapoint and continue import.<br/>
 
 **How to export the ETS -> CSV <- Group Addresses List**

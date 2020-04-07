@@ -23,28 +23,28 @@ You can send an Email to the KNX installer responsible to your Building, or you 
 > Selected KNX gateway.
 
 * **Check level**
-> ***Ethernet level*** : *(May not work with KNX/IP Inferfaces or knxd, but works everytime with **KNX/IP Routers**)<br/>* Basic check thus very useful. It checks the connection between KNX-Ultimate Gateway and your KNX/IP Router/Interface<br/>
+> ***Nur Ethernet (Standard) mit einer gefälschten Gruppenadresse zur Überwachung. Funktioniert besser mit KNX/IP-Routern*** : *(May not work with KNX/IP Inferfaces or knxd, but works everytime with **KNX/IP Routers**)<br/>* Basic check thus very useful. It checks the connection between KNX-Ultimate Gateway and your KNX/IP Router/Interface<br/>
 Set the **Group Address to monitor** to a fake, not existant, not real Group Address. This avoids a real KNX Device with this group address to respond.<br/>
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/WatchDogEthernetLevel.png" width="90%"><br/>
 
-> ***Ethernet and KNX TP level*** : Complete check. It works either with KNX/IP Routers and KNX/IP Interfaces (as well as knxd). By using a physical KNX device responding to a read request (for example a light actuator having a status group address set), it checks the connection between KNX-Ultimate and this physical KNX device, by issuing a read request and by awaiting a response telegram from this device. Any error on the ethernet trunk or on the KNX Twisted Pair trunk will be notified. To setup this check level, you need to reserve a Group Address and add it to a "Status" output of your KNX Actuator. For example, if you have a light actuator, it has for sure a "light status" output that can **respond** to a **read request**.<br/>
+> ***Ethernet + KNX Twisted Pair, mit einem echten KNX-Gerät*** : Complete check. It works either with KNX/IP Routers and KNX/IP Interfaces (as well as knxd). By using a physical KNX device responding to a read request (for example a light actuator having a status group address set), it checks the connection between KNX-Ultimate and this physical KNX device, by issuing a read request and by awaiting a response telegram from this device. Any error on the ethernet trunk or on the KNX Twisted Pair trunk will be notified. To setup this check level, you need to reserve a Group Address and add it to a "Status" output of your KNX Actuator. For example, if you have a light actuator, it has for sure a "light status" output that can **respond** to a **read request**.<br/>
 About this picture, in ETS, assign an Output of this Gira KNX Actuator to a Light **Status** (for example 12/0/0). Every time the Watchdog node asks for the status, the Gira KNX Actuator will respond. The WatchDog then know, that your KNX Twisted Pair connection is up and running.<br/>
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/WatchDogEthernetKNXTPLevel.png" width="90%"><br/>
 
-* **Group Address to monitor**
+* **Gruppenadresse monitor**
 > The node will send a telegram to this address and monitors the message flowing through the KNX BUS.
 
 * **Name**
 > Node's name.
 
-* **Auto start the watchdog timer**
+* **Watchdog-Timer automatisch starten**
 > The watchdog timer starts automatically on deploy or on node-red start.
 
-## ADVANCED OPTIONS
+## Erweiterte Optionen
 ***
 
-* **Retry interval (in seconds)**
+* **Wiederholungsintervall (in Sekunden)**
 > The node sends a telegram to the KNX bus at this time interva, in seconds. For example, <b>6</b> indicates that the telegram is sent every 6 seconds.
 
-* **Number of retry before giving an error**
+* **Anzahl der Wiederholungen, bevor ein Fehler ausgegeben wird**
 > After the telegram has been sent for this amount of times, without any response from KNX Bus, the node throws an error on output pin 2.
