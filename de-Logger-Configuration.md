@@ -26,11 +26,11 @@ You can save the file on disk or send it to an FTP server, for example. The file
 ## ETS compatible BUS Diagnostic File
 ***
 
-* **Auto start timer**
+* **Timer für automatischen Start**
 > Starts the timer automatically on deploy or on node-red start.
 
-* **Output new XML every (in minutes)**
+* **Schreibe eine XML Datei jede (in Minuten)**
 > The time, in minutes, which the Logger will output the ETS XML bus monitor compatible file.
 
-* **Max number of rows in XML (0 = no limit)**
+* **Maximale Anzahl von Zeilen im XML (0 = keine Begrenzung)**
 > This represents the maximum number of line, that the XML file can contain in the interval specified above. Put 0 not to limit the number of rows in the file.
