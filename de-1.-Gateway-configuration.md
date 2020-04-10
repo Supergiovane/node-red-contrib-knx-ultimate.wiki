@@ -8,10 +8,10 @@ To be able to interact with the KNX bus, you need to configure the Node's gatewa
 > Node name.
 
 * **Host**
-> ETH/KNX Router/Interface multicast address.
+> ETH/KNX Router multicast address or Interface IP address.
 
 * **Port**
-> ETH/KNX Router's multicast port.
+> ETH/KNX Router/Interface port.
 
 * **An lokale Netzwerk-Schnittstelle binden**
 > The Node will use this local interface for communications. Leave "Auto" for automatic selection. If you have more than one lan connection, for example Ethernet and Wifi, it's strongly recommended to manually select the interface, otherwise not all UDP telegram will reach your computer, thus the Node may not work as expected.
