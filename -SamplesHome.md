@@ -22,6 +22,9 @@
 **LOGGER NODE**
   * [Sample WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)
 
+**YOUTUBE SAMPLES**
+* [Youtube samples](https://www.youtube.com/playlist?list=PL9Yh1bjbLAYpfy1Auz6CKDfXUusgMwOQr)
+
 <br/>
 <br/>
 <br/>
