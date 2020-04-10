@@ -54,7 +54,7 @@ Se puoi sceglieree entrambi, preferisci il **file CSV**, poiché l'ESF può port
 > Puoi lavorare con un mix di nodi knx-ultimate, alcuni con **Modalità universale** e altri no. Sei assolutamente libero!
 
 
-<a href="https://youtu.be/I32_qG7yhFc"><img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/yt.png'></a>
+<a href="https://youtu.be/egRbR_KwP9I"><img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/yt.png'></a>
 
 
 

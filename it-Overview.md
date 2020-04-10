@@ -81,5 +81,5 @@ Invece di creare un nodo knx-ultimate per ogni indirizzo di gruppo da controllar
 Grazie a ciò, il nodo knx-ultimate in cui è stato selezionato **Modalità universale**, diventa un nodo di input / output universale, in grado di decodificare tutti i datapoints, indirizzi di gruppo e nomi dei dispositivi (ad esempio: Lampada soggiorno). Basta inviare il payload al nodo knx-ultimate; lo codificherà con il datapoint corretto e lo invierà al bus. Allo stesso modo, quando il nodo knx-ultimate riceve un telegramma dal bus, invierà al tuo flow un payload decodificato  usando il datapoint specificato nel file ETS.
 > Puoi lavorare con un mix di nodi knx-ultimate, alcuni con **Modalità universale** selezionati e altri no. Sei assolutamente libero! Guarda questo video di YouTube
 
-<a href="https://youtu.be/I32_qG7yhFc"><img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/yt.png' width='60%'></a>
+<a href="https://youtu.be/egRbR_KwP9I"><img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/yt.png' width='60%'></a>
 
