@@ -7,8 +7,8 @@ To be able to interact with the KNX bus, you need to configure the Node's gatewa
 * **Name**
 > Node name.
 
-* **Host**
-> ETH/KNX Router multicast address or Interface IP address.
+* **Gateway IP**
+> ETH/KNX Router multicast address or Interface unicast IP address, with type auto discovery. **Yes but what must i put in there?** If you have an KNX/IP interface, use the interface's IP address, for example 1982.168.1.22, otherwise, if you have a KNX/IP router, put the multicast address 224.0.23.12.
 
 * **Port**
 > ETH/KNX Router/Interface port.
