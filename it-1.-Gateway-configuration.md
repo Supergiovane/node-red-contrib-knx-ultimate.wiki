@@ -9,7 +9,7 @@ Se usi un Router KNX/IP, lascia pure i valori predefiniti.
 > Nome del nodo.
 
 * **IP Gateway**
-> Indirizzo IP unicast dell'interfaccia KNX/IP, oppure indirizzo multicast del router, il nodo rileverà automaticamente se l'indirizzo è unicast o multicast. **Si ma in pratica, cosa devo inserire?** Se hai un'interfaccia KNX/IP, inserisci l'indirizzo fisico dell'interfaccia, ad esempio 192.168.1.22, altrimenti, se hai un router KNX/IP, digita l'indirizzo multicast di default 224.0.23.12.
+> Indirizzo IP unicast dell'interfaccia KNX/IP, oppure indirizzo multicast del router, il nodo rileverà automaticamente se l'indirizzo è unicast o multicast. **Sì ma in pratica, cosa devo inserire?** Se hai un'interfaccia KNX/IP, inserisci l'indirizzo fisico dell'interfaccia, ad esempio 192.168.1.22, altrimenti, se hai un router KNX/IP, digita l'indirizzo multicast di default 224.0.23.12.
 
 * **Port**
 > Porta dell'interfaccia/router KNX/IP; default 3671.
