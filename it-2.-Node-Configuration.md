@@ -44,7 +44,8 @@
 - **Tipo Output**
 
   > <code>Scrittura</code>: il nodo invierà il payload al bus KNX come messaggio di "Scrittura" (standard). <br/>
-  > <code> Risposta </code>: il nodo invierà il payload al bus KNX come messaggio di "risposta" (nel caso in cui  tu voglia creare la tua "risposta" personalizzata, a una richiesta di lettura).
+  > <code>Risposta </code>: il nodo invierà il payload al bus KNX come messaggio di "risposta" (nel caso in cui  tu voglia creare la tua "risposta" personalizzata, a una richiesta di lettura).
+  > <code>Lettura</code>: il nodo invia una richiesta di lettura sul bus KNX (quindi poi aspettati un telegramma di "risposta" dal device interrogato). Puoi passare come input al nodo qualsiasi payload. Non importa, tanto non verrà preso in considerazione.
 
 - **Invia payload al bus KNX solo se modificato (filtro RBE)**
 

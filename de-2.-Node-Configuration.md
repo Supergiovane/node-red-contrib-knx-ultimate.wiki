@@ -45,6 +45,7 @@
 
   > <code>Schreiben</code>: the node will send the payload to the KNX bus as a 'write' message (standard). <br/>
   > <code>Antworten</code>: the node will send the payload to the KNX bus as a 'response' message (in case you wish to create your own 'response', in response to a read request).
+  > <code>Lesen</code>: Der Knot sendet eine Leseanforderung an den KNX-Bus (Sie erwarten dann ein Telegramm vom Typ "Antwort" vom abgefragten Gerät). Sie können alles als Payload übergeben. Es spielt keine Rolle, wir kümmern uns nicht um Payload.
 
 - **Payload nur bei Änderung an den KNX-BUS senden (RBE-Filter)**
 
