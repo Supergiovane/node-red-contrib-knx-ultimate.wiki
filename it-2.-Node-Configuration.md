@@ -15,7 +15,7 @@
 
 - **Datapoint**
 
-  > Datapoint (DPT). Può essere cambiato direttamente inviando un messaggio al nodo, specificando <code>msg.knx.dpt</code>.</dd>
+  > Datapoint (DPT). Può essere cambiato direttamente inviando un messaggio al nodo, specificando <code>msg.dpt</code>.</dd>
 
 - **Modalità Universale (Ascolta tutti gli indirizzi di gruppo)**
 

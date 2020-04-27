@@ -15,7 +15,7 @@
 
 - **Datenpunkt**
 
-  > KNX datapoint type (DPT). It can be overridden by <code>msg.knx.dpt</code>.</dd>
+  > KNX datapoint type (DPT). It can be overridden by <code>msg.dpt</code>.</dd>
 
 - **Universalmodus (alle Gruppenadressen lesen)**
 
