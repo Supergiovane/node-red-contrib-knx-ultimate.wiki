@@ -11,7 +11,7 @@
 
 - **Indir. Gruppo**
 
-  > Indirizzo di gruppo. Per esempio 0/0/1, del node KNX-Ultimate. Può essere cambiato direttamente inviando un messaggio al nodo, specificando <code>msg.knx.destination</code>.
+  > Indirizzo di gruppo. Per esempio 0/0/1, del node KNX-Ultimate. Può essere cambiato direttamente inviando un messaggio al nodo, specificando <code>msg.destination</code>.
 
 - **Datapoint**
 
