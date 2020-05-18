@@ -34,6 +34,9 @@ To be able to interact with the KNX bus, you need to configure the Node's gatewa
 * **ACK-Anfrage unterdrücken**
 > This option help compatibility with old Siemens SWG1 148-1AB22 IP Interface firmware and other EHT/KNX interfaces that does'nt like the ACK. Default "unchecked". Check it to help compatibility
 
+* **Verzögerung zwischen jedem Telegramm (in Millisekunden)**
+> This option allows you to specify a delay between each telegram sent to the KNX BUS. Increase the delay if your KNX/IP Interface/Router has trouble receiving ethernet telegrams, or in the ETS debugger, some telegrams are missing. The default is 50. The other option **und weitere Verzögerung nur zwischen -lese- Telegrammen multiplizieren** it's useful if you want to further increase the delay **only** between *read* telegrams, having lower proirity. For example, if you set the delay to ***50ms***, and set this value to ***10x***, you'll have a delay of 500ms between *read* telegrams. The delay between other *write* and *response* telegrams, remains 50ms.
+
 * **Loglevel**
 > Define the log level of the underling KNX library. Useful for debugging in case of problem. Normally, you don't need to change this. Normally, it's set to "Info"
 

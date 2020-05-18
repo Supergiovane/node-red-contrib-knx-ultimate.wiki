@@ -37,6 +37,9 @@ Se usi un Router KNX/IP, lascia pure i valori predefiniti.
 * **Sopprimi richieste ACK**
 > Questa opzione aiuta la compatibilità con i vecchi Siemens SWG1 148-1AB22 IP Interface e altre interfacce EHT/KNX, che non supportano l'ACK dei datagrammi.
 
+* **Pausa tra l'invio di un telegramma ed un altro (in millisecondi)**
+> Questa opzione permette di impostare il ritardo tra l'invio di un telegramma e l'altro, verso il BUS KNX. Aumenta il ritardo se la tua interfaccia KNX/IP  oppure il tuo router KNX/IP hanno problemi a gestire grandi quantità di telegrammi al secondo, oppure se nel debugger ETS, non vedi arrivare qualche telegramma. Il valore predefinito è 50. L'opzione vicina **e moltiplica ritardo solo tra telegrammi -read- di** è utile se vuoi ulteriormente incrementare il ritardo **solamente** tra telegrammi di *lettura*, che hanno già di per sè bassa priorità. Per esempio, se imposti il ritardo tra telegrammi a ***50ms***, ed imposti questo valore a ***10x***, avrai un ritardo tra i telegrammi di *lettura* di 500ms. Il ritardo tra gli altri telegrammi *scrittura* e *risposta* rimarrà invece di 50ms.
+
 * **Livello log**
 > Livello di log dell'API knxultimate-api, che è il motore del nodo. Serve solo per ricercare eventuali problemi.
 
