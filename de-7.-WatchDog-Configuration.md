@@ -10,7 +10,7 @@
 2. Programmatically changes the Configuration Node parameters, thus the connection to your KNX/IP Router/Interface (for example, if you have 2 KNX/IP Routers and you want to switch between the two for connection backup). <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog" target="_blank">See here how to do.</a>
 
 **Ethernet level and KNX Twisted Pair level checks**
-The WatchDog has two check levels. The first, checks only the connection between knx-Ultimate and the KNX/IP Router/Interface. The second checks the entire route, from knx-Ultimate Gateway node to ethernet, then to KNX TP media and vice versa; this implies the use of a physical device, responding to a read requests.<br/><br/>
+The WatchDog has two check levels. The first, checks only the connection between knx-Ultimate and the KNX/IP Interface. The second one, checks the entire route, from knx-Ultimate Gateway node to ethernet, then to KNX TP media and vice versa; this implies the use of a physical device, responding to a read requests.<br/><br/>
 
 
 The WatchDog node is a powerfull node for signalling errors and connection problems. <br/>
@@ -23,8 +23,7 @@ You can send an Email to the KNX installer responsible to your Building, or you 
 > Selected KNX gateway.
 
 * **Check level**
-> ***Nur Ethernet (Standard) mit einer gefälschten Gruppenadresse zur Überwachung. Funktioniert besser mit KNX/IP-Routern*** : *(May not work with KNX/IP Inferfaces or knxd, but works everytime with **KNX/IP Routers**)<br/>* Basic check thus very useful. It checks the connection between KNX-Ultimate Gateway and your KNX/IP Router/Interface<br/>
-Set the **Group Address to monitor** to a fake, not existant, not real Group Address. This avoids a real KNX Device with this group address to respond.<br/>
+> ***Ethernet*** : *Chechks the connection between knx-ultimate Gateway in unicast mode and your KNX IP Interface<br/>* Basic check thus very useful. It checks the connection between KNX-Ultimate Gateway and your KNX/IP Interface. Caution, due to the nature of UDP connection, **it works only with IP Interfaces in unicast**, where you set an IP that isn't unicast one.<br/>
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/WatchDogEthernetLevel.png" width="90%"><br/>
 
 > ***Ethernet + KNX Twisted Pair, mit einem echten KNX-Gerät*** : Complete check. It works either with KNX/IP Routers and KNX/IP Interfaces (as well as knxd). By using a physical KNX device responding to a read request (for example a light actuator having a status group address set), it checks the connection between KNX-Ultimate and this physical KNX device, by issuing a read request and by awaiting a response telegram from this device. Any error on the ethernet trunk or on the KNX Twisted Pair trunk will be notified. To setup this check level, you need to reserve a Group Address and add it to a "Status" output of your KNX Actuator. For example, if you have a light actuator, it has for sure a "light status" output that can **respond** to a **read request**.<br/>
