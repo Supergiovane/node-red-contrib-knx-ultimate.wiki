@@ -33,6 +33,17 @@ If you're here, you may have some issues. I'm sorry about that.<br/>**Don't worr
 
 </details>
 
+<details><summary>I SEE THE TELEGRAM IN ETS, BUT MY ACTUATOR WON'T REACT</summary>
+
+#### Follow this checklist
+
+You may have other Node-Red KNX Plug-ins installed.
+
+- Remove all KNX Plugin from node-red Palette. Leave only knx-ultimate. Remember to remove the config nodes as well, they are hidden.
+- If you have **an IP interface** try to disable the ACK by selecting *Suppress ACK request* in the [Gateway configuration node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-1.-Gateway-configuration).
+
+</details>
+
 <details><summary>I CAN ONLY RECEIVE TELEGRAMS, NOT SEND - OR VICE VERSA</summary>
 
 #### Follow this checklist

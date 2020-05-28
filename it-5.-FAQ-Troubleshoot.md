@@ -32,6 +32,17 @@ Se sei qui, vuol dire che è probabile che tu abbia dei problemi. Mi dispiace. <
 - Se usi un'interfaccia KNX/IP, assicurati di non aver raggiunto il limite massimo di connessione (consulta il manuale utente dell'interfaccia KNX/IP). **Preferisci sempre i router KNX / IP**, che non hanno limiti di connessione.
 </details>
 
+<details><summary>VEDO I TELEGRAMMI IN ETS, MA I MEI ATTUATORI NON FUNZIONANO</summary>
+
+#### Segui questa checklist
+
+Potresti avere altri nodi KNX installati, magari perchè hai fatto qualche prova e ti sei dimenticato di disinstallarli.
+
+- Rimuovi tutte le altre palette KNX da node-red. Lascia solo knx-ultimate. Ricordati di rimuovere i nodi di configurazione, che sono nascosti.
+- Se si dispone di **un'interfaccia IP**, prova a disabilitare l'ACK selezionando *Sopprimi richieste ACK* nel [nodo di Configurazione gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration).
+
+</details>
+
 <details><summary>POSSO RICEVERE SOLO TELEGRAMMI, MA NON INVIARLI - O VICE VERSA</summary>
 
 #### Segui questa checklist
@@ -112,7 +123,7 @@ Ad esempio, se si collega il pin **output** di un nodo con indirizzo di gruppo 0
 
 </details>
 
-<details> <summary>FIDE NON VA ANCORA!</summary>
+<details> <summary>NON VA ANCORA!</summary>
 
 #### Usa uno dei canali di seguito per raggiungermi
 
