@@ -63,17 +63,17 @@
 
   > Con il filtro RBE, il nodo riceve i dati solo se il datagramma che arriva dal bus KNX cambia differisce dal valore corrente. Ad esempio, se la luce della cucina è accesa (true) ed il nodo riceve un altro true dal bus KNX, il valore non verrà inviato al Flow.
 
-- **Reagisci all'evento GroupValue write**
+- **Reagisci all'evento Scrittura (Write)**
 
-  > Normalmente i devices KNX inviano un "write" quando vogliono inviare un valore sul BUS KNX. Se selezioni questa opzione, le richieste di scrittura ricevute verranno ricevute dal nodo.
+  > Normalmente i devices KNX inviano un telegramma di scrittora "write" quando vogliono inviare un valore sul BUS KNX. Se selezioni questa opzione, le richieste di scrittura ricevute verranno ricevute dal nodo.
 
-- **Reagisci all'evento GroupValue response**
+- **Reagisci all'evento Risposta (Response)**
 
-  > I devices KNX inviano un "reponse" ogni qualvolta devono notificare uno stato, come ad esempio la risposta alla richiesta se una luce è accesa Se selezionato, le risposte ricevute verranno ricevute dal nodo.
+  > I devices KNX inviano un telegramma di risposta "reponse" ogni qualvolta devono notificare uno stato, come ad esempio la risposta alla richiesta se una luce è accesa Se selezionato, le risposte ricevute verranno ricevute dal nodo.
 
-- **Reagisci all'evento GroupValue read**
+- **Reagisci all'evento Lettura (Read)**
 
-  > Puoi inviare una richiesta "read" se vuoi che un device ti risponda in merito al suo stato. Ad esempio puoi chiedere se una luce è accesa. Se selezionato, le richieste di lettura ricevute verranno ricevute dal nodo e questo può essere utilizzato per creare una risposta peronalizzata con un <i>Tipo di output</i>impostato su "Risposta". Guarda la Wiki, c'è un esempio di come creare un Virtual Device.
+  > Puoi inviare un telegramma di richiesta di lettura "read" se vuoi che un device ti risponda in merito al suo stato. Ad esempio puoi chiedere se una luce è accesa. Se selezionato, le richieste di lettura ricevute verranno ricevute dal nodo e questo può essere utilizzato per creare una risposta peronalizzata con un <i>Tipo di output</i>impostato su "Risposta". Guarda la Wiki, c'è un esempio di come creare un Virtual Device.
 
 - **Invio automatico del valore del nodo come risposta al bus KNX**
 
