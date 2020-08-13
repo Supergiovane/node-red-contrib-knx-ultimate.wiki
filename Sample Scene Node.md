@@ -6,7 +6,7 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
 
 ## Use of stand alone scene controller
 
-**Remember**: to trigger a scene or save a scene via a DIM command, put in the scene recall or scene save **trigger value**, the correct object for dimming ({decr_incr:1,data:5} for dim increase, {decr_incr:0,data:5} for dim decrease)
+**Remember**: You should normally use the datapoint 18.001 to handle scenes (for example using payload: **{save_recall:0, scenenumber:1}** to recall scene number 1 and **{save_recall:1, scenenumber:1}** to save schene number 1). But you can trigger a scene with any datapoint. For example to trigger a scene or save a scene via a DIM command, put in the scene recall or scene save **trigger value**, the correct object for dimming ({decr_incr:1,data:5} for dim increase, {decr_incr:0,data:5} for dim decrease)
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/SceneControllerSample1.png" width="90%"><br/>
 
@@ -91,9 +91,9 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
 </details>
 
 
-## Stand alone scene controller, plus control via message flow
+## Stand alone scene controller, plus control via message flow and manually store an actuator's value
 
-**Remember**: to trigger a scene or save a scene via a DIM command, put in the scene recall or scene save **trigger value**, the correct object for dimming ({decr_incr:1,data:5} for dim increase, {decr_incr:0,data:5} for dim decrease)
+**Remember**: You should normally use the datapoint 18.001 to handle scenes (for example using payload: **{save_recall:0, scenenumber:1}** to recall scene number 1 and **{save_recall:1, scenenumber:2}** to save schene number 1). But you can trigger a scene with any datapoint. For example to trigger a scene or save a scene via a DIM command, put in the scene recall or scene save **trigger value**, the correct object for dimming ({decr_incr:1,data:5} for dim increase, {decr_incr:0,data:5} for dim decrease)
 
 
 
@@ -108,18 +108,18 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
 <code>
 [
     {
-        "id": "b89f8895.e6b408",
+        "id": "ed211117.1dfac",
         "type": "knxUltimateSceneController",
-        "z": "5d16bb7.b4a2ec4",
-        "server": "fcfadd4.487e92",
+        "z": "ee826406.0e9c48",
+        "server": "67308f4f.15f4e8",
         "name": "Recall: Gira pushbutton 1/Save: MDT tastsensor 2",
         "outputtopic": "",
         "topic": "0/0/7",
-        "dpt": "1.001",
-        "topicTrigger": "true",
+        "dpt": "18.001",
+        "topicTrigger": "{save_recall:0, scenenumber:1}",
         "topicSave": "0/0/8",
-        "dptSave": "1.001",
-        "topicSaveTrigger": "true",
+        "dptSave": "18.001",
+        "topicSaveTrigger": "{save_recall:1, scenenumber:1}",
         "propertyType": {},
         "rules": [
             {
@@ -141,18 +141,18 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
                 "send": "70"
             }
         ],
-        "x": 570,
-        "y": 340,
+        "x": 650,
+        "y": 640,
         "wires": [
             [
-                "4c9b8e51.9294b"
+                "7e65bfe1.c34ac8"
             ]
         ]
     },
     {
-        "id": "4c9b8e51.9294b",
+        "id": "7e65bfe1.c34ac8",
         "type": "debug",
-        "z": "5d16bb7.b4a2ec4",
+        "z": "ee826406.0e9c48",
         "name": "",
         "active": true,
         "tosidebar": true,
@@ -160,14 +160,14 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
         "tostatus": false,
         "complete": "true",
         "targetType": "full",
-        "x": 830,
-        "y": 340,
+        "x": 910,
+        "y": 640,
         "wires": []
     },
     {
-        "id": "bbd04773.c9add",
+        "id": "1545cdc3.fb4baa",
         "type": "inject",
-        "z": "5d16bb7.b4a2ec4",
+        "z": "ee826406.0e9c48",
         "name": "",
         "topic": "",
         "payload": "",
@@ -176,50 +176,50 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
         "crontab": "",
         "once": false,
         "onceDelay": 0.1,
-        "x": 140,
-        "y": 320,
+        "x": 120,
+        "y": 620,
         "wires": [
             [
-                "bc33f790.5fd97"
+                "a530b939.63497"
             ]
         ]
     },
     {
-        "id": "bc33f790.5fd97",
+        "id": "a530b939.63497",
         "type": "function",
-        "z": "5d16bb7.b4a2ec4",
+        "z": "ee826406.0e9c48",
         "name": "Recall",
         "func": "msg.recallscene=true;\nreturn msg;",
         "outputs": 1,
         "noerr": 0,
-        "x": 290,
-        "y": 320,
+        "x": 350,
+        "y": 620,
         "wires": [
             [
-                "b89f8895.e6b408"
+                "ed211117.1dfac"
             ]
         ]
     },
     {
-        "id": "d95fd427.862798",
+        "id": "adc44bc0.d07bd8",
         "type": "function",
-        "z": "5d16bb7.b4a2ec4",
+        "z": "ee826406.0e9c48",
         "name": "Save",
         "func": "msg.savescene=true;\nreturn msg;",
         "outputs": 1,
         "noerr": 0,
-        "x": 290,
-        "y": 360,
+        "x": 350,
+        "y": 660,
         "wires": [
             [
-                "b89f8895.e6b408"
+                "ed211117.1dfac"
             ]
         ]
     },
     {
-        "id": "6071a71e.b0bb1",
+        "id": "7cc52443.c559c4",
         "type": "inject",
-        "z": "5d16bb7.b4a2ec4",
+        "z": "ee826406.0e9c48",
         "name": "",
         "topic": "",
         "payload": "",
@@ -228,26 +228,62 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
         "crontab": "",
         "once": false,
         "onceDelay": 0.1,
-        "x": 140,
-        "y": 360,
+        "x": 120,
+        "y": 660,
         "wires": [
             [
-                "d95fd427.862798"
+                "adc44bc0.d07bd8"
             ]
         ]
     },
     {
-        "id": "b8bb5808.f41c88",
+        "id": "aeea8d70.9331a",
         "type": "comment",
-        "z": "5d16bb7.b4a2ec4",
+        "z": "ee826406.0e9c48",
         "name": "Other than KNX Bus Telegram trigger, you can also trigger the Recall and Save by a flow message.",
         "info": "",
-        "x": 400,
-        "y": 280,
+        "x": 380,
+        "y": 580,
         "wires": []
     },
     {
-        "id": "fcfadd4.487e92",
+        "id": "af84c3d3.aca22",
+        "type": "function",
+        "z": "ee826406.0e9c48",
+        "name": "Store actuator's value",
+        "func": "msg.savevalue = true; \nmsg.topic = \"0/0/22\";\nmsg.payload = 30;\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 300,
+        "y": 700,
+        "wires": [
+            [
+                "ed211117.1dfac"
+            ]
+        ]
+    },
+    {
+        "id": "84621f6f.4b30e8",
+        "type": "inject",
+        "z": "ee826406.0e9c48",
+        "name": "",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "x": 120,
+        "y": 700,
+        "wires": [
+            [
+                "af84c3d3.aca22"
+            ]
+        ]
+    },
+    {
+        "id": "67308f4f.15f4e8",
         "type": "knxUltimate-config",
         "z": "",
         "host": "224.0.23.12",
