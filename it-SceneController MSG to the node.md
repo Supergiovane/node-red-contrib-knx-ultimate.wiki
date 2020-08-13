@@ -20,4 +20,17 @@ msg.savescene = true;
 return msg;
 </pre>
 
+**SALVATAGGIO DEL VALORE CORRENTE DI UN ATTUATORE COMPRESO NELLA SCENA** <br/>
+A volte è utile poter salvare il valore attuale di un indirizzo di gruppo che sia diverso da quello inserito nella scena, come valore reale dell'attuatore della scena.
+Per esempio, di solito un attuatore tapparelle ha un indirizzo di gruppo di comando ed uno di stato.
+Il nodo salva la scena prendendo i valori degli indirizzi di gruppo di comando, che potrebbe non essere allineato con il vero valore dello stato.
+Puoi tuttavia ovviare a questo problema, impostando manualmente il valore dell'indirizzo di gruppo di comando, prendendolo dall'indirizzo di gruppo di stato.
+<pre>
+// Esempio di funzione che salva il valore di un indirizzo di gruppo, in uno degli attuatori facenti parte della scena.
+msg.savevalue = true; 
+msg.topic = "0/1/1";
+msg.payload = 70;
+return msg;
+</pre>
+
 

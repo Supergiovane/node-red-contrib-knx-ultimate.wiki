@@ -20,4 +20,17 @@ msg.savescene = true;
 return msg;
 </pre>
 
+**SAVE CURRENT VALUE OF A GROUP ADDRESS** <br/>
+Sometimes it is useful to be able to save the current value of a group address that is different from the one entered in the scene, as the real value of the scene actuator.
+For example, a shutter actuator usually has a command group address and a status one.
+The node saves the scene by taking command group address values, which may not be aligned with the true state value.
+However, you can work around this by manually updating the command group address value, taking it from the status group address.
+<pre>
+// Example of a function that saves the status of a blind actuator belonging to the scene.
+msg.savevalue = true; 
+msg.topic = "0/1/1";
+msg.payload = 70;
+return msg;
+</pre>
+
 
