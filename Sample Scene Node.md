@@ -6,7 +6,7 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
 
 ## Use of stand alone scene controller
 
-**Remember**: You should normally use the datapoint 18.001 to handle scenes (for example using payload: **{save_recall:0, scenenumber:1}** to recall scene number 1 and **{save_recall:1, scenenumber:1}** to save schene number 1). But you can trigger a scene with any datapoint. For example to trigger a scene or save a scene via a DIM command, put in the scene recall or scene save **trigger value**, the correct object for dimming ({decr_incr:1,data:5} for dim increase, {decr_incr:0,data:5} for dim decrease)
+**Remember**: You should normally use the datapoint 18.001 to handle scenes (for example using payload: **{save_recall:0, scenenumber:1}** to recall scene number 1 and **{save_recall:1, scenenumber:1}** to save scene number 1). But you can trigger a scene with any datapoint. For example to trigger a scene or save a scene via a DIM command, put in the scene recall or scene save **trigger value**, the correct object for dimming ({decr_incr:1,data:5} for dim increase, {decr_incr:0,data:5} for dim decrease)
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/SceneControllerSample1.png" width="90%"><br/>
 
@@ -93,7 +93,7 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
 
 ## Stand alone scene controller, plus control via message flow and manually store an actuator's value
 
-**Remember**: You should normally use the datapoint 18.001 to handle scenes (for example using payload: **{save_recall:0, scenenumber:1}** to recall scene number 1 and **{save_recall:1, scenenumber:1}** to save schene number 1). But you can trigger a scene with any datapoint. For example to trigger a scene or save a scene via a DIM command, put in the scene recall or scene save **trigger value**, the correct object for dimming ({decr_incr:1,data:5} for dim increase, {decr_incr:0,data:5} for dim decrease)
+**Remember**: You should normally use the datapoint 18.001 to handle scenes (for example using payload: **{save_recall:0, scenenumber:1}** to recall scene number 1 and **{save_recall:1, scenenumber:1}** to save scene number 1). But you can trigger a scene with any datapoint. For example to trigger a scene or save a scene via a DIM command, put in the scene recall or scene save **trigger value**, the correct object for dimming ({decr_incr:1,data:5} for dim increase, {decr_incr:0,data:5} for dim decrease)
 
 
 
