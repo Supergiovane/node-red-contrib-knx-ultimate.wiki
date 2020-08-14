@@ -6,8 +6,9 @@
 <pre>
 msg = {
     topic: "Scene Controller" <i>(Contains the node's topic, for example "MyTopic").</i>
-    recallscene: true <i>(<b>true</b> if a scene has been recalled, otherwise <b>false</b>).</i> 
-    savescene: false <i>(<b>true</b> if a scene has been saved, otherwise <b>false</b>).</i> 
+    recallscene: <i>(<b>true</b> if a scene has been recalled, otherwise <b>false</b>).</i> 
+    savescene: <i>(<b>true</b> if a scene has been saved, otherwise <b>false</b>).</i> 
+    savevalue: <i>(<b>true</b> if a group address value belonging to an actuator in the scene, has been manually saved by a msg input, otherwise <b>false</b>).</i> 
 }
 </pre>
 <br/>
