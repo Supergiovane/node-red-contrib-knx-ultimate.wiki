@@ -21,7 +21,7 @@ return msg;
 </pre>
 
 **SAVE CURRENT VALUE OF A GROUP ADDRESS** <br/>
-**The scene node already saves the updated values of all actuators belonging to the scene.**
+***The scene node already saves the updated values of all actuators belonging to the scene.***
 Sometimes it is useful to be able to save the current value of a group address that is different from the one entered in the scene, as the real value of the scene actuator.
 For example, a shutter actuator usually has a command group address and a status one.
 The node saves the scene by taking command group address values, which may not be aligned with the true state value.
