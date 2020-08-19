@@ -25,9 +25,10 @@
 - **Topic**
   > Node's topic.
 
-## SCENE CONFIURATION
+## SCENE CONFIGURATION
 
-You need to add devices to the scene, like a standard real scene controller knx device. This is a list, each row represents a device.
+You need to add devices to the scene, like a standard real scene controller knx device. This is a list, each row represents a device.<br/>
+***The scene node automatically saves the updated values of all actuators belonging to the scene, whenever it receives a new value from the BUS.***
 
 - **ADD button**
 

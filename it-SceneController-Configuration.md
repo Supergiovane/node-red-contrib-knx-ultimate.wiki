@@ -27,7 +27,8 @@
 
 ## CONFIGURARE UNA SCENA
 
-Devi aggiungere dispositivi alla scena, come un normale dispositivo reale di controllo scena. Questo è un elenco, ogni riga rappresenta un dispositivo.
+Devi aggiungere dispositivi alla scena, come un normale dispositivo reale di controllo scena. Questo è un elenco, ogni riga rappresenta un dispositivo.<br/>
+***Il nodo controller scena salva il valore aggiornato di tutti i dispositivi facenti parte della scena, non appena riceve un nuovo valore dal BUS.***
 
 - **Pulsante AGGIUNGI**
 
