@@ -95,7 +95,13 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
 
 **Remember**: You should normally use the datapoint 18.001 to handle scenes (for example using payload: **{save_recall:0, scenenumber:1}** to recall scene number 1 and **{save_recall:1, scenenumber:1}** to save scene number 1). But you can trigger a scene with any datapoint. For example to trigger a scene or save a scene via a DIM command, put in the scene recall or scene save **trigger value**, the correct object for dimming ({decr_incr:1,data:5} for dim increase, {decr_incr:0,data:5} for dim decrease)
 
-
+***The scene node already saves the updated values of all actuators belonging to the scene.***
+Sometimes it is useful to be able to save the current value of a group address that is different from the one entered in the scene, as the real value of the scene actuator.
+For example, a shutter actuator usually has a command group address and a status one.
+The node saves the scene by taking command group address values, which may not be aligned with the true state value.
+However, you can work around this by manually updating the command group address value, taking it from the status group address.
+Think this: if you have a blind actuator, having a group address for move, a group address for step, a group address for absolute height etc... the only group address knowing the exact position of the blind, is the **absolute height value status** group address. <br/>
+With this status group address, you can update the command group addresses of the blind actuators belonging to the scene. 
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/SceneControllerSample2.png" width="90%"><br/>
 
