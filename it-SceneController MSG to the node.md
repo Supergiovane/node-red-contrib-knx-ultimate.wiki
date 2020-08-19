@@ -21,10 +21,13 @@ return msg;
 </pre>
 
 **SALVATAGGIO DEL VALORE CORRENTE DI UN ATTUATORE COMPRESO NELLA SCENA** <br/>
+***Il nodo controller scena salva già il valore aggiornato di tutti i dispositivi facenti parte della scena***
 A volte è utile poter salvare il valore attuale di un indirizzo di gruppo che sia diverso da quello inserito nella scena, come valore reale dell'attuatore della scena.
 Per esempio, di solito un attuatore tapparelle ha un indirizzo di gruppo di comando ed uno di stato.
 Il nodo salva la scena prendendo i valori degli indirizzi di gruppo di comando, che potrebbe non essere allineato con il vero valore dello stato.
 Puoi tuttavia ovviare a questo problema, impostando manualmente il valore dell'indirizzo di gruppo di comando, prendendolo dall'indirizzo di gruppo di stato.
+Pensa a questo: un attuatore tapparelle ha moltissimi indirizzi di gruppo... move, step, posizione assoluta, ecc... Nella scena tu devi inserire un indirizzo di gruppo di comando, ad esempio di posizione assoluta. Cosa succede, però, se tu muovi la tapparella tramite comando move? Il gruppo di comando posizione assoluta non viene aggiornato, per cui anche nel controller scene, il suo valore non viene salvato.<br/> In questo caso, grazie a questa funzione, puoi prendere il valore dell'indirizzo di gruppo "stato posizione assoluta" e salvarlo nella scena sovrascrivendo l'indirizzo di gruppo del comando posizione assoluta. Guarda l'esempio nel menu esempi della wiki.
+ 
 <pre>
 // Esempio di funzione che salva il valore di un indirizzo di gruppo, in uno degli attuatori facenti parte della scena.
 msg.savevalue = true; 
