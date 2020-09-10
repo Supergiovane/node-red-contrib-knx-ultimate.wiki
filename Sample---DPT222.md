@@ -7,7 +7,7 @@ You can set the Setpoint and Setpointshift with 3x16 bit Floating Point value.<b
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/DPT222.png" width="90%"><br/>
 
-**Set RGB color, Datpoint 222.100 or 222.101**
+**Setpoint, Datpoint 222.100 or 222.101**
 ```javascript
 msg.payload = {Comfort:21.44, Standby:20, Economy:18.22};
 return msg;
