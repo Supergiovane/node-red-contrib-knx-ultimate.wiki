@@ -1,7 +1,10 @@
 <div align="center">
 <b>ENGLISH / DEUTSCH / ITALIANO</b>
 <br/><br/>
-Welcome to the online dokumentation. Please select your preferred language:<br/><br/>
+
+## Welcome to the online documentation. Please select your preferred language:
+
+<br/><br/>
 
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Overview"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/><br/>Click here for ENGLISH</a><br/><br/>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Overview"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/><br/> Click hier für DEUTSCH</a><br/><br/>
