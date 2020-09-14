@@ -1,7 +1,5 @@
 
-## <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/> ENGLISH
-
-Samples are avaiable only in English.
+## <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/PoweredBySticker.png"/> SAMPLES
 
 **MAIN KNX DEVICE**
   * [Sample Switch Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Switch-light)
