@@ -36,4 +36,10 @@ msg.payload = 70;
 return msg;
 </pre>
 
-
+**DISABILITARE IL CONTROLLER SCENE** <br/>
+È possibile disabilitare il controller scena (disabilita la ricezione dei telegrammi dal bus KNX, ma il nodo accetta comunque i messaggi in ingresso dal flow). A volte è consigliabile disabilitare il richiamo ed il salvataggio di una scena, ad esempio, quando è notte e richiami, da un pulsante KNX, una "scena TV" che alza o abbassa una tenda, la scena non verrà richiamata o salvata. Invece, puoi abilitare un'altra scena, solo per la notte, ad esempio per abbassare una serie di luci.
+<pre>
+// Esempio di disabilitazione del nodo. I messaggi dal BUS KNX vengono disabilitati, ma messaggi in ingresso dal flow sono sempre comunque accettati.
+msg.disabled = true; // Otherwise "msg.disabled = false" to re-enable the node.
+return msg;
+</pre>

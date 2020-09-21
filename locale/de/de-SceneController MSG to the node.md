@@ -37,4 +37,12 @@ msg.payload = 70;
 return msg;
 </pre>
 
+**DISABLE SCENE CONTROLLER** <br/>
+You can disable the scene controller (it disables the reception of telegram from KNX BUS but the node still accept the input msg from the flow instead). Sometime is advisable to disable the recall and save of a scene, for example, when it's night and you call, from a KNX Pushbutton, a "TV Scene" that raises or lowers a blind, the scene won't be recalled or saved. Instead, you can enable another scene, just for night, for example to dim a series of lights.
+<pre>
+// Example of disabling the scene controller. The commands coming from KNX BUS will be disabled. The node still accept the input msg from the flow instead!
+msg.disabled = true; // Otherwise "msg.disabled = false" to re-enable the node.
+return msg;
+</pre>
+
 

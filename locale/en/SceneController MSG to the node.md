@@ -4,7 +4,7 @@
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SceneController-MSG-to-the-node"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
 
 The Scene Controller node reacts primarly to KNX telegrams and rely to that to recall and save scenes.<br/>
-You can, however, recall and save scenes by sending a msg to the node.
+You can, however, recall and save scenes by sending a msg to the node. The scene controller can be disabled to inhibite the commands coming from the KNX Bus.
 
 **RECALL A SCENE** <br/>
 <pre>
@@ -37,3 +37,10 @@ msg.payload = 70;
 return msg;
 </pre>
 
+**DISABLE SCENE CONTROLLER** <br/>
+You can disable the scene controller (it disables the reception of telegram from KNX BUS but the node still accept the input msg from the flow instead). Sometime is advisable to disable the recall and save of a scene, for example, when it's night and you call, from a KNX Pushbutton, a "TV Scene" that raises or lowers a blind, the scene won't be recalled or saved. Instead, you can enable another scene, just for night, for example to dim a series of lights.
+<pre>
+// Example of disabling the scene controller. The commands coming from KNX BUS will be disabled. The node still accept the input msg from the flow instead!
+msg.disabled = true; // Otherwise "msg.disabled = false" to re-enable the node.
+return msg;
+</pre>

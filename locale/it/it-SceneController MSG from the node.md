@@ -9,6 +9,7 @@ msg = {
     recallscene: true <i>(<b>true</b> se è stata richiamata una scena, altrimenti <b>false</b>).</i> 
     savescene: false <i>(<b>true</b> se è stata salvata una scena, altrimenti <b>false</b>).</i> 
     savevalue: <i>(<b>true</b> se il valore di un indirizzo di gruppo appartenente ad un attuatore della scena è stato salvato manualmente tramite messaggio di input, altrimenti <b>false</b>).</i> 
+    disabled: <i>(<b>true</b> se il controller scena è stato disabilitato tramite il messaggio di ingresso msg.disabled = true, altrimenti <b>false</b>).</i> 
 }
 </pre>
 <br/>
