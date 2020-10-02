@@ -21,6 +21,16 @@ If you're here, you may have some issues. I'm sorry about that.<br/>**Don't worr
 
 </details>
 
+<details><summary>KNXD CONFIGURATION</summary>
+
+#### Follow this checklist
+
+- If you're running **knxd** on the same machine of node-red, please use 127.0.0.1 as interface address, otherwise knxd will have problems.
+- If you're using **knxd**, please check the filtering tables and change the KNX config-node's physycal address accordingly.
+- Enable the **Echo sent message to all node with same Group Address** in the gateway config-node, under advanded options.
+
+</details>
+
 <details><summary>AFTER SOME TIME THE NODE STOPS WORKING</summary>
 
 #### Follow this checklist

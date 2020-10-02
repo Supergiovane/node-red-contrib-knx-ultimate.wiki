@@ -21,6 +21,16 @@ Se sei qui, vuol dire che è probabile che tu abbia dei problemi. Mi dispiace. <
 
 </details>
 
+<details><summary>CONFIGURAZIONE KNXD</summary>
+
+#### Segui questa checklist
+
+- Se stai eseguendo **knxd** sulla stessa macchina di node-red, usa 127.0.0.1 come indirizzo dell'interfaccia, altrimenti knxd avrà problemi.
+- Se stai usando **knxd**, controlla le tabelle di filtraggio degli indirizzi di knxd e cambia di conseguenza l'indirizzo fisico del nodo di configurazione KNX.
+- Abilita il **Echo messaggi inviati su tutti i nodi con lo stesso indirizzo di gruppo** nel nodo di configurazione del gateway, sotto le opzioni avanzate.
+
+</details>
+
 <details><summary>DOPO UN PO', IL NODO SMETTE DI FUNZIONARE</summary>
 
 #### Segui questa checklist
