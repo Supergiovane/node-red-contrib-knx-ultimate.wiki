@@ -3,7 +3,7 @@
 Assuming you send a message from a **function node**, to a knx-ultimate node with Group Address and Datapoint properties set.<br/>
 
 ## Overview
-You can set the Setpoint and Setpointshift with 1 bit Floating Point value.<br/>
+You can set a value true/false with priority.<br/>
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/DPT2.png" width="90%"><br/>
 
