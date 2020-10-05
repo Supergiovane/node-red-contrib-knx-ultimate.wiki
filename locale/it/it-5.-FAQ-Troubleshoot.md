@@ -141,4 +141,4 @@ Ad esempio, se si collega il pin **output** di un nodo con indirizzo di gruppo 0
 
 </details>
 
-Ora che il problema è stato risolto, puoi [![Donare tramite PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg?style=flat-square)](https://www.paypal.me/techtoday) ed <a href="http://eepurl.com/gJm095" target="_blank"> iscriverti al mio canale</a>, per le ultime news.
+Ora che il problema è stato risolto, puoi [![Donare tramite PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg?style=flat-square)](https://www.paypal.me/techtoday) 
