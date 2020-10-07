@@ -5,7 +5,7 @@ To make this possible, you need an unifi controller, an unifi switch and the nod
 
 ## Switch on/off the port number 2 of an Unifi Flex Switch
 
-<img src="https:raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/UnifiPOE.png" width="90%"><br/>
+<img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/UnifiPOE.png" width="80%"><br/>
 
 Firs of all, configure the unifi node, by setting the IP, username and password of your unifi controller.
 Then open the function node and do the following: 
