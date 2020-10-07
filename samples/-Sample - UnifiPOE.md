@@ -3,7 +3,7 @@
 KNX-Ultimate can turn on or off POE on a single port or multiple port of an unifi switch<br/>
 To make this possible, you need an unifi controller, an unifi switch and the node [node-red-contrib-unifi](https:flows.nodered.org/node/node-red-contrib-unifi)<br/>
 
-## Switch on/off the port number 2 of an Unifi Flex Switch
+## Switch on/off the port number 2 of an Unifi Switch
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/UnifiPOE.png" width="80%"><br/>
 
