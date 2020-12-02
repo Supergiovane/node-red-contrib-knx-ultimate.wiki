@@ -76,8 +76,25 @@ You cannot issue a read request to all groups if you doesn't import your ETS fil
 msg.readstatus = true; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
 </pre>
-<br/>
-<br/>
+
+**SEND RAW VALUE TO THE BUS** <br/>
+To send a RAW buffer value to the KNX bus, use the ***writeraw*** and ***bitlenght*** properties of the msg input.<br/>
+In this case, the *Datapoint* you set in the property window will be ignored.<br/>
+Slap a function node in front of knx-ultimate and paste his code:
+<pre>
+//  If you encode the values by yourself, you can write raw buffers with writeraw.
+// The bitlenght is necessary for datapoint types where the bitlenght does not equal the buffers bytelenght * 8. This is the case for dpt 1 (bitlength 1), 2 (bitlenght 2) and 3 (bitlenght 4).
+// Write raw buffer to a groupaddress with dpt 1 (e.g light on = value true = Buffer<01>) with a bitlength of 1
+msg.writeraw = Buffer.from('01', 'hex'); // Put '00' instead of '01' to switch off the light.
+msg.bitlenght = 1;
+return msg;
+
+// Temperature sample (uncomment below and comment above)
+// Write raw buffer to a groupaddress with dpt 9 (e.g temperature 18.4 °C = Buffer<0730>) without bitlength
+// msg.writeraw = Buffer.from('0730', 'hex');
+// msg.bitlenght = 1;
+// return msg;
+</pre>
 
 ***
 

@@ -77,8 +77,25 @@ Non è possibile inviare una richiesta di lettura a tutti i gruppi se non si imp
 msg.readstatus = true; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
 return msg;
 </pre>
-<br/>
-<br/>
+
+**SCRIVERE UN BUFFER RAW DIRETTAMENTE SUL BUS** <br/>
+Per scrivere un bufer RAW direttamente sul bus, usa le proprietà ***writeraw*** and ***bitlenght*** del msg di ingresso.<br/>
+In questo caso, il *Datapoint* che hai selezionato nella finestra di configurazione di knx-ultimate, viene ignorato.<br/>
+Incolla il codice qui sotto in un nodo funzione e collegalo a knx-ultimate.
+<pre>
+//  If you encode the values by yourself, you can write raw buffers with writeraw.
+// The bitlenght is necessary for datapoint types where the bitlenght does not equal the buffers bytelenght * 8. This is the case for dpt 1 (bitlength 1), 2 (bitlenght 2) and 3 (bitlenght 4).
+// Write raw buffer to a groupaddress with dpt 1 (e.g light on = value true = Buffer<01>) with a bitlength of 1
+msg.writeraw = Buffer.from('01', 'hex'); // Put '00' instead of '01' to switch off the light.
+msg.bitlenght = 1;
+return msg;
+
+// Temperature sample (uncomment below and comment above)
+// Write raw buffer to a groupaddress with dpt 9 (e.g temperature 18.4 °C = Buffer<0730>) without bitlength
+// msg.writeraw = Buffer.from('0730', 'hex');
+// msg.bitlenght = 1;
+// return msg;
+</pre>
 
 ***
 
