@@ -7,7 +7,7 @@
 
 - **Gateway**
 
-  > Gateway KNX.
+  > Interfaccia KNX da utilizzare per la comunicazione con il BUS.
 
 - **Indir. Gruppo**
 
