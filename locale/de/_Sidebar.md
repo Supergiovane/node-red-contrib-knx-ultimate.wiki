@@ -9,7 +9,7 @@
   * [Knx-Ultimate CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-2.-Node-Configuration)
   * [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-3.-Messages-from-the-node)
   * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-4.-Messages-to-the-node)
-  * [Node Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de--Protections)
+  * [Node Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Protections)
   * *BEISPIELE*
     * [Beispiele](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 * **SCENE CONTROLLER**
