@@ -101,13 +101,13 @@ return msg;
 
 ## OVERRIDES OPZIONALI <br/>
 
-Puoi "overridare" queste proprietà del nodo, tramite il messaggio di input.
+Puoi cambiare al volo queste proprietà del nodo, tramite il messaggio di input. I parametri indicati sotto sono tutti opzionali, tranne il payload.
 
 <pre>
 // Esempio di funzione che invia un messaggio sul bus KNX
 msg.destination = "0/0/1"; // Imposta la destinazione
-msg.payload = false; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
-msg.event = "GroupValue_Write"; // "GroupValue_Write" o "GroupValue_Response".
+msg.payload = false; // Messaggio da inviare
+msg.event = "GroupValue_Write"; // "GroupValue_Write" o "GroupValue_Response". Se vuoi inviare una richiesta "read", per favore usa "readstatus" (vedi sopra).
 msg.dpt = "1.001"; // per esempio "1.001" (Il Datapoint può essere indicato come 9 , "9" , "9.001" o "DPT9.001")
 return msg;
 </pre>

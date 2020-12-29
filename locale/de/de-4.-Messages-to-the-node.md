@@ -99,11 +99,14 @@ return msg;
 ***
 
 ## OPTIONAL OVERRIDES<br/>
+
+All properties below are optional, except for the payload.
+
 <pre>
 // Example of a function that sends a message to the KNX-Ultimate
 msg.destination = "0/0/1"; // Set the destination 
-msg.payload = false; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
-msg.event = "GroupValue_Write"; // "GroupValue_Write" or "GroupValue_Response", overrides the option <b>Output Type</b> above.
+msg.payload = false; // The value to be sent
+msg.event = "GroupValue_Write"; // "GroupValue_Write" or "GroupValue_Response". If you wish to issua a "read" command, please use "readstatus" instead (see above).
 msg.dpt = "1.001"; // for example "1.001", overrides the <b>Datapoint</b> option. (Datapoints can be sent as 9 , "9" , "9.001" or "DPT9.001")
 return msg;
 </pre>
