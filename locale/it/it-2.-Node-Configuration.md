@@ -35,9 +35,21 @@
 
 - **Passa msg di ingresso sull'uscita**
 
-  > <code>No</code>: il messaggio in ingresso non verrà passato in uscita.<br/>
-  > <code>Si</code>: il messaggio in ingresso, verrà unito al messaggio in uscita.<br/>
-  > <code>Si, ma metti il msg in ingresso, nella proprietà msg.inputmessage del messaggio in uscita</code>: il messaggio in ingresso verrà unito a quello in uscita, ma verrà inserito nella proprietà msg.inputmessage del messaggio in uscita. Questo è utile nel caso le proprietà del messaggio in ingresso, abbiano dei nomi uguali a quelli del messaggio in uscita di knx-ultimata, che potrebbero portare a dei comportamenti non voluti.
+  > <code>No</code>:<br/> il messaggio in ingresso non verrà passato in uscita.<br/>
+  > <code>Si</code>:<br/> il messaggio in ingresso, verrà unito al messaggio in uscita.<br/>
+  > <code>Si, ma metti il msg in ingresso, nella proprietà msg.inputmessage del messaggio in uscita</code>:<br/> il messaggio in ingresso verrà unito a quello in uscita, ma verrà inserito nella proprietà msg.inputmessage del messaggio in uscita. Questo è utile nel caso le proprietà del messaggio in ingresso, abbiano dei nomi uguali a quelli del messaggio in uscita di knx-ultimata, che potrebbero portare a dei comportamenti non voluti.<br/>
+  > <code>Nessun output. Solo aggiornamento (aggiorna solo il valore del nodo, senza scrivere sul BUS KNX)</code>:<br/> non invia nulla. Aggiorna semplicemente il valore del nodo KNX-Ultimate (una specie di "Stato passivo). E' utile nel caso serva mantenere uno stato senza scriverlo sul bus, ma leggendolo in un secondo momento con un comando di lettura (per esempio "readrequest")<br/>
+  > Attenzione: in caso di *Nessun output. Solo aggiornamento...*, tutti i nodi con l'indirizzo di gruppo di cui viene aggiornato il valore, emetteranno un messaggio in uscita di questo tipo:
+  > ```javascript
+  > {
+  >   topic: '5/0/1',
+  >   payload: true,
+  >   devicename: 'Light Status',
+  >   event: 'Update_NoWrite',
+  >   eventdesc: "The value has been updated from another node and hasn't been received from KNX BUS",
+  >   previouspayload: true
+  > }
+  > ```
 
 ### OUTPUT (invio datagrammi sul bus KNX)
 

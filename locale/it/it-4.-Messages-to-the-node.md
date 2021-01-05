@@ -7,13 +7,46 @@
 ## COME CONTROLLARE I DISPOSITIVI KONNEX
 Il nodo accetta messaggi in ingresso, da inviare al bus KNX e invia in uscita i messaggi arrivati dal bus KNX. <br/>
 Supponiamo di aver fornito un indirizzo di gruppo e un datapoint al nodo, manualmente o con l'aiuto del file ETS.<br/>
+Puoi cambiare al volo queste proprietà del nodo, tramite il messaggio di input. I parametri indicati sotto sono tutti opzionali, tranne il payload.<br/>
 
-**SPEGNERE LA LUCE** <br/>
-<pre>
-// Esempio di funzione che invia un messaggio sul bus KNX
-msg.payload = false; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
-return msg;
-</pre>
+**msg.destination**<br/>
+Per esempio, "0/0/1". Imposta l'indirizzo di gruppo a 3 livelli.
+
+**msg.payload**<br/>
+Per esempio, true/false/21/"Ciao Banana". Imposta il valore da inviare al BUS KNX.
+
+**msg.event**<br/>
+"GroupValue_Write": indica di inviare il telegramma come "scrittura" sul BUS<br/>
+"GroupValue_Response": indica di inviare il telegramma come "risposta" sul BUS.<br/>
+"Update_NoWrite": non invia nulla. Aggiorna semplicemente il valore del nodo KNX-Ultimate (una specie di "Stato passivo). E' utile nel caso serva mantenere uno stato senza scriverlo sul bus, ma leggendolo in un secondo momento con un comando di lettura (per esempio "readrequest")<br/>
+Attenzione: in caso *msg.event = "Update_NoWrite"*, tutti i nodi con l'indirizzo di gruppo di cui viene aggiornato il valore, emetteranno un messaggio in uscita di questo tipo:
+```javascript
+{
+  topic: '5/0/1',
+  payload: true,
+  devicename: 'Light Status',
+  event: 'Update_NoWrite',
+  eventdesc: "The value has been updated from another node and hasn't been received from KNX BUS",
+  previouspayload: true
+}
+```
+Se vuoi inviare un comando di lettura al BUS, per favore usa msg.readstatus qui sotto.<br/>
+
+**msg.readstatus = true**<br/>
+Invia un comando di lettura sul BUS.
+
+**msg.dpt**<br/>
+Per esempio "1.001". Imposta il  <b>Datapoint</b>. (Puoi usare questi formati: 9 , "9" , "9.001" or "DPT9.001")
+
+**msg.writeraw**<br/>
+**msg.bitlenght**<br/>
+Scrive un valore RAW (non formattato) sul BUS. Per favore, leggi sotto negli esempi.<br/>
+
+<br/>
+
+***
+
+## HOW-TO VELOCI
 
 **ACCENDERE UNA LAMPADA** <br/>
 <pre>
@@ -42,6 +75,32 @@ return msg;
 // Invio di una richiesta "read" al bus. Il nodo si aspetta di ricevere una "risposta" dal device KNX. Devi selezionare quindi **Reagisci agli eventi GroupValue response** nelle opzioni del nodo.
 // In questo modo il nodo reagirà alle risposte inviate dal dispositivo che stai interrogando.
 msg.readstatus = true; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
+return msg;
+</pre>
+
+**SCRIVERE UN BUFFER RAW DIRETTAMENTE SUL BUS** <br/>
+Per scrivere un bufer RAW direttamente sul bus, usa le proprietà ***writeraw*** and ***bitlenght*** del msg di ingresso.<br/>
+In questo caso, il *Datapoint* che hai selezionato nella finestra di configurazione di knx-ultimate, viene ignorato.<br/>
+Incolla il codice qui sotto in un nodo funzione e collegalo a knx-ultimate.
+<pre>
+//  If you encode the values by yourself, you can write raw buffers with writeraw.
+// The bitlenght is necessary for datapoint types where the bitlenght does not equal the buffers bytelenght * 8. This is the case for dpt 1 (bitlength 1), 2 (bitlenght 2) and 3 (bitlenght 4).
+// Write raw buffer to a groupaddress with dpt 1 (e.g light on = value true = Buffer<01>) with a bitlength of 1
+msg.writeraw = Buffer.from('01', 'hex'); // Put '00' instead of '01' to switch off the light.
+msg.bitlenght = 1;
+return msg;
+
+// Temperature sample (uncomment below and comment above)
+// Write raw buffer to a groupaddress with dpt 9 (e.g temperature 18.4 °C = Buffer<0730>) without bitlength
+// msg.writeraw = Buffer.from('0730', 'hex');
+// msg.bitlenght = 1;
+// return msg;
+</pre>
+
+**AGGIORNARE IL VALORE DEL NODO SENZA SCRIVERE SUL BUS** <br/>
+<pre>
+msg.event = "Update_NoWrite";
+msg.payload = true;
 return msg;
 </pre>
 
@@ -75,40 +134,6 @@ Non è possibile inviare una richiesta di lettura a tutti i gruppi se non si imp
 // Invia una richiesta di lettura al bus KNX. Ti aspetterai una "risposta" dal bus. È necessario selezionare l'opzione **Reagisci all'evento GroupValue response**.
 // Il nodo reagirà al telegramma di risposta KNX proveniente dal BUS.
 msg.readstatus = true; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
-return msg;
-</pre>
-
-**SCRIVERE UN BUFFER RAW DIRETTAMENTE SUL BUS** <br/>
-Per scrivere un bufer RAW direttamente sul bus, usa le proprietà ***writeraw*** and ***bitlenght*** del msg di ingresso.<br/>
-In questo caso, il *Datapoint* che hai selezionato nella finestra di configurazione di knx-ultimate, viene ignorato.<br/>
-Incolla il codice qui sotto in un nodo funzione e collegalo a knx-ultimate.
-<pre>
-//  If you encode the values by yourself, you can write raw buffers with writeraw.
-// The bitlenght is necessary for datapoint types where the bitlenght does not equal the buffers bytelenght * 8. This is the case for dpt 1 (bitlength 1), 2 (bitlenght 2) and 3 (bitlenght 4).
-// Write raw buffer to a groupaddress with dpt 1 (e.g light on = value true = Buffer<01>) with a bitlength of 1
-msg.writeraw = Buffer.from('01', 'hex'); // Put '00' instead of '01' to switch off the light.
-msg.bitlenght = 1;
-return msg;
-
-// Temperature sample (uncomment below and comment above)
-// Write raw buffer to a groupaddress with dpt 9 (e.g temperature 18.4 °C = Buffer<0730>) without bitlength
-// msg.writeraw = Buffer.from('0730', 'hex');
-// msg.bitlenght = 1;
-// return msg;
-</pre>
-
-***
-
-## OVERRIDES OPZIONALI <br/>
-
-Puoi cambiare al volo queste proprietà del nodo, tramite il messaggio di input. I parametri indicati sotto sono tutti opzionali, tranne il payload.
-
-<pre>
-// Esempio di funzione che invia un messaggio sul bus KNX
-msg.destination = "0/0/1"; // Imposta la destinazione
-msg.payload = false; // Messaggio da inviare
-msg.event = "GroupValue_Write"; // "GroupValue_Write" o "GroupValue_Response". Se vuoi inviare una richiesta "read", per favore usa "readstatus" (vedi sopra).
-msg.dpt = "1.001"; // per esempio "1.001" (Il Datapoint può essere indicato come 9 , "9" , "9.001" o "DPT9.001")
 return msg;
 </pre>
 

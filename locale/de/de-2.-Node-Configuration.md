@@ -43,9 +43,21 @@
 
 - **Ausgabetyp**
 
-  > <code>Schreiben</code>: the node will send the payload to the KNX bus as a 'write' message (standard). <br/>
-  > <code>Antworten</code>: the node will send the payload to the KNX bus as a 'response' message (in case you wish to create your own 'response', in response to a read request).<br/>
-  > <code>Lesen</code>: Der Knot sendet eine Leseanforderung an den KNX-Bus (Sie erwarten dann ein Telegramm vom Typ "Antwort" vom abgefragten Gerät). Sie können alles als Payload übergeben. Es spielt keine Rolle, wir kümmern uns nicht um Payload.
+  > <code>Schreiben</code>:<br/> the node will send the payload to the KNX bus as a 'write' message (standard). <br/>
+  > <code>Antworten</code>:<br/> the node will send the payload to the KNX bus as a 'response' message (in case you wish to create your own 'response', in response to a read request).<br/>
+  > <code>Lesen</code>:<br/> Der Knot sendet eine Leseanforderung an den KNX-Bus (Sie erwarten dann ein Telegramm vom Typ "Antwort" vom abgefragten Gerät). Sie können alles als Payload übergeben. Es spielt keine Rolle, wir kümmern uns nicht um Payload.<br/>
+  > <code>Keine Zusendung. Nur Update (aktualisiert den Wert ohne ein Telegram auf den KNX Bus zu senden)</code>:<br/> es wird nichts an den KNX BUS gesendet. Nur den Payload aller Knoten, die zur gleichen Gruppenadresse gehören, werden aktualisiert. Dies ist bei virtuellen Geräten hilfreich. Bitte beachten Sie dazu die Beispiele im Wiki.<br/>
+  > VORSICHT: bei *Keine Zusendung. Nur Update ...* Alle Knoten mit derselben Gruppenadresse senden einen Payload wie diese an den Flow:
+  > ```javascript
+  > {
+  >   topic: '5/0/1',
+  >   payload: true,
+  >   devicename: 'Light Status',
+  >   event: 'Update_NoWrite',
+  >   eventdesc: "The value has been updated from another node and hasn't been received from KNX BUS",
+  >   previouspayload: true
+  > }
+  > ```
 
 - **Payload nur bei Änderung an den KNX-BUS senden (RBE-Filter)**
 
