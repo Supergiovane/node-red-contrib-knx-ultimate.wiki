@@ -49,16 +49,16 @@
   > * <code>Lettura</code>: il nodo invia una richiesta di lettura sul bus KNX (quindi poi aspettati un telegramma di "risposta" dal device interrogato). Puoi passare come input al nodo qualsiasi payload. Non importa, tanto non verrà preso in considerazione.
   > * <code>Nessun output. Solo aggiornamento (aggiorna solo il valore del nodo, senza scrivere sul BUS KNX)</code>:<br/> non invia nulla. Aggiorna semplicemente il valore del nodo KNX-Ultimate (una specie di "Stato passivo). E' utile nel caso serva mantenere uno stato senza scriverlo sul bus, ma leggendolo in un secondo momento con un comando di lettura (per esempio "readrequest")<br/>
       > Attenzione: in caso di *Nessun output. Solo aggiornamento...*, tutti i nodi con l'indirizzo di gruppo di cui viene aggiornato il valore, emetteranno un messaggio in uscita di questo tipo:
-      > ```javascript
-      > {
-      >   topic: '5/0/1',
-      >   payload: true,
-      >   devicename: 'Light Status',
-      >   event: 'Update_NoWrite',
-      >   eventdesc: "The value has been updated from another node and hasn't been received from KNX BUS",
-      >   previouspayload: true
-      > }
-      > ```
+  > ```javascript
+  > {
+  >   topic: '5/0/1',
+  >   payload: true,
+  >   devicename: 'Light Status',
+  >   event: 'Update_NoWrite',
+  >   eventdesc: "The value has been updated from another node and hasn't been received from KNX BUS",
+  >   previouspayload: true
+  > }
+  > ```
 
 - **Invia payload al bus KNX solo se modificato (filtro RBE)**
 
