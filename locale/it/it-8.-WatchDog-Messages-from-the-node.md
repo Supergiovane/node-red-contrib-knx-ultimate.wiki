@@ -8,46 +8,51 @@ Il nodo WatchDog emette un messaggio ogni volta che riceve un errore da uno dei 
 
 **Quando il watchdog segnala un problema di connessione**
 
-<pre>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-7.-WatchDog-Configuration" target="_blank">Guarda qui.</a>
+
+```javascript
 msg = {
         type:"BUSError" 
-        checkPerformed: "Ethernet" per il controllo base, o "Eth+KNX" per il controllo completo. <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-7.-WatchDog-Configuration" target="_blank">Guarda qui.</a>
-        nodeid: "23HJ.2355" (L'ID del nodo che ha causato l'errore. Puoi cercare il nodo che ha segnalato l'errore, usando la funzione "cerca" di node-red)
+        checkPerformed: "Ethernet" per il controllo base, o "Eth+KNX" per il controllo completo. 
+        nodeid: "23HJ.2355" // (L'ID del nodo che ha causato l'errore. Puoi cercare il nodo che ha segnalato l'errore, usando la funzione "cerca" di node-red)
         payload: true
-        description: (descrizione dell'errore)
-    } </pre>
+        description: // (descrizione dell'errore)
+    }
+```
 <br/>
 
 **In caso di errore di uno dei nodi KNX-Ultimate**
 
-<pre>
+```javascript
 msg = {
         type:"NodeError" 
         checkPerformed: "Self KNX-Ultimate node reporting a red color status"
-        nodeid: "23HJ.2355" (The node ID causing the error, so you can find it using node-red "search" funtion)
+        nodeid: "23HJ.2355" // (The node ID causing the error, so you can find it using node-red "search" funtion)
         payload: true
-        description: (KNX-Ultimate node reports his error here)
+        description: // (KNX-Ultimate node reports his error here)
         completeError:{
-            nodeid: "23HJ.2355" (L'ID del nodo che ha causato l'errore. Puoi cercare il nodo che ha segnalato l'errore, usando la funzione "cerca" di node-red)
-            topic: "0/1/1" (o il "topic" custom impostato sul nodo knx-ultimate)
+            nodeid: "23HJ.2355" // (L'ID del nodo che ha causato l'errore. Puoi cercare il nodo che ha segnalato l'errore, usando la funzione "cerca" di node-red)
+            topic: "0/1/1" // (o il "topic" custom impostato sul nodo knx-ultimate)
             devicename: "Luce cucina"
             GA: "0/1/1"
 
         }
-    } </pre>
+    } 
+```
 <br/>
 
 **In caso di nuova impostazione del gateway, usanto il messaggio msg.setGatewayConfig**
 
-<pre>
+```javascript
 msg = {
         type:"setGatewayConfig" 
         checkPerformed: "The Watchdog node changed the gateway configuration."
-        nodeid: "23HJ.2355" (L'ID del nodo che ha causato l'errore. Puoi cercare il nodo che ha segnalato l'errore, usando la funzione "cerca" di node-red)
+        nodeid: "23HJ.2355" // (L'ID del nodo che ha causato l'errore. Puoi cercare il nodo che ha segnalato l'errore, usando la funzione "cerca" di node-red)
         payload: true
         description: "New Config issued to the gateway. IP:224.0.23.12 Port:3671 PhysicalAddress:15.15.1 BindLocalInterface:Auto"
         completeError:""
-    } </pre>
+    } 
+```
 <br/>
 
 
