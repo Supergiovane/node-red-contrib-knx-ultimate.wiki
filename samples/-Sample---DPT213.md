@@ -8,7 +8,7 @@ You can set the Setpoint and Setpointshift with 3x16 bit Floating Point value.<b
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/DPT213.png" width="90%"><br/>
 
 These 4 property names, are valid for 213.101, 213.102 etc... as well.<br/>
-For example, for 213.100, LegioProtect is the "Comfort" property, Normal is "Standby", etc...
+For example, for 213.101, LegioProtect is the "Comfort" property, Normal is "Standby", etc...
 
 <details><summary>View code</summary>
 
