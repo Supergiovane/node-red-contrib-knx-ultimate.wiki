@@ -1,4 +1,4 @@
-# Samples
+# Datapoint 22
 
 Assuming you send a message from a **function node**, to a knx-ultimate node with Group Address and Datapoint properties set.<br/>
 
