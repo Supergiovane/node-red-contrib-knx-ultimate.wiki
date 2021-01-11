@@ -7,7 +7,7 @@ ALI control gear diagnostic.<br/>
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/DPT237.png" width="90%"><br/>
 
-**Setpoint, Datpoint 222.100 or 222.101**
+**Sample**
 ```javascript
 // DALI control gear diagnostic. Properties explanation:
 // readResponse: true/false (FALSE means Response or spontaneus sending, TRUE means Read)
