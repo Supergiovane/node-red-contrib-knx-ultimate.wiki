@@ -45,9 +45,16 @@ Writes RAW data to the KNX BUS. Please see below an example.<br/>
 
 <br/>
 
-***
+## PROGRAMMATICALLY CHANGE THE NODE CONFIGURATION VIA MSG
 
-## QUICK HOW TO
+It's possible to programmatically change the KNX-Ultimate node configuration, by sending msg.setConfig object to the node.<br/>
+[Please see here the sample page.](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample-setConfig)
+
+<br/>
+<br/>
+<br/>
+
+# QUICK HOW TO
 
 You can more samples [here](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 

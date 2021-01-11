@@ -44,9 +44,16 @@ Scrive un valore RAW (non formattato) sul BUS. Per favore, leggi sotto negli ese
 
 <br/>
 
-***
+## MODIFICARE LA CONFIGURAZIONE DEL NODO TRAMITE MESSAGGIO
 
-## HOW-TO VELOCI
+E' possibile cambiare al configurazione di KNX-Ultimate inviando un messaggio msg.setConfig al nodo.<br/>
+[Vedi qui come fare.](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample-setConfig)
+
+<br/>
+<br/>
+<br/>
+
+# HOW-TO VELOCI
 
 **ACCENDERE UNA LAMPADA** <br/>
 <pre>
