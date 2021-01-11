@@ -19,9 +19,8 @@ All properties are optional, that means, you can change **only the properties yo
 </details>
 
 <br/>
-<br/>
 
-**Sample of changing the properties**
+**Sample changing the properties**
 
 ```javascript
 // Change the node properties as follows:
