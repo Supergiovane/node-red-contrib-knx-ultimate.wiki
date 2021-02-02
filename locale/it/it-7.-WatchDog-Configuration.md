@@ -23,7 +23,8 @@ Il nodo WatchDog è un nodo potente per la segnalazione di errori e problemi di 
 > Selezione il gateway KNX.
 
 * **Livello controllo**
-> ***Ethernet*** : Controlla la connessione tra il gateway knx-ultimate in modalità unicast e la tua interfaccia IP KNX <br/> Controllo di base quindi molto utile. Controlla la connessione tra KNX-Ultimate Gateway e l'interfaccia KNX/IP. Attenzione, a causa della natura della connessione UDP, **funziona solo con le interfacce IP in unicast**, in cui sia impostato un IP che non sia unicast. <br/>
+> ***Ethernet*** : Controlla la connessione tra il gateway knx-ultimate in modalità unicast e la tua interfaccia IP KNX <br/>
+Il controllo viene fatto "pingando" l'intefaccia; non tutte le interfacce rispondono al ping. In questo caso, occorre utilizzare il livello di controllo successivo. <br/>
 <img src = "https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/WatchDogEthernetLevel.png" width = "90%"> <br/>
 
 > ***Ethernet e KNX TP*** : Controllo completo. Funziona con router KNX/IP ed interfacce KNX/IP (oltre a knxd). Utilizzando un dispositivo KNX fisico che risponde a una richiesta di lettura (ad esempio un attuatore luce che ha un indirizzo di gruppo per lo stato), controlla la connessione tra KNX-Ultimate e questo dispositivo KNX fisico, emettendo una richiesta di lettura e attendendo un telegramma di risposta da questo dispositivo. Qualsiasi errore sul trunk Ethernet o sul trunk KNX Twisted Pair verrà notificato. Per impostare questo livello di controllo, è necessario impostare un indirizzo di gruppo in ETS ed aggiungerlo all'uscita "Stato" dell'attuatore KNX. Ad esempio, un attuatore luce ha sicuramente un'uscita di "stato luce" che può **rispondere** ad una **richiesta** di lettura. <br/>
