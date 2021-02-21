@@ -31,3 +31,6 @@
   * [Messaggi al Nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Logger-Messages-to-the-node)
   * *SAMPLES*
     * [Esempi Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)
+* **NODO GLOBAL VARIABLE**
+  * *ESEMPI*
+    * [Scrivere e leggere](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleGlobalContextNode)
