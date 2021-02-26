@@ -21,7 +21,8 @@ msg = {
         destination: "0/1/2" // (Contains the Group Address of the incoming telegram)
         rawValue: buffer[1]raw // (or null, if "GroupValue_Read")
             0: 0x0 // (This is the RAW undecoded value)
-    }} 
+    }} ,
+    emulate : true // Befindet sich das Gateway im Simulationsmodus (siehe Gateway-Dokumentation), ist diese Property ansonsten nicht vorhanden.
 ```
 <br/>
 
@@ -45,7 +46,8 @@ msg = {
         destination: "0/1/2" // (Contains the Group Address of the incoming telegram, same as topic)
         rawValue: buffer[1]raw // (or null, if "GroupValue_Read")
             0: 0x0 // (This is the RAW undecoded value)
-    }}
+    }},
+    emulate : true // Befindet sich das Gateway im Simulationsmodus (siehe Gateway-Dokumentation), ist diese Property ansonsten nicht vorhanden.
 ```
 <br/>
 

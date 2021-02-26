@@ -22,7 +22,8 @@ msg = {
         destination: "0/1/2" // (E' l'indirizzo di gruppo del destinatario del telegramma)
         rawValue: buffer[1]raw // (o null, se "GroupValue_Read")
             0: 0x0 // (Valore non decodificato)
-    }}
+    }},
+    emulate : true // In caso il gateway sia impostato in modalità simulazione (consulta la documentazione del nodo gateway), altrimenti non c'è questa proprietà.    
  ```
 <br/>
 
@@ -46,7 +47,8 @@ msg = {
         destination: "0/1/2" // (Contiene l'indirizzo di gruppo del destinatario del telegramma, uguale al topic)
         rawValue: buffer[1]raw // (oppure null, se "GroupValue_Read")
             0: 0x0 // (Valore non decodificato)
-    }}
+    }},
+    emulate : true // In caso il gateway sia impostato in modalità simulazione (consulta la documentazione del nodo gateway), altrimenti non c'è questa proprietà.    
 ```
 <br/>
 
