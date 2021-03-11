@@ -19,6 +19,11 @@ You can issue a KNX BUS write command, by simply modify the global variable name
 }
 ```
 
+***After the commands have been executed, the global variable with suffix _WRITE is automatically emptied, not to infinitely repeat the commands.***
+
+<br/>
+<br/>
+
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/globalcontextnode.png" width="90%"><br/>
 
 
@@ -45,15 +50,15 @@ if (Ga.payload === false) return {payload : "FOUND AND FALSE"};
 **Send KNX telegram via global variable**
 ```javascript
 // This function writes the value to the KNX bus
-let GroupAddresses = [];
-GroupAddresses.push ({address: "0/0/10", dpt:"1.001", payload:msg.payload});
+let GroupAddressesSend = [];
+GroupAddressesSend.push({address: "0/0/10", dpt:"1.001", payload:msg.payload});
 
 // You can also avoid setting datapoint.
 // This works gread if you have imported the ETS file, otherwise it'll guess the datapoint type by analyzing the payload
-GroupAddresses.push ({address: "0/0/11", payload:msg.payload});
+GroupAddressesSend.push({address: "0/0/11", payload:msg.payload});
 
 // Remember: add the string "_WRITE" after the node name to write to the bus
-global.set("KNXContextBanana_WRITE",GroupAddresses);
+global.set("KNXContextBanana_WRITE",GroupAddressesSend);
 ```
 
 
