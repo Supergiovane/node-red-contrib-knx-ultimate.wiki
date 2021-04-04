@@ -53,13 +53,13 @@
 
   > Il filtro RBE trasmette i dati solo se il payload cambia. Il nodo scrive sul bus KNX solo se il messaggio ricevuto differisce dal valore corrente. Ad esempio, se la luce della cucina è accesa (true) e si invia nuovamente un messaggio true al nodo, il valore non verrà riscritto sul bus. Questo è utile per evitare loop, ma se devi inviare più volte un messaggio sempre uguale, disattiva il filtro.
 
+
+### INPUT (ricezione datagrammi dal bus KNX)
+
 - **Leggi il valore alla connessione/riconnessione**
   
   > Alla connessione/riconnessione, il nodo invierà una richiesta di "lettura" all'indirizzo di gruppo specificato in <b> Indirizzo di gruppo </b> o, se hai selezionato <i>Modalità Universale</i>, su tutti gli indirizzi di gruppo specificati nel file ETS.
-
-
-
-### INPUT (ricezione datagrammi dal bus KNX)
+  > KNX-Ultimate salva tutti i valori degli indirizzi di gruppo su file ed alla disconnessione/riconnessione/riavvio di node-red, vengono resi di nuovo disponibili a tutti i nodi. Puoi scegliere se richiedere il valore del nodo dal BUS oppure dal file, oppure dal file e, in mancanda del file, dal BUS. Se hai selezionato anche "Reagisci all'evento risposta", il valore verrà anche inviato in uscita sul flow.
 
 - **Reagisci solo se il payload del bus KNX è cambiato (filtro RBE)**
 

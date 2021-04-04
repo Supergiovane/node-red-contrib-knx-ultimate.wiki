@@ -53,12 +53,12 @@
 
   > The RBE (Report by Exception) filter, only passes on data if the payload has changed. The node writes to KNX bus only if the received msg.payload differs from the current value. For example, if the kitchen light is on (true) and you send again a msg.payload=true to the node, the value will not be written again to the bus. This is useful to avoid loops.
 
-* **Bei Verbindung / Wiederverbindung einen Gruppenadressen-Wert versenden**
-  > On connection/reconnection, the node will send a 'read' request to the group address specified on the <b>Group Address</b> or, if <i>Universal mode (listen to all Group Addresses) (using ETS file)</i> is selected, on all group addresses specified on the ETS csv file.
-
-
 
 ### EINGANG (Telegramm vom KNX-Bus lesen)
+
+* **Bei Verbindung / Wiederverbindung einen Gruppenadressen-Wert versenden**
+  > On connection/reconnection, the node will send a 'read' request to the group address specified on the <b>Group Address</b> or, if <i>Universal mode (listen to all Group Addresses) (using ETS file)</i> is selected, on all group addresses specified on the ETS csv file.
+  > KNX-Ultimate speichert alle Werte der Gruppenadressen in einer Datei und wird beim Verbindung / Wiederverbindung / Neustarten von Node-Red allen Knoten wieder zur Verfügung gestellt. Sie können wählen, ob der Knotenwert vom BUS oder aus der Datei oder aus der Datei und, falls die Datei nicht vorhanden ist, vom BUS angefordert werden soll. Wenn Sie auch "Auf die Antwort einer Gruppenadresse reagieren" ausgewählt haben, wird der Wert auch im Flow gesendet.
 
 * **Nur bei Änderungen vom KNX-Bus reagieren (RBE filter)**
 
