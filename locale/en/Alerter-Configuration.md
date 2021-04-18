@@ -44,3 +44,65 @@ Enter the device name or its group address. <br/>>
 - **DELETE button**
 
 > Removes a device from the list.
+
+
+<br/>
+<br/>
+
+## MESSAGE OUT OF THE NODE
+
+The node emits a message for each alerted device, at selectable intervals.
+
+<pre>
+msg = {
+    "topic":"0/1/12",
+    "count":3, // TOTAL number of alerted devices
+    "devicename":"Bedroom window",
+    "payload":true
+}
+</pre>
+
+Outgoing message when all devices are at rest
+
+<pre>
+msg = {
+    "topic":"",
+    "count":0,
+    "devicename":"",
+    "payload":false
+}
+</pre>
+
+<br/>
+<br/>
+
+## MESSAGE INTO THE NODE
+
+<pre>
+msg.start = true
+</pre>
+
+The sending cycle of all alerted devices begins. The cycle ends with the last alerted device. To repeat the cycle, send this inbound message again.
+
+<br/>
+
+**Custom device alert** <br/>
+
+To update the true/false value of a custom device, you can send this inbound message
+
+<pre>
+msg = {
+    "topic":"door",
+    "payload":true // Or false to reset the alert for this device
+}
+</pre>
+
+<br/>
+
+## SAMPLE
+
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleAlerter">CLICK HERE FOR THE EXAMPLE</a>
+
+<br/>
+<br/>
+<br/>

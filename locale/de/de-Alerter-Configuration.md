@@ -44,3 +44,66 @@ Geben Sie den Gerätenamen oder die Gruppenadresse ein. <br/>>
 - **Entfern button**
 
 > Entfernt ein Gerät aus der Liste.
+
+
+
+<br/>
+<br/>
+
+## MSG AUS DEM NODE
+
+Der Knoten sendet in auswählbaren Intervallen eine Nachricht für jedes alarmierte Gerät.
+
+<pre>
+msg = {
+    "topic":"0/1/12",
+    "count":3, // GESAMT Anzahl der alarmierten Geräte
+    "devicename":"Bedroom window",
+    "payload":true
+}
+</pre>
+
+Ausgehende Nachricht, wenn alle Geräte in Ruhe sind
+
+<pre>
+msg = {
+    "topic":"",
+    "count":0,
+    "devicename":"",
+    "payload":false
+}
+</pre>
+
+<br/>
+<br/>
+
+## MSG IN DEN NODE
+
+<pre>
+msg.start = true
+</pre>
+
+Der Sendezyklus aller alarmierten Geräte beginnt. Der Zyklus endet mit dem zuletzt alarmierten Gerät. Senden Sie diese eingehende Nachricht erneut, um den Zyklus zu wiederholen.
+
+<br/>
+
+**Benutzerdefinierte Gerätewarnung** <br/>
+
+Um den True/False Wert eines benutzerdefinierten Geräts zu aktualisieren, können Sie diese eingehende MSG senden
+
+<pre>
+msg = {
+    "topic":"door",
+    "payload":true // Oder false, um die Warnung für dieses Gerät zurückzusetzen
+}
+</pre>
+
+<br/>
+
+## BEISPIEL
+
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleAlerter">CLICK HERE FOR THE EXAMPLE</a>
+
+<br/>
+<br/>
+<br/>
