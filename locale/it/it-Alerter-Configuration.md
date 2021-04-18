@@ -46,3 +46,60 @@ Digita il nome del dispositivo o il suo indirizzo di gruppo.<br/>
 - **Pulsante Rimuovi**
 
 > Rimuove un dispositivo dall'elenco.
+
+<br/>
+<br/>
+
+## MESSAGGIO IN USCITA DAL NODO
+
+Il nodo emette un messaggio per ogni dispositivo allertato, ad intervalli selezionabili.
+
+<pre>
+msg = {
+    {
+    "topic":"0/1/12",
+    "count":3, // numero TOTALE di dispositivi allertati
+    "devicename":"Bedroom window",
+    "payload":true
+    }
+}
+</pre>
+
+Messaggio in uscita quando tutti i dispositivi sono a riposo
+
+<pre>
+msg = {
+    {
+    "topic":"",
+    "count":0,
+    "devicename":"",
+    "payload":false
+    }
+}
+</pre>
+
+<br/>
+<br/>
+
+## MESSAGGIO IN INGRESSO AL NODO
+
+<pre>
+msg.start = true
+</pre>
+
+Inizia il ciclo di invio di tutti i dispositivi allertati. Il ciclo termina con l'ultimo dispositivo allertato. Per riperter il ciclo, inviare nuovamente questo messaggio in ingresso.
+
+<br/>
+
+**Alert dispositivo personalizzato** <br/>
+
+Per aggiornare il valore true/false di un dispositivo personalizzato, puoi inviare questo messaggio in ingresso
+
+<pre>
+msg = {
+    {
+    "topic":"door",
+    "payload":true // Oppure false per resettare l'alert di questo dispositivo
+    }
+}
+</pre>
