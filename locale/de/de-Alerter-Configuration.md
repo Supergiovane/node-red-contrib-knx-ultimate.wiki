@@ -1,0 +1,46 @@
+<!-- <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/simple2.png" width="40%"><br/> -->
+## ALERTER KNOT KONFIGURATION
+
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Alerter-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Alerter-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
+
+Mit dem Alerter-Knoten können Sie einem Display oder dem Knoten-Rot-Beitrag-End-Knoten signalisieren (Audio-Feedback), wenn die ausgewählten Geräte alarmiert werden, d. H. Sie haben eine Nutzlast ** true **.
+Der Knoten gibt in festgelegten Intervallen (jeweils eine Nachricht) Nachrichten aus, die die Details jedes alarmierten Geräts enthalten. Der Knoten kann Ihnen beispielsweise mitteilen, wie viele und welche Fenster geöffnet sind. <br/>
+Der Knoten empfängt die Werte der Geräte direkt vom KNX-BUS. Darüber hinaus können Sie personalisierte Nachrichten an den Knoten senden, die nicht mit KNX-Geräten verbunden sind. <br/>
+Auf der Beispielseite wird die Verwendung des Knotens erläutert. <br/>
+
+- **Gateway**
+
+> KNX-Gateway ausgewählt. Es ist auch möglich, kein Gateway auszuwählen. In diesem Fall werden nur eingehende Nachrichten an den Knoten berücksichtigt.
+
+
+- **Name**
+
+> Knot Name.
+
+- **Starttyp des Alarmierungszyklus**
+
+> Hier können Sie das Ereignis auswählen, bei dem der Beginn des Sendens von Nachrichten von alarmierten Geräten übersprungen wird.
+
+- **Intervall zwischen jedem MSG (in Sekunden)**
+
+> Intervall zwischen jeder ausgehenden Nachricht vom Knoten.
+
+## Zu überwachende Geräte
+
+Hier können Sie Geräte zur Überwachung hinzufügen. <br/>
+Geben Sie den Gerätenamen oder die Gruppenadresse ein. <br/>>
+
+
+- **ADD button**
+
+> Fügen Sie der Liste eine Zeile hinzu.
+
+- **Geräte Liste**
+
+> Das erste Feld ist die Gruppenadresse (Sie können aber auch einen beliebigen Text eingeben, den Sie für eingehende Nachrichten verwenden können, siehe Beispielseite), das zweite ist der Gerätename, den Sie nach Belieben ändern können.
+
+- **Entfern button**
+
+> Entfernt ein Gerät aus der Liste.

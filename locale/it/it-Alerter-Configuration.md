@@ -1,0 +1,48 @@
+<!-- <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/simple2.png" width="40%"><br/> -->
+## IMPOSTAZIONI NODO ALERTER
+
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Alerter-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Alerter-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
+
+Con il nodo Alerter puoi segnalare ad un display oppure al nodo node-red-contrib-tts-ultimate (feedback audio) se i dispositivi selezionati sono allertati, cioè hanno payload **true**.<br/>
+Il nodo emette messaggi ad intervalli determinati (un messaggio alla volta) contenenti i dettagli di ciascun dispositivo allertato. Per esempio, il nodo può avvisarti di quante e quali finestre sono aperte.<br/>
+Il nodo riceve direttamente dal BUS KNX i valori dei dispositivi. Inoltre, puoi inviare al nodo messaggi personalizzati, non legati a dispositivi KNX.<br/>
+La pagina di esempio ti spiega bene come utilizzare il nodo.<br/>
+
+- **Gateway**
+
+> Gateway KNX selezionato. E' possibile anche non selezionare alcun gateway; in questo caso, verranno considerati solo i messaggi in ingresso al nodo.
+
+
+- **Nome**
+
+> Nome nodo.
+
+- **Modalità avvio allerta**
+
+> Qui puoi selezionare l'evento che scantenerà l'inizio dell'invio dei messaggi dei dispositivi allertati.
+
+- **Intervallo tra ciascun messaggio (in secondi)**
+
+> Intervallo tra ciascun messaggio in uscita dal nodo.
+
+
+
+## DISPOSITIVI DA MONITORARE
+
+Qui puoi aggiungere dispositivi da monitorare.<br/>
+Digita il nome del dispositivo o il suo indirizzo di gruppo.<br/>
+
+
+- **Pulsante AGGIUNGI**
+
+> Aggiungi una riga all'elenco.
+
+- **Righe dei dispositivi**
+
+> Il primo campo è l'indirizzo del gruppo (ma puoi anche inserire un testo qualsiasi, che puoi usare con i messaggi in igresso, guarda la pagina di esempio), il secondo è il nome del dispositivo, che puoi cambiare a piacimento.
+
+- **Pulsante Rimuovi**
+
+> Rimuove un dispositivo dall'elenco.

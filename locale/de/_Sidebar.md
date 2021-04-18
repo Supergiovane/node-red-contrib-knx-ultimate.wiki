@@ -30,7 +30,11 @@
   * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Messages-to-the-node)
   * *BEISPIEL*
     * [Sample Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)
-* **GLOBAL VARIABLE NODE**
+* **GLOBAL VARIABLE KNOT**
   * [CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-GlobalVariable)
   * *BEISPIEL*
     * [Read and Write variable](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleGlobalContextNode)
+* **ALERTER KNOT**
+  * [CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Alerter-Configuration)
+  * *BEISPIEL*
+    * [Fenster open](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleAlerter)

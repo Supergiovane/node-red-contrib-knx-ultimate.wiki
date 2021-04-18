@@ -34,5 +34,8 @@
 **GLOBAL CONTEXT NODE**
   * [Read and Write variable](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleGlobalContextNode)
 
+**ALERTER NODE**
+  * [Samples](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleAlerter)
+
 **YOUTUBE SAMPLES**
 * [Youtube samples](https://www.youtube.com/playlist?list=PL9Yh1bjbLAYpfy1Auz6CKDfXUusgMwOQr)

@@ -1,5 +1,5 @@
 
 ## Navigation
-* [Overview](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Overview)
-* [Vorschau](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Overview)
-* [Presentazione](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Overview)
+* [Help in English](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Overview)
+* [Hilfe auf Deutch](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Overview)
+* [Aiuto in Italiano](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Overview)

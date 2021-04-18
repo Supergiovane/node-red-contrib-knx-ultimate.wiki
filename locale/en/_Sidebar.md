@@ -35,3 +35,7 @@
   * [CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable)
   * *SAMPLES*
     * [Read and Write variable](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleGlobalContextNode)
+* **ALERTER NODE**
+  * [CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration)
+  * *SAMPLE*
+    * [Windows open](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleAlerter)

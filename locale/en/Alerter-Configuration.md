@@ -1,0 +1,46 @@
+<!-- <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/simple2.png" width="40%"><br/> -->
+## ALERTER NODE CONFIGURATION
+
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Alerter-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Alerter-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
+
+With the Alerter node you can signal to a display or to the node-red-contrib-tts-ultimate node (audio feedback) if the selected devices are alerted, i.e. they have payload **true**.
+The node issues messages at specified intervals (one message at a time) containing the details of each alerted device. For example, the node can tell you how many and which windows are open. <br/>
+The node receives the values of the devices directly from the KNX BUS. Furthermore, you can send personalized messages to the node, not linked to KNX devices. <br/>
+The example page explains how to use the node. <br/>
+
+- **Gateway**
+
+> KNX gateway selected. It is also possible not to select any gateway; in this case, only incoming messages to the node will be considered.
+
+
+- **Name**
+
+> Node name.
+
+- **Alerting cycle start type**
+
+> Here you can select the event that will skip the start of sending messages from alerted devices.
+
+- **Interval between each MSG (in seconds)**
+
+> Interval between each outgoing message from the node.
+
+## DEVICES TO MONITOR
+
+Here you can add devices to monitor. <br/>
+Enter the device name or its group address. <br/>>
+
+
+- **ADD button**
+
+> Add a row to the list.
+
+- **Device's rows**
+
+> The first field is the group address (but you can also enter any text, which you can use with inbound messages, see the example page), the second is the device name, which you can change at will.
+
+- **DELETE button**
+
+> Removes a device from the list.
