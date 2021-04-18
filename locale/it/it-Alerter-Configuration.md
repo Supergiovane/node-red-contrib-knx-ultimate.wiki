@@ -56,12 +56,10 @@ Il nodo emette un messaggio per ogni dispositivo allertato, ad intervalli selezi
 
 <pre>
 msg = {
-    {
     "topic":"0/1/12",
     "count":3, // numero TOTALE di dispositivi allertati
     "devicename":"Bedroom window",
     "payload":true
-    }
 }
 </pre>
 
@@ -69,12 +67,10 @@ Messaggio in uscita quando tutti i dispositivi sono a riposo
 
 <pre>
 msg = {
-    {
     "topic":"",
     "count":0,
     "devicename":"",
     "payload":false
-    }
 }
 </pre>
 
@@ -97,9 +93,14 @@ Per aggiornare il valore true/false di un dispositivo personalizzato, puoi invia
 
 <pre>
 msg = {
-    {
     "topic":"door",
     "payload":true // Oppure false per resettare l'alert di questo dispositivo
-    }
 }
 </pre>
+
+<br/>
+<br/>
+
+## ESEMPIO
+
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleAlerter">CLICK HERE FOR THE EXAMPLE</a>
