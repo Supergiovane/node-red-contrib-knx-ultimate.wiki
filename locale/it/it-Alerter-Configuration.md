@@ -52,8 +52,10 @@ Digita il nome del dispositivo o il suo indirizzo di gruppo.<br/>
 
 ## MESSAGGIO IN USCITA DAL NODO
 
-Il nodo emette un messaggio per ogni dispositivo allertato, ad intervalli selezionabili.
+PIN1: Il nodo emette un messaggio per ogni dispositivo allertato, ad intervalli selezionabili.<br/>
+PIN2: Il nodo emette un messaggio unico contenente tutti i dispositivi allertati.<br/>
 
+**PIN1**
 <pre>
 msg = {
     "topic":"0/1/12",
@@ -63,8 +65,19 @@ msg = {
 }
 </pre>
 
+**PIN2**
+<pre>
+msg = {
+    "topic":"door, 0/0/11, 0/1/2, 0/0/9",
+    "devicename":"Main Door, Applique soggiorno, Applique taverna, Luce studio",
+    "count":4,
+    "payload":true
+    }
+</pre>
+
 Messaggio in uscita quando tutti i dispositivi sono a riposo
 
+**PIN1, PIN2**
 <pre>
 msg = {
     "topic":"",

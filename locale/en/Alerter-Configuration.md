@@ -30,7 +30,7 @@ The example page explains how to use the node. <br/>
 ## DEVICES TO MONITOR
 
 Here you can add devices to monitor. <br/>
-Enter the device name or its group address. <br/>>
+Enter the device name or its group address. <br/>
 
 
 - **ADD button**
@@ -51,8 +51,10 @@ Enter the device name or its group address. <br/>>
 
 ## MESSAGE OUT OF THE NODE
 
-The node emits a message for each alerted device, at selectable intervals.
+PIN1: The node emits a message for each alerted device, at selectable intervals.<br/>
+PIN2: The node emits a unique message containing all alerted devices.<br/>
 
+**PIN1**
 <pre>
 msg = {
     "topic":"0/1/12",
@@ -62,8 +64,19 @@ msg = {
 }
 </pre>
 
+**PIN2**
+<pre>
+msg = {
+    "topic":"door, 0/0/11, 0/1/2, 0/0/9",
+    "devicename":"Main Door, Applique soggiorno, Applique taverna, Luce studio",
+    "count":4,
+    "payload":true
+    }
+</pre>
+
 Outgoing message when all devices are at rest
 
+**PIN1, PIN2**
 <pre>
 msg = {
     "topic":"",

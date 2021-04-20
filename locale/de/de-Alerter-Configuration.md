@@ -30,7 +30,7 @@ Auf der Beispielseite wird die Verwendung des Knotens erläutert. <br/>
 ## Zu überwachende Geräte
 
 Hier können Sie Geräte zur Überwachung hinzufügen. <br/>
-Geben Sie den Gerätenamen oder die Gruppenadresse ein. <br/>>
+Geben Sie den Gerätenamen oder die Gruppenadresse ein. <br/>
 
 
 - **ADD button**
@@ -52,8 +52,10 @@ Geben Sie den Gerätenamen oder die Gruppenadresse ein. <br/>>
 
 ## MSG AUS DEM NODE
 
-Der Knoten sendet in auswählbaren Intervallen eine Nachricht für jedes alarmierte Gerät.
+PIN1: Der Knot sendet in auswählbaren Intervallen eine MSG für jedes alarmierte Gerät.<br/>
+PIN2: Der Knot gibt eine eindeutige MSG aus, die alle alarmierten Geräte enthält.<br/>
 
+**PIN1**
 <pre>
 msg = {
     "topic":"0/1/12",
@@ -63,8 +65,20 @@ msg = {
 }
 </pre>
 
+**PIN2**
+<pre>
+msg = {
+    "topic":"door, 0/0/11, 0/1/2, 0/0/9",
+    "devicename":"Main Door, Applique soggiorno, Applique taverna, Luce studio",
+    "count":4,
+    "payload":true
+    }
+</pre>
+
+
 Ausgehende Nachricht, wenn alle Geräte in Ruhe sind
 
+**PIN1, PIN2**
 <pre>
 msg = {
     "topic":"",
