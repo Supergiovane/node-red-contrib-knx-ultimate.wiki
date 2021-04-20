@@ -54,6 +54,7 @@ Digita il nome del dispositivo o il suo indirizzo di gruppo.<br/>
 
 PIN1: Il nodo emette un messaggio per ogni dispositivo allertato, ad intervalli selezionabili.<br/>
 PIN2: Il nodo emette un messaggio unico contenente tutti i dispositivi allertati.<br/>
+PIN3: Il nodo emette un messaggio contenente solamente l'ultimo dispositivo allertato.<br/>
 
 **PIN1**
 <pre>
@@ -77,9 +78,20 @@ msg = {
     }
 </pre>
 
+**PIN3**
+<pre>
+msg = {
+    "topic":"0/1/12",
+    "count":3, // numero TOTALE di dispositivi allertati
+    "devicename":"Camera letto",
+    "longdevicename":"Finestra camera da letto",
+    "payload":true
+}
+</pre>
+
 Messaggio in uscita quando tutti i dispositivi sono a riposo
 
-**PIN1, PIN2**
+**PIN1, PIN2, PIN3**
 <pre>
 msg = {
     "topic":"",

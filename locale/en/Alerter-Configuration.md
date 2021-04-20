@@ -53,6 +53,7 @@ Enter the device name or its group address. <br/>
 
 PIN1: The node emits a message for each alerted device, at selectable intervals.<br/>
 PIN2: The node emits a unique message containing all alerted devices.<br/>
+PIN3: The node emits a message containing only the last alerted device.<br/>
 
 **PIN1**
 <pre>
@@ -76,9 +77,20 @@ msg = {
     }
 </pre>
 
+**PIN3**
+<pre>
+msg = {
+    "topic":"0/1/12",
+    "count":3, // TOTAL number of alerted devices
+    "devicename":"Bedroom window",
+    "longdevicename":"Bedroom main window",
+    "payload":true
+}
+</pre>
+
 Outgoing message when all devices are at rest
 
-**PIN1, PIN2**
+**PIN1, PIN2, PIN3**
 <pre>
 msg = {
     "topic":"",

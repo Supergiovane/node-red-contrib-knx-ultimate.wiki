@@ -54,6 +54,7 @@ Geben Sie den Gerätenamen oder die Gruppenadresse ein. <br/>
 
 PIN1: Der Knot sendet in auswählbaren Intervallen eine MSG für jedes alarmierte Gerät.<br/>
 PIN2: Der Knot gibt eine eindeutige MSG aus, die alle alarmierten Geräte enthält.<br/>
+PIN3: Der Knot sendet nur das letzte alarmierte Gerät.<br/>
 
 **PIN1**
 <pre>
@@ -77,10 +78,20 @@ msg = {
     }
 </pre>
 
+**PIN3**
+<pre>
+msg = {
+    "topic":"0/1/12",
+    "count":3, // GESAMT Anzahl der alarmierten Geräte
+    "devicename":"bath Fenster",
+    "longdevicename":"Bath Nord Fenster",
+    "payload":true
+}
+</pre>
 
 Ausgehende Nachricht, wenn alle Geräte in Ruhe sind
 
-**PIN1, PIN2**
+**PIN1, PIN2, PIN3**
 <pre>
 msg = {
     "topic":"",
