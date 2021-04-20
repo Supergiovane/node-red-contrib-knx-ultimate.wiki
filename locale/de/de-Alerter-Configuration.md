@@ -39,7 +39,7 @@ Geben Sie den Gerätenamen oder die Gruppenadresse ein. <br/>
 
 - **Geräte Liste**
 
-> Das erste Feld ist die Gruppenadresse (Sie können aber auch einen beliebigen Text eingeben, den Sie für eingehende Nachrichten verwenden können, siehe Beispielseite), das zweite ist der Gerätename, den Sie nach Belieben ändern können.
+> Das erste Feld ist die Gruppenadresse (Sie können aber auch einen beliebigen Text eingeben, den Sie für eingehende Nachrichten verwenden können, siehe Beispielseite), das zweite ist der Gerätename **(MAX 14 BUCHSTABE)**, das dritte ist der lange Gerätename.
 
 - **Entfern button**
 
@@ -60,7 +60,8 @@ PIN2: Der Knot gibt eine eindeutige MSG aus, die alle alarmierten Geräte enthä
 msg = {
     "topic":"0/1/12",
     "count":3, // GESAMT Anzahl der alarmierten Geräte
-    "devicename":"Bedroom window",
+    "devicename":"bath Fenster",
+    "longdevicename":"Bath Nord Fenster",
     "payload":true
 }
 </pre>
@@ -69,7 +70,8 @@ msg = {
 <pre>
 msg = {
     "topic":"door, 0/0/11, 0/1/2, 0/0/9",
-    "devicename":"Main Door, Applique soggiorno, Applique taverna, Luce studio",
+    "devicename":"Tuer, Applique soggioWohnzimmerrno, Applique2 Wohnzimmer, Licht studio",
+    "longdevicename":"Main Tuer, Applique recht Wohnzimmer, Applique links Wohnzimmer, Licht links studio",
     "count":4,
     "payload":true
     }
@@ -84,6 +86,7 @@ msg = {
     "topic":"",
     "count":0,
     "devicename":"",
+    "longdevicename":"",
     "payload":false
 }
 </pre>

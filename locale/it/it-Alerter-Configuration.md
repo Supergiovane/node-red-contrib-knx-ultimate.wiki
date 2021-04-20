@@ -41,7 +41,7 @@ Digita il nome del dispositivo o il suo indirizzo di gruppo.<br/>
 
 - **Righe dei dispositivi**
 
-> Il primo campo è l'indirizzo del gruppo (ma puoi anche inserire un testo qualsiasi, che puoi usare con i messaggi in igresso, guarda la pagina di esempio), il secondo è il nome del dispositivo, che puoi cambiare a piacimento.
+> Il primo campo è l'indirizzo del gruppo (ma puoi anche inserire un testo qualsiasi, che puoi usare con i messaggi in igresso, guarda la pagina di esempio), il secondo è il nome del dispositivo **(MAX 14 CARATTERI)**, il terzo è il nome lungo del dispositivo.
 
 - **Pulsante Rimuovi**
 
@@ -61,6 +61,7 @@ msg = {
     "topic":"0/1/12",
     "count":3, // numero TOTALE di dispositivi allertati
     "devicename":"Bedroom window",
+    "longdevicename":"Main Bedroom window",
     "payload":true
 }
 </pre>
@@ -70,6 +71,7 @@ msg = {
 msg = {
     "topic":"door, 0/0/11, 0/1/2, 0/0/9",
     "devicename":"Main Door, Applique soggiorno, Applique taverna, Luce studio",
+    "longdevicename":"Main Entry Door, Applique lato tavolino soggiorno, Applique lato proiettore taverna, Luce soffitto studio",
     "count":4,
     "payload":true
     }
@@ -83,6 +85,7 @@ msg = {
     "topic":"",
     "count":0,
     "devicename":"",
+    "longdevicename":"",
     "payload":false
 }
 </pre>

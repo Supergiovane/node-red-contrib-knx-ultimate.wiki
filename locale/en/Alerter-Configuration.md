@@ -39,7 +39,7 @@ Enter the device name or its group address. <br/>
 
 - **Device's rows**
 
-> The first field is the group address (but you can also enter any text, which you can use with inbound messages, see the example page), the second is the device name, which you can change at will.
+> The first field is the group address (but you can also enter any text, which you can use with inbound messages, see the example page), the second is the device name **(MAX 14 CHARS)**, the third is the long device name.
 
 - **DELETE button**
 
@@ -60,6 +60,7 @@ msg = {
     "topic":"0/1/12",
     "count":3, // TOTAL number of alerted devices
     "devicename":"Bedroom window",
+    "longdevicename":"Bedroom main window",
     "payload":true
 }
 </pre>
@@ -69,6 +70,7 @@ msg = {
 msg = {
     "topic":"door, 0/0/11, 0/1/2, 0/0/9",
     "devicename":"Main Door, Applique soggiorno, Applique taverna, Luce studio",
+    "longdevicename":"Main entry Door, Applique sinistra soggiorno, Applique destra taverna, Luce soffitto studio",
     "count":4,
     "payload":true
     }
@@ -82,6 +84,7 @@ msg = {
     "topic":"",
     "count":0,
     "devicename":"",
+    "longdevicename":"",
     "payload":false
 }
 </pre>
