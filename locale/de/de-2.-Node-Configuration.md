@@ -56,7 +56,7 @@
 
 ### EINGANG (Telegramm vom KNX-Bus lesen)
 
-* **Bei Verbindung / Wiederverbindung einen Gruppenadressen-Wert versenden**
+* **Bei Verbindung/Wiederverbindung der Wert lesen**
   > On connection/reconnection, the node will send a 'read' request to the group address specified on the <b>Group Address</b> or, if <i>Universal mode (listen to all Group Addresses) (using ETS file)</i> is selected, on all group addresses specified on the ETS csv file.
   > KNX-Ultimate speichert alle Werte der Gruppenadressen in einer Datei und wird beim Verbindung / Wiederverbindung / Neustarten von Node-Red allen Knoten wieder zur Verfügung gestellt. Sie können wählen, ob der Knotenwert vom BUS oder aus der Datei oder aus der Datei und, falls die Datei nicht vorhanden ist, vom BUS angefordert werden soll. Wenn Sie auch "Auf die Antwort einer Gruppenadresse reagieren" ausgewählt haben, wird der Wert auch im Flow gesendet.
 

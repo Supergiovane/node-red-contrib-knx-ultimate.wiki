@@ -5,7 +5,12 @@ The node issues messages at specified intervals (one message at a time) containi
 The node receives the values of the devices directly from the KNX BUS. Furthermore, you can send personalized messages to the node, not linked to KNX devices. <br/>
 The example explains how to use the node. <br/>
 
+**READ EACH DEVICE VALUE**
 
+You can issue a KNX Read for each device, by sending <code>msg.readstatus = true</code> to the node.
+
+<br/>
+<br/>
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/alerter.png" width="90%"><br/>
 

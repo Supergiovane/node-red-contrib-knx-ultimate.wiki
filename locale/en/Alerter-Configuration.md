@@ -32,6 +32,9 @@ The example page explains how to use the node. <br/>
 Here you can add devices to monitor. <br/>
 Enter the device name or its group address. <br/>
 
+- **Read value of each device on connection/reconnect**
+
+> On connection/reconnection, the node will send a 'read' request each device belonging to the list.
 
 - **ADD button**
 
@@ -106,9 +109,11 @@ msg = {
 
 ## MESSAGE INTO THE NODE
 
-<pre>
-msg.start = true
-</pre>
+<code>msg.readstatus = true</code>
+
+Read the value of each device belonging to the list.
+
+<code>msg.start = true</code>
 
 The sending cycle of all alerted devices begins. The cycle ends with the last alerted device. To repeat the cycle, send this inbound message again.
 

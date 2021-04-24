@@ -32,6 +32,9 @@ Auf der Beispielseite wird die Verwendung des Knotens erläutert. <br/>
 Hier können Sie Geräte zur Überwachung hinzufügen. <br/>
 Geben Sie den Gerätenamen oder die Gruppenadresse ein. <br/>
 
+- **Bei Verbindung/Wiederverbindung je Gerat-Wert lesen**
+
+> Bei Verbindung/Wiederverbindung, alle Geräte der Liste werden gelesen und der Wert je Gerat wird aktualisiert.
 
 - **ADD button**
 
@@ -107,9 +110,11 @@ msg = {
 
 ## MSG IN DEN NODE
 
-<pre>
-msg.start = true
-</pre>
+<code>msg.readstatus = true</code>
+
+Alle Geräte der Liste werden gelesen und der Wert wird aktualisiert.
+
+<code>msg.start = true</code>
 
 Der Sendezyklus aller alarmierten Geräte beginnt. Der Zyklus endet mit dem zuletzt alarmierten Gerät. Senden Sie diese eingehende Nachricht erneut, um den Zyklus zu wiederholen.
 

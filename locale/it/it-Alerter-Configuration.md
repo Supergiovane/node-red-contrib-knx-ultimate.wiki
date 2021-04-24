@@ -34,10 +34,15 @@ La pagina di esempio ti spiega bene come utilizzare il nodo.<br/>
 Qui puoi aggiungere dispositivi da monitorare.<br/>
 Digita il nome del dispositivo o il suo indirizzo di gruppo.<br/>
 
+- **Leggi il valore di ogni device alla connessione/riconnessione**
+  
+ > Alla connessione/riconnessione, il nodo invierà sul BUS una richiesta di "lettura" all'indirizzo di gruppo di ogni device.
+ 
 
 - **Pulsante AGGIUNGI**
 
 > Aggiungi una riga all'elenco.
+
 
 - **Righe dei dispositivi**
 
@@ -107,9 +112,11 @@ msg = {
 
 ## MESSAGGIO IN INGRESSO AL NODO
 
-<pre>
-msg.start = true
-</pre>
+<code>msg.readstatus = true</code>
+
+Legge il valore di ogni device nella lista.
+
+<code>msg.start = true</code>
 
 Inizia il ciclo di invio di tutti i dispositivi allertati. Il ciclo termina con l'ultimo dispositivo allertato. Per riperter il ciclo, inviare nuovamente questo messaggio in ingresso.
 
