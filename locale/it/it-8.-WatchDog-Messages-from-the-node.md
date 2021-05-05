@@ -47,12 +47,27 @@ msg = {
 msg = {
         type:"setGatewayConfig" 
         checkPerformed: "The Watchdog node changed the gateway configuration."
-        nodeid: "23HJ.2355" // (L'ID del nodo che ha causato l'errore. Puoi cercare il nodo che ha segnalato l'errore, usando la funzione "cerca" di node-red)
+        nodeid: "23HJ.2355" // (L'ID del nodo che ha impostato la nuova configurazione. Puoi cercare il nodo usando la funzione "cerca" di node-red)
         payload: true
         description: "New Config issued to the gateway. IP:224.0.23.12 Port:3671 PhysicalAddress:15.15.1 BindLocalInterface:Auto"
         completeError:""
     } 
 ```
 <br/>
+
+**In caso di fozatura connessione/disconnessione del gateway**
+
+```javascript
+msg = {
+        type:"connectGateway" 
+        checkPerformed: "The Watchdog issued a connection/disconnection to the gateway."
+        nodeid: "23HJ.2355" // (L'ID del nodo. Puoi cercare il nodo usando la funzione "cerca" di node-red)
+        payload: true // true se hai richiesto la connessione, false se hai richiesto la disconnessione
+        description: "Connection"
+        completeError:""
+    } 
+```
+<br/>
+
 
 

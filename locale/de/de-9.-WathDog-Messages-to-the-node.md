@@ -45,6 +45,21 @@ msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindT
 return msg;
 ```
 
+**FORCE GATEWAY'S DISCONNECTION AND DISABLE AUTO RECONNECTION ATTEMPTS** <br/>
+
+```javascript
+// Force the gateway's disconnection from the BUS and stop the reconnection's attempts.
+msg.connectGateway = false;
+return msg;
+```
+
+**FORCE GATEWAY'S CONNECTION AND ENABLE THE AUTO RECONNECTION ATTEMPTS** <br/>
+
+```javascript
+// Force the gateway's connection to the BUS and activate the reconnection's attempts.
+msg.connectGateway = true;
+return msg;
+```
 
 
 
