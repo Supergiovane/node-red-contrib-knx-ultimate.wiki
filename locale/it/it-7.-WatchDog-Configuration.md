@@ -8,7 +8,7 @@
 **Che cosa fa?**
 1. Verifica la corretta comunicazione/connessione del BUS KNX inviando un telegramma a intervalli regolari, controllando la risposta e inviando un messaggio al flow in caso di interruzione della connessione al bus KNX. Ci sono due livelli di controllo, vedi sotto.
 2. Cambia i parametri di configurazione del gateway, cioè la connessione al router/interfaccia KNX/IP (ad esempio, se disponi di 2 router KNX/IP e vuoi passare da uno all'altro, per il backup della connessione). <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog" target="_blank"> Vedi qui come fare. </a>
-3. Forza la connessione/disconnessione del gateway dal BUS KNX. <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog" target="_blank"> Vedi qui come fare. </a>
+3. Forza la connessione/disconnessione del gateway dal BUS KNX e contestualmente attiva/disattiva i tentativi di riconnessione. <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog" target="_blank"> Vedi qui come fare. </a>
 
 
 **Controllo di livello Ethernet e KNX Twisted Pair**
