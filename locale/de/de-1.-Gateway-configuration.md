@@ -31,8 +31,11 @@ To be able to interact with the KNX bus, you need to configure the Node's gatewa
 * **Datenpunkt im Status anzeigen**
 > Display the node's KNX Datapoint. 
 
+* **Wiederholt (R-Flag) telegramme vom BUS unterdrücken**
+When enabled, this option suppress the telegrams marked as "repeated" (with R-Flag) coming from the bus. The gateway will not react to telegrams coming from KNX bus, marked as "Repeated". Whenever a KNX device sends a telegram to the bus to a specific group address, it waits for an acknowledge signal, confirming that the telegram has arrived. If it doesn't receive this acknowledgemet, it sends the same telegrams again (for a maximum of 3 times). This can lead to multiple msg to be output by the KNX-Ultimate nodes. You can avoid this by setting the RBE filter on standard KNX-Ultimate nodes, but for KNX-Ultimate nodes set as "Universal", RBE filter is not avaiable, so you must enable this option.  https://support.knx.org/hc/en-us/articles/115003805665-Multiple-LL-acknowledgements
+
 * **ACK-Anfrage unterdrücken**
-> This option help compatibility with old Siemens SWG1 148-1AB22 IP Interface firmware and other EHT/KNX interfaces that does'nt like the ACK. Default "unchecked". Check it to help compatibility
+> This option help compatibility with old Siemens SWG1 148-1AB22 IP Interface firmware and other EHT/KNX interfaces that does'nt like the ACK. Default "unchecked". Check it to help compatibility. This is only applicable to KNX/IP Interfaces.
 
 * **Verzögerung zwischen jedem Telegramm (in Millisekunden)**
 > This option allows you to specify a delay between each telegram sent to the KNX BUS. Increase the delay if your KNX/IP Interface/Router has trouble receiving ethernet telegrams, or in the ETS debugger, some telegrams are missing. The default is 50. The other option **und weitere Verzögerung nur zwischen -lese- Telegrammen multiplizieren** it's useful if you want to further increase the delay **only** between *read* telegrams, having lower proirity. For example, if you set the delay to ***50ms***, and set this value to ***10x***, you'll have a delay of 500ms between *read* telegrams. The delay between other *write* and *response* telegrams, remains 50ms.

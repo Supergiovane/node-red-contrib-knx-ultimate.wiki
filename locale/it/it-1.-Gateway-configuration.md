@@ -34,6 +34,9 @@ Se usi un Router KNX/IP, lascia pure i valori predefiniti.
 * **Visualizza il DPT nello stato**
 > Visualizza i Datapoints. 
 
+* **Sopprimi telegrammi dal BUS ripetuti (Flag R)**
+Quando abilitata, questa opzione sopprime i telegrammi contrassegnati come "ripetuti" (con Flag R) provenienti dal bus. Il gateway non reagirà ai telegrammi provenienti dal bus KNX, contrassegnati come "Ripetuti". Ogni volta che un dispositivo KNX invia un telegramma sul bus ad un determinato indirizzo di gruppo, attende un "segnale" che conferma l'arrivo del telegramma. Se non riceve questo riscontro, invia nuovamente lo stesso telegramma (per un massimo di 3 volte). Ciò può comportare l'emissione di più messaggi dai nodi KNX-Ultimate. Puoi evitarlo impostando il filtro RBE sui nodi KNX-Ultimate standard, ma per i nodi KNX-Ultimate impostati come "Universali", il filtro RBE non è disponibile, quindi devi abilitare questa opzione. https://support.knx.org/hc/en-us/articles/115003805665-Multiple-LL-acknowledgements
+
 * **Sopprimi richieste ACK**
 > Questa opzione aiuta la compatibilità con i vecchi Siemens SWG1 148-1AB22 IP Interface e altre interfacce EHT/KNX, che non supportano l'ACK dei datagrammi.
 
