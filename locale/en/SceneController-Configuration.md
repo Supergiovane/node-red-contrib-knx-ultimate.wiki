@@ -36,8 +36,17 @@ You need to add devices to the scene, like a standard real scene controller knx 
 
 - **Row's field**
 
-  > First field is the group address, second is the datapoint, third is the default value for this device in the scene (this can be overridden by the *scene save* function). Below, is the device name.
+  > First field is the group address, second is the datapoint, third is the default value for this device in the scene (this can be overridden by the *scene save* function). Below, is the device name.<br/> To insert a *pause*, type **wait** in the first field and a number in the last field, that represents the time (in milliseconds) of the pause, for example **2000** <br/>
 
 - **Remove button**
 
   > Remove a device from the list.
+
+<br/>
+<br/>
+
+## SEE ALSO
+* [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-MSG-from-the-node)
+* [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-MSG-to-the-node)
+* *SAMPLES*
+  * [Sample Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)

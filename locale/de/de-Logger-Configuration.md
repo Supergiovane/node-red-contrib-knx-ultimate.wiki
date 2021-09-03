@@ -34,3 +34,12 @@ You can save the file on disk or send it to an FTP server, for example. The file
 
 * **Maximale Anzahl von Zeilen im XML (0 = keine Begrenzung)**
 > This represents the maximum number of line, that the XML file can contain in the interval specified above. Put 0 not to limit the number of rows in the file.
+
+<br/>
+<br/>
+
+## SIEHE AUCH
+* [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Messages-from-the-node)
+* [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Messages-to-the-node)
+* *BEISPIEL*
+    * [Sample Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)

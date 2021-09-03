@@ -36,8 +36,18 @@ Devi aggiungere dispositivi alla scena, come un normale dispositivo reale di con
 
 - **Righe dei dispositivi**
 
-> Il primo campo è l'indirizzo del gruppo, il secondo è il datapoint, il terzo è il valore predefinito per questo dispositivo nella scena (questo valore verrà ignorato se hai salvato una scena tramite l'indirizzo di gruppo del campo **salvataggio scena**). Sotto, c'è il nome del dispositivo, che puoi cambiare a piacimento.
+> Il primo campo è l'indirizzo del gruppo, il secondo è il datapoint, il terzo è il valore predefinito per questo dispositivo nella scena (questo valore verrà ignorato se hai salvato una scena tramite l'indirizzo di gruppo del campo **salvataggio scena**). Sotto, c'è il nome del dispositivo, che puoi cambiare a piacimento.<br/>Per inserire una *pausa*, digita **wait** nel primo campo ed un numero che rappresenta il tempo (in millisecondi) della pausa, ad esempio **2000**<br/>
 
 - **Pulsante Rimuovi**
 
 > Rimuove un dispositivo dalla scena.
+
+<br/>
+<br/>
+
+## VEDI ANCHE
+
+* [Messaggi dal nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SceneController-MSG-from-the-node)
+* [Messagi al nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SceneController-MSG-to-the-node)
+* *ESEMPI*
+    * [Sample Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)

@@ -50,3 +50,13 @@ In questo esempio: in ETS, assegnare un'uscita di questo attuatore KNX Gira allo
 
 * **Numero di tentativi prima di dare un errore**
 > Dopo che il telegramma è stato inviato per questo numero di volte, senza aver ottenuto alcuna risposta dal bus KNX, il nodo genera un errore sul pin di uscita 2.
+
+
+<br/>
+<br/>
+
+## VEDI ANCHE
+* [Messaggi dal Nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-8.-WatchDog-Messages-from-the-node)
+* [Messaggi al Nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-9.-WathDog-Messages-to-the-node)
+* *ESEMPI*
+    * [Esempi WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)

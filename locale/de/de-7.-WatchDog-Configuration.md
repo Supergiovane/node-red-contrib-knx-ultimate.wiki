@@ -49,3 +49,12 @@ About this picture, in ETS, assign an Output of this Gira KNX Actuator to a Ligh
 
 * **Anzahl der Wiederholungen, bevor ein Fehler ausgegeben wird**
 > After the telegram has been sent for this amount of times, without any response from KNX Bus, the node throws an error on output pin 2.
+
+<br/>
+<br/>
+
+## SIEHE AUCH
+* [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-8.-WatchDog-Messages-from-the-node)
+* [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-9.-WathDog-Messages-to-the-node)
+* *BEISPIEL*
+    * [Sample WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)

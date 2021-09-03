@@ -34,3 +34,12 @@ Puoi salvare il file usando un nodo "file", oppure per esempio inviarlo via FTP.
 
 * **Numero massimo di righe nel file (0 = nessun limite)**
 > Puoi limitare il numero di righe nel file. Se, durante l'intervallo specificato sopra, le righe sono maggiori del valore che hai scelto, le più vecchie vengono via via eliminate.
+
+<br/>
+<br/>
+
+## VEDI ANCHE
+* [Messaggi dal Nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Logger-Messages-from-the-node)
+* [Messaggi al Nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Logger-Messages-to-the-node)
+* *ESEMPI*
+    * [Esempi Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)

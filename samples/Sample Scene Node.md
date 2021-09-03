@@ -21,18 +21,18 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
 <code>
 [
     {
-        "id": "9f76a680.5fb9",
+        "id": "ed211117.1dfac",
         "type": "knxUltimateSceneController",
-        "z": "5d16bb7.b4a2ec4",
-        "server": "fcfadd4.487e92",
+        "z": "06cf8c6fe851b22f",
+        "server": "67308f4f.15f4e8",
         "name": "Recall: Gira pushbutton 1/Save: MDT tastsensor 2",
         "outputtopic": "",
         "topic": "0/0/7",
-        "dpt": "1.001",
-        "topicTrigger": "true",
+        "dpt": "18.001",
+        "topicTrigger": "{save_recall:0, scenenumber:1}",
         "topicSave": "0/0/8",
-        "dptSave": "1.001",
-        "topicSaveTrigger": "true",
+        "dptSave": "18.001",
+        "topicSaveTrigger": "{save_recall:1, scenenumber:1}",
         "propertyType": {},
         "rules": [
             {
@@ -40,6 +40,12 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
                 "devicename": "Table licht",
                 "dpt": "1.001",
                 "send": "true"
+            },
+            {
+                "topic": "wait",
+                "devicename": "Wait some time",
+                "dpt": "1.001",
+                "send": "2000"
             },
             {
                 "topic": "0/1/2",
@@ -54,27 +60,151 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
                 "send": "70"
             }
         ],
-        "x": 250,
+        "x": 610,
         "y": 160,
         "wires": [
-            []
+            [
+                "7e65bfe1.c34ac8"
+            ]
         ]
     },
     {
-        "id": "5562e2cd.13b0dc",
-        "type": "comment",
-        "z": "5d16bb7.b4a2ec4",
-        "name": "The scene controller is a stand alone node. Recalling and Saving of a scene, is performed by reception of KNX Bus Telegrams",
-        "info": "",
-        "x": 480,
-        "y": 120,
+        "id": "7e65bfe1.c34ac8",
+        "type": "debug",
+        "z": "06cf8c6fe851b22f",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "x": 870,
+        "y": 160,
         "wires": []
     },
     {
-        "id": "fcfadd4.487e92",
+        "id": "1545cdc3.fb4baa",
+        "type": "inject",
+        "z": "06cf8c6fe851b22f",
+        "name": "",
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 80,
+        "y": 140,
+        "wires": [
+            [
+                "a530b939.63497"
+            ]
+        ]
+    },
+    {
+        "id": "a530b939.63497",
+        "type": "function",
+        "z": "06cf8c6fe851b22f",
+        "name": "Recall",
+        "func": "msg.recallscene=true;\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 310,
+        "y": 140,
+        "wires": [
+            [
+                "ed211117.1dfac"
+            ]
+        ]
+    },
+    {
+        "id": "adc44bc0.d07bd8",
+        "type": "function",
+        "z": "06cf8c6fe851b22f",
+        "name": "Save",
+        "func": "msg.savescene=true;\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 310,
+        "y": 180,
+        "wires": [
+            [
+                "ed211117.1dfac"
+            ]
+        ]
+    },
+    {
+        "id": "7cc52443.c559c4",
+        "type": "inject",
+        "z": "06cf8c6fe851b22f",
+        "name": "",
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 80,
+        "y": 180,
+        "wires": [
+            [
+                "adc44bc0.d07bd8"
+            ]
+        ]
+    },
+    {
+        "id": "aeea8d70.9331a",
+        "type": "comment",
+        "z": "06cf8c6fe851b22f",
+        "name": "Other than KNX Bus Telegram trigger, you can also trigger the Recall and Save by a flow message.",
+        "info": "",
+        "x": 340,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "af84c3d3.aca22",
+        "type": "function",
+        "z": "06cf8c6fe851b22f",
+        "name": "Store actuator's value",
+        "func": "msg.savevalue = true; \nmsg.topic = \"0/0/22\";\nmsg.payload = 30;\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 260,
+        "y": 220,
+        "wires": [
+            [
+                "ed211117.1dfac"
+            ]
+        ]
+    },
+    {
+        "id": "84621f6f.4b30e8",
+        "type": "inject",
+        "z": "06cf8c6fe851b22f",
+        "name": "",
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 80,
+        "y": 220,
+        "wires": [
+            [
+                "af84c3d3.aca22"
+            ]
+        ]
+    },
+    {
+        "id": "67308f4f.15f4e8",
         "type": "knxUltimate-config",
-        "z": "",
-        "host": "224.0.23.12",
+        "host": "emulate",
         "port": "3671",
         "physAddr": "15.15.22",
         "suppressACKRequest": false,
@@ -85,7 +215,13 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
         "statusDisplayDeviceNameWhenALL": true,
         "statusDisplayDataPoint": false,
         "stopETSImportIfNoDatapoint": "skip",
-        "loglevel": "error"
+        "loglevel": "error",
+        "name": "Emulated",
+        "localEchoInTunneling": false,
+        "delaybetweentelegrams": "",
+        "delaybetweentelegramsfurtherdelayREAD": "",
+        "ignoreTelegramsWithRepeatedFlag": false,
+        "keyringFileXML": ""
     }
 ]
 </code>
