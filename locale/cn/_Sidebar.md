@@ -1,5 +1,5 @@
 
-## <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/> 简体中文
+## <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/cn.png"/> 简体中文
 * [视频教程](https://www.bilibili.com/video/BV1K3411q79q)
 * [概览](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/cn-Overview)
 * [变更日志](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md)
