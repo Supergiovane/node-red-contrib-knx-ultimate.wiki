@@ -1,41 +1,41 @@
 
 ## <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/cn.png"/> 简体中文
 * [Youtube 视频](https://www.youtube.com/playlist?list=PL9Yh1bjbLAYpfy1Auz6CKDfXUusgMwOQr)
-* [概览](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/Overview)
+* [概览](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-Overview)
 * [变更日志](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md)
-* [疑难解答](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/5.-FAQ-Troubleshoot)
-* [安全路由最佳实践](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY)
+* [疑难解答](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-5.-FAQ-Troubleshoot)
+* [安全路由最佳实践](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-SECURITY)
 * **KNX-ULTIMATE**
-  * [网关配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration)
-  * [设备节点配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/2.-Node-Configuration)
-  * [从设备节点接收消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/3.-Messages-from-the-node)
-  * [发送消息到设备节点](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/4.-Messages-to-the-node)
-  * [设备节点数据保护](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Protections)
+  * [网关配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-1.-Gateway-configuration)
+  * [设备节点配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-2.-Node-Configuration)
+  * [从设备节点接收消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-3.-Messages-from-the-node)
+  * [发送消息到设备节点](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-4.-Messages-to-the-node)
+  * [设备节点数据保护](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn--Protections)
   * *案例*
     * [案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 * **场景节点**
-  * [场景节点配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration)
-  * [从场景节点接收消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-MSG-from-the-node)
-  * [发送消息到场景节点](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-MSG-to-the-node)
+  * [场景节点配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-SceneController-Configuration)
+  * [从场景节点接收消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-SceneController-MSG-from-the-node)
+  * [发送消息到场景节点](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-SceneController-MSG-to-the-node)
   * *案例*
     * [场景节点案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)
 * **看门狗节点**
-  * [看门狗节点配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/7.-WatchDog-Configuration)
-  * [从看门狗节点接收消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/8.-WatchDog-Messages-from-the-node)
-  * [发送消息到看门狗节点](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/9.-WathDog-Messages-to-the-node)
+  * [看门狗节点配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-7.-WatchDog-Configuration)
+  * [从看门狗节点接收消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-8.-WatchDog-Messages-from-the-node)
+  * [发送消息到看门狗节点](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-9.-WathDog-Messages-to-the-node)
   * *案例*
     * [看门狗节点案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)
 * **日志节点**
-  * [日志节点配置案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration)
-  * [从日志节点接收消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Messages-from-the-node)
-  * [发送消息到日志节点](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Messages-to-the-node)
+  * [日志节点配置案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-Logger-Configuration)
+  * [从日志节点接收消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-Logger-Messages-from-the-node)
+  * [发送消息到日志节点](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-Logger-Messages-to-the-node)
   * *案例*
-    * [日志节点案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)
+    * [日志节点案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-Logger-Sample)
 * **全局变量节点**
-  * [全局变量节点配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable)
+  * [全局变量节点配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-GlobalVariable)
   * *案例*
     * [读取和写入全局变量](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleGlobalContextNode)
 * **警报节点**
-  * [警报节点配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration)
+  * [警报节点配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-Alerter-Configuration)
   * *案例*
     * [开窗报警案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleAlerter)
