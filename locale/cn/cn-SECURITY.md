@@ -2,6 +2,7 @@
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-SECURITY"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SECURITY"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-SECURITY"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/cn.png"/></a>
 
 家庭自动化不是闹着玩的。 请考虑使用此插件来控制您的房屋或建筑物的所有危险。
 例如，当您不在家时，一盏灯一直亮着，**可能会成为严重的火灾危险**。<br/>

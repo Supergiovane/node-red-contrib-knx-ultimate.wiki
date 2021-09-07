@@ -4,6 +4,7 @@
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Alerter-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Alerter-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-Alerter-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/cn.png"/></a>
 
 Mit dem Alerter-Knoten können Sie einem Display oder dem Knoten-Rot-Beitrag-End-Knoten signalisieren (Audio-Feedback), wenn die ausgewählten Geräte alarmiert werden, d. H. Sie haben eine Nutzlast ** true **.
 Der Knoten gibt in festgelegten Intervallen (jeweils eine Nachricht) Nachrichten aus, die die Details jedes alarmierten Geräts enthalten. Der Knoten kann Ihnen beispielsweise mitteilen, wie viele und welche Fenster geöffnet sind. <br/>
