@@ -6,7 +6,7 @@
 
 <br/>
 
-[Samples in English](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
+[Or goto Samples in English](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 <br/>
 <br/>
