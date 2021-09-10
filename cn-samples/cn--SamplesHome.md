@@ -1,8 +1,8 @@
-# Samples 
+# 案例 
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/marketing/Mano.jpg" width="80%"><br/>
 
-## Please select a sample in the navigation bar ----->>>>
+## 请在导航栏选择你想要看的案例 ----->>>>
 
 <br/>
 
