@@ -1,5 +1,5 @@
 <div align="center">
-<b>ENGLISH / DEUTSCH / ITALIANO</b>
+<b>ENGLISH / DEUTSCH / ITALIANO / CHINESE</b>
 
 ### Welcome to the online documentation. Please select your preferred language
 
