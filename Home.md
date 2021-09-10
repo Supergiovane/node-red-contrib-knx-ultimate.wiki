@@ -3,7 +3,8 @@
 
 ### Welcome to the online documentation. Please select your preferred language
 
-[GO directly to the SAMPLES!](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
+[Samples in English](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
+[Samples in Chinese](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn--SamplesHome)
 
 <br/>
 
