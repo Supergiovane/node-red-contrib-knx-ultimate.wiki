@@ -139,7 +139,7 @@ The node is able to control a scene actuator already present and configured in y
 
 **Function node to recall or save a scene from/to a scene actuator**
 ```javascript
-// To save and recall scene, use payload:{"save_recall":0, "scenenumber":2}
+// To save and recall scene, use payload:{save_recall:0, scenenumber:2}
 // save_recall = 0 recalls the scene
 // save_recall = 1 saves the scene
 // scenenumber is the number of the scene to be recalled or saved
