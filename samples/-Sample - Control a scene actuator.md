@@ -143,5 +143,5 @@ The node is able to control a scene actuator already present and configured in y
 // save_recall = 0 recalls the scene
 // save_recall = 1 saves the scene
 // scenenumber is the number of the scene to be recalled or saved
-return {payload:{"save_recall":0, "scenenumber":2}};
+return {payload:{save_recall:0, scenenumber:2}};
 ```

@@ -145,5 +145,5 @@
 // save_recall = 0 调用场景
 // save_recall = 1 保存场景
 // scenenumber 是你要调用的场景号
-return {payload:{"save_recall":0, "scenenumber":2}};
+return {payload:{save_recall:0, scenenumber:2}};
 ```
