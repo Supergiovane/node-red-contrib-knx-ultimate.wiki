@@ -47,6 +47,15 @@ msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindT
 return msg;
 ```
 
+Tutte le proprietà sono opzionali. Se vuoi, per esempio, solamente modificare l'indirizzo IP:
+
+```javascript
+
+// IP: IP of your KNX/IP Router or Interface
+msg.setGatewayConfig={IP:"224.0.23.12"};
+return msg;
+```
+
 **FORZARE LA DISCONNESSIONE DEL GATEWAY E DISABILITARNE L'AUTORICONNESSIONE** <br/>
 
 ```javascript

@@ -32,16 +32,23 @@ return msg;
  <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog" target="_blank">参考案例</a>.
 
 ```javascript
-
 // IP: KNX路由器或者KNX接口的IP地址
 // Port: KNX路由器或者KNX接口的端口号
 // PhysicalAddress: KNX路由器或者KNX接口的IP物理地址 (这不是组地址，这是指示 KNX 中的安装物理设备的物理地址)
 // BindToEthernetInterface: "Auto" (for 自动探测) 或者为网络接口名, 例如 "en0".
 // 所有的参数都是可选项
-
 msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindToEthernetInterface:"Auto"};
 return msg;
 ```
+
+All properties are optional. For example, to only change the IP:
+
+```javascript
+// IP: IP of your KNX/IP Router or Interface
+msg.setGatewayConfig={IP:"224.0.23.12"};
+return msg;
+```
+
 
 **强制网关断开连接并禁用自动重新连接尝试** <br/>
 
