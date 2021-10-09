@@ -44,7 +44,7 @@ return msg;
 All properties are optional. For example, to only change the IP:
 
 ```javascript
-// IP: IP of your KNX/IP Router or Interface
+// IP: 填写你的KNX路由器或者KNX接口的IP地址
 msg.setGatewayConfig={IP:"224.0.23.12"};
 return msg;
 ```
