@@ -24,6 +24,12 @@
 * **绑定到本地网络接口**
 > 节点将使用此本地网络接口进行通信。 如果选择“自动”则会进行自动选择。 如果有多个局域网连接，例如以太网和 Wifi，强烈建议手动选择网络接口，否则并非所有 UDP 报文都能到达您的计算机，因此节点可能无法按预期工作。
 
+
+* **Automatically connect to KNX BUS at start**
+> Select wether to automatically connect to the KNX BUS at start, or not. Default is Yes. If you select "No", you must manually connect to the KNX BUS, by sending ***msg.connectGateway = true*** to a Wachdog node. Please seee the Wiki (Watchdog node) for further instruction on how to manually connect/disconnect and change the configuration on the fly.
+
+## ADVANCED OPTIONS
+
 * **KNX 物理地址**
 > 本地 KNX 物理地址，标识 KNX 设备。 默认“15.15.22”。 这不是组地址，它代表 KNX 系统中 KNX 设备的唯一地址.
 

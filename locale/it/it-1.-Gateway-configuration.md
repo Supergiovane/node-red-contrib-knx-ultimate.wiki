@@ -24,6 +24,9 @@ Se usi un Router KNX/IP, lascia pure i valori predefiniti.
 * **Utilizza l'interfaccia locale**
 > Il nodo utilizzerà questa interfaccia locale per le comunicazioni. Lascia "Auto" per la selezione automatica. Se hai di più di una connessione LAN, ad esempio Ethernet e Wifi, ti consiglio vivamente di selezionare manualmente l'interfaccia, altrimenti non tutti i telegrammi UDP raggiungeranno node-red, quindi il nodo potrebbe non funzionare come previsto.
 
+* **Connetti al BUS KNX automaticamente all'avvio**
+> Seleziona se connetterti automaticamente al BUS KNX all'avvio o meno. L'impostazione predefinita è "Sì". Se selezioni "No", è necessario connettersi manualmente al BUS KNX, inviando ***msg.connectGateway = true*** ad un nodo Wachdog. Consultare la Wiki (nodo Watchdog) per ulteriori istruzioni su come connettersi/disconnettersi manualmente e modificare la configurazione al volo.
+
 ## OPZIONI AVANZATE
 
 * **Indirizzo fisico KNX**

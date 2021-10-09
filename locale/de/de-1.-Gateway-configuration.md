@@ -28,6 +28,11 @@ To be able to interact with the KNX bus, you need to configure the Node's gatewa
 * **An lokale Netzwerk-Schnittstelle binden**
 > The Node will use this local interface for communications. Leave "Auto" for automatic selection. If you have more than one lan connection, for example Ethernet and Wifi, it's strongly recommended to manually select the interface, otherwise not all UDP telegram will reach your computer, thus the Node may not work as expected.
 
+* **Beim Start automatisch mit dem KNX BUS verbinden**
+> Wählen Sie aus, ob beim Start automatisch eine Verbindung zum KNX BUS hergestellt werden soll oder nicht. Standard ist Ja. Wenn Sie „Nein“ wählen, müssen Sie sich manuell mit dem KNX-BUS verbinden, indem Sie ***msg.connectGateway = true*** an einen Wachdog Knot senden. Weitere Anweisungen zum manuellen Verbinden/Trennen und Ändern der Konfiguration im laufenden Betrieb finden Sie im Wiki (Watchdog Knot).
+
+## ERWEITERTE OPTIONEN
+
 * **KNX-Adresse**
 > Local KNX physical addres, identifying the KNX device. Default "15.15.22". This is not a group address, this represents the unique address of a konnex device in a konnex installation.
 
