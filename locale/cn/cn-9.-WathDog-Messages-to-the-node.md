@@ -41,7 +41,7 @@ msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindT
 return msg;
 ```
 
-All properties are optional. For example, to only change the IP:
+所有属性都是可选的。比如，只改变IP:
 
 ```javascript
 // IP: 填写你的KNX路由器或者KNX接口的IP地址
