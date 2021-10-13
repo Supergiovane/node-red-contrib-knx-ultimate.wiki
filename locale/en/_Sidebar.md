@@ -5,9 +5,9 @@
 * [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md)
 * [FAQ + Troubleshoot](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/5.-FAQ-Troubleshoot)
 * [Security best practices](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY)
-* **KNX-ULTIMATE**
-  * [Gateway CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration)
-  * [Knx-Ultimate CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/2.-Node-Configuration)
+* **DEVICE NODE**
+  * [Gateway configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration)
+  * [Device configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/2.-Node-Configuration)
   * [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/3.-Messages-from-the-node)
   * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/4.-Messages-to-the-node)
   * [Node Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Protections)

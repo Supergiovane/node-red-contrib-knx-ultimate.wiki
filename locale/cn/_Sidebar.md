@@ -5,7 +5,7 @@
 * [变更日志](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md)
 * [疑难解答](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-5.-FAQ-Troubleshoot)
 * [安全路由最佳实践](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-SECURITY)
-* **KNX-ULTIMATE**
+* **DEVICE NODE**
   * [网关配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-1.-Gateway-configuration)
   * [设备节点配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-2.-Node-Configuration)
   * [从设备节点接收消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-3.-Messages-from-the-node)
