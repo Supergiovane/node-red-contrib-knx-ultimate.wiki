@@ -15,8 +15,6 @@
     * [案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn--SamplesHome)
 * **场景节点**
   * [场景节点配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-SceneController-Configuration)
-  * [从场景节点接收消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-SceneController-MSG-from-the-node)
-  * [发送消息到场景节点](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-SceneController-MSG-to-the-node)
   * *案例*
     * [场景节点案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-Sample-Scene-Node)
 * **看门狗节点**
