@@ -10,6 +10,8 @@
 
 日志节点记录所有电报内容并将其输出到 ETS 的总线监视器 XML 兼容文件中。 <br/>
 例如，你可以将文件保存在磁盘上或将其发送到 FTP 服务器。 然后使用 ETS 可以读取该文件，例如用于诊断或重播电报。
+<br/>
+The node can also count telegrams per second (or any interval you want).
 <br/> <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample" target="_blank">参考案例</a>
 
 

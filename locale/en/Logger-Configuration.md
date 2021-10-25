@@ -10,6 +10,8 @@
 
 The Logger node records all telegrams and outputs it in an ETS bus monitor XML compatible file. <br/>
 You can save the file on disk or send it to an FTP server, for example. The file can be then read by your ETS, for example for diagnostic or for a replay of the telegrams.
+<br/>
+The node can also count telegrams per second (or any interval you want).
 <br/> <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample" target="_blank">Examples are here.</a>
 
 
