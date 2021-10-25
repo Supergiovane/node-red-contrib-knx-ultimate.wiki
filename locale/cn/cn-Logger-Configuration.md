@@ -39,6 +39,19 @@
 <br/>
 <br/>
 
+## KNX Telegram Counter
+***
+
+* **Auto start timer**
+> Starts the timer automatically on deploy or on node-red start.
+
+* **Count interval (in seconds)**
+> How often emit a msg to the flow, containing the KNX telegrams count. In Seconds.
+
+<br/>
+<br/>
+
+
 ## 查看更多
 * [从节点输出的消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Messages-from-the-node)
 * [输出消息到节点](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Messages-to-the-node)

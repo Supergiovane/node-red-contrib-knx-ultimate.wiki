@@ -30,8 +30,28 @@ msg.etsoutputnow = true;
 return msg;
 </pre>
 
+## KNX TELEGRAM COUNTER
 
+**START TIMER** <br/>
+<pre>
+// Start the timer
+msg.telegramcounterstarttimer = true;
+return msg;
+</pre>
 
+**STOP TIMER** <br/>
+<pre>
+// Start the timer
+msg.telegramcounterstarttimer = false;
+return msg;
+</pre>
+
+**IMMEDIATELY OUTPUT TELEGRAM COUNT MESSAGE** <br/>
+<pre>
+// Output payload. 
+msg.telegramcounteroutputnow = true;
+return msg;
+</pre>
 
 
 

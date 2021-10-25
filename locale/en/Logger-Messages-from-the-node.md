@@ -15,8 +15,22 @@ msg = {
         payload: "CommunicationLog xmlns=http://knx.org/xml/telegrams/01 Telegram Timestamp=2020-03-27T07:32:39.470Z Service=L_Data.ind...." (A String containing the XML file)
     } 
 </pre>
-<br/>
+<br/><br/>
 
+
+**KNX Telegram Counter**
+
+Each count, the node will emit a telegram like this:
+
+<pre>
+msg = {
+        topic:"",
+        payload:10,
+        countIntervalInSeconds:5,
+        currentTime:"25/10/2021, 11:11:44"
+    } 
+</pre>
+<br/>
 
 
 

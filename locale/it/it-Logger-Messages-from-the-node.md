@@ -18,5 +18,20 @@ msg = {
 <br/>
 
 
+**Contatore telegrammi KNX**
+
+Messaggio emesso dal nodo ad ogni conteggio:
+
+<pre>
+msg = {
+        topic:"",
+        payload:10,
+        countIntervalInSeconds:5,
+        currentTime:"25/10/2021, 11:11:44"
+    } 
+</pre>
+<br/>
+
+
 
 

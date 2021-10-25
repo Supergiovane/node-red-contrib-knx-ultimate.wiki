@@ -39,6 +39,20 @@ You can save the file on disk or send it to an FTP server, for example. The file
 <br/>
 <br/>
 
+## KNX Telegrammzähler
+***
+
+* **Timer für automatischen Start**
+> Starts the timer automatically on deploy or on node-red start.
+
+* **Zählintervall (in Sekunden)**
+> How often emit a msg to the flow, containing the KNX telegrams count. In Seconds.
+
+
+
+<br/>
+<br/>
+
 ## SIEHE AUCH
 * [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Messages-from-the-node)
 * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Messages-to-the-node)

@@ -16,7 +16,7 @@ msg.etsstarttimer = true;
 return msg;
 </pre>
 
-**STFERMAOP TIMER** <br/>
+**FERMA IL TIMER ETS** <br/>
 <pre>
 // Ferma il timer
 msg.etsstarttimer = false;
@@ -31,6 +31,30 @@ return msg;
 </pre>
 
 
+## CONTEGGIO TELEGRAMMI KNX
+
+**AVVIA TIMER** <br/>
+<pre>
+// Avvia il timer
+msg.telegramcounterstarttimer = true;
+return msg;
+</pre>
+
+<br/>
+
+**FERMA IL TIMER** <br/>
+<pre>
+// Ferma il timer
+msg.telegramcounterstarttimer = false;
+return msg;
+</pre>
+
+**INVIA SUBITO IL PAYLOAD** <br/>
+<pre>
+// Invia subito il payload con in conteggio dei telegrammi
+msg.telegramcounteroutputnow = true;
+return msg;
+</pre>
 
 
 

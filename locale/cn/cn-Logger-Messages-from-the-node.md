@@ -17,6 +17,20 @@ msg = {
 </pre>
 <br/>
 
+**KNX Telegram Counter**
+
+Each count, the node will emit a telegram like this:
+
+<pre>
+msg = {
+        topic:"",
+        payload:10,
+        countIntervalInSeconds:5,
+        currentTime:"25/10/2021, 11:11:44"
+    } 
+</pre>
+<br/>
+
 
 
 
