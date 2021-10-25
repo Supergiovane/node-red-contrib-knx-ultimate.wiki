@@ -61,7 +61,7 @@ The node can also count telegrams per second (or any interval you want).
 # MESSAGE OUTPUT FROM THE LOGGER
 
 
-**XML ETS bus monitor compatible file File**
+**PIN 1: XML ETS bus monitor compatible file File**
 
 You can use a file node to save the payload to the filesystem, or you can send it, for example, to an FTP server.
 
@@ -74,7 +74,7 @@ msg = {
 <br/>
 
 
-**KNX Telegram Counter**
+**PIN 2: KNX Telegram Counter**
 
 Each count, the node will emit a telegram like this:
 

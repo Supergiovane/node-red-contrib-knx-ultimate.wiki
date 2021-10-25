@@ -58,7 +58,7 @@ The node can also count telegrams per second (or any interval you want).
 
 # 从日志节点输出的消息
 
-**XML ETS 总线监视器兼容文件**
+**PIN 1: XML ETS 总线监视器兼容文件**
 
 您可以使用文件节点将这些信息保存到文件系统，或者也可以将其发送到例如 FTP 服务器。
 
@@ -70,7 +70,7 @@ msg = {
 </pre>
 <br/>
 
-**KNX Telegram Counter**
+**PIN 2: KNX Telegram Counter**
 
 Each count, the node will emit a telegram like this:
 

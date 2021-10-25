@@ -57,7 +57,7 @@ Inoltre, conta i telegrammi in un periodo di tempo prestabilito.
 # MESSAGGI DAL NODO LOGGER
 
 
-**File compatibile con diagnostica ETS**
+**PIN 1: File compatibile con diagnostica ETS**
 
 Puoi salvare il payload sul filesystem o, per esempio, puoi inviarlo ad un server FTP. Successivamente lo puoi leggere con la diagnostica di ETS.
 
@@ -70,7 +70,7 @@ msg = {
 <br/>
 
 
-**Contatore telegrammi KNX**
+**PIN 2: Contatore telegrammi KNX**
 
 Messaggio emesso dal nodo ad ogni conteggio:
 
