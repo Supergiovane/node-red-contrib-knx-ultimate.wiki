@@ -54,7 +54,7 @@ Inoltre, conta i telegrammi in un periodo di tempo prestabilito.
 
 ---
 
-## MESSAGGI DAL NODO LOGGER
+# MESSAGGI DAL NODO LOGGER
 
 
 **File compatibile con diagnostica ETS**
