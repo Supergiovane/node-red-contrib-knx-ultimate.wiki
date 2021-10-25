@@ -51,9 +51,97 @@
 <br/>
 <br/>
 
+---
+
+
+# 从日志节点输出的消息
+
+**XML ETS 总线监视器兼容文件**
+
+您可以使用文件节点将这些信息保存到文件系统，或者也可以将其发送到例如 FTP 服务器。
+
+<pre>
+msg = {
+        topic:"MyLogger" 
+        payload: "CommunicationLog xmlns=http://knx.org/xml/telegrams/01 Telegram Timestamp=2020-03-27T07:32:39.470Z Service=L_Data.ind...." (A String containing the XML file)
+    } 
+</pre>
+<br/>
+
+**KNX Telegram Counter**
+
+Each count, the node will emit a telegram like this:
+
+<pre>
+msg = {
+        topic:"",
+        payload:10,
+        countIntervalInSeconds:5,
+        currentTime:"25/10/2021, 11:11:44"
+    } 
+</pre>
+<br/>
+
+
+---
+
+# 发送消息到日志节点
+
+
+您可以通过某些方式控制 日志节点
+
+## ETS XML 兼容总线监控文件
+
+**启动定时器** <br/>
+<pre>
+msg.etsstarttimer = true;
+return msg;
+</pre>
+
+**停止定时器** <br/>
+<pre>
+msg.etsstarttimer = false;
+return msg;
+</pre>
+
+**立即把记录的数据发送到文件** <br/>
+<pre>
+// 输出记录的数据。 也重新启动计时器（如果计时器处于活动状态）
+msg.etsoutputnow = true;
+return msg;
+</pre>
+
+
+
+## KNX TELEGRAM COUNTER
+
+**START TIMER** <br/>
+<pre>
+// Start the timer
+msg.telegramcounterstarttimer = true;
+return msg;
+</pre>
+
+**STOP TIMER** <br/>
+<pre>
+// Start the timer
+msg.telegramcounterstarttimer = false;
+return msg;
+</pre>
+
+**IMMEDIATELY OUTPUT TELEGRAM COUNT MESSAGE** <br/>
+<pre>
+// Output payload. 
+msg.telegramcounteroutputnow = true;
+return msg;
+</pre>
+
+
+
+
+
+
 
 ## 查看更多
-* [从节点输出的消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Messages-from-the-node)
-* [输出消息到节点](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Messages-to-the-node)
 * *参考案例*
     * [日志节点参考案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)

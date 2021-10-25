@@ -27,8 +27,6 @@
     * [看门狗节点案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn--Sample---WatchDog)
 * **日志节点**
   * [日志节点配置案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-Logger-Configuration)
-  * [从日志节点接收消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-Logger-Messages-from-the-node)
-  * [发送消息到日志节点](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-Logger-Messages-to-the-node)
   * *案例*
     * [日志节点案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-Logger-Sample)
 * **全局变量节点**
