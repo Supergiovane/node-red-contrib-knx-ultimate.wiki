@@ -26,8 +26,6 @@
     * [Sample WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)
 * **LOGGER**
   * [Logger CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Configuration)
-  * [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Messages-from-the-node)
-  * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Messages-to-the-node)
   * *BEISPIEL*
     * [Sample Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)
 * **GLOBAL VARIABLE KNOT**

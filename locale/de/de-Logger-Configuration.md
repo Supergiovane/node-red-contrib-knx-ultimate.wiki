@@ -53,8 +53,100 @@ You can save the file on disk or send it to an FTP server, for example. The file
 <br/>
 <br/>
 
+
+---
+
+# MESSAGE OUTPUT FROM THE LOGGER
+
+
+**XML ETS bus monitor compatible file File**
+
+You can use a file node to save the payload to the filesystem, or you can send it, for example, to an FTP server.
+
+<pre>
+msg = {
+        topic:"MyLogger" 
+        payload: "CommunicationLog xmlns=http://knx.org/xml/telegrams/01 Telegram Timestamp=2020-03-27T07:32:39.470Z Service=L_Data.ind...." (A String containing the XML file)
+    } 
+</pre>
+<br/>
+
+
+**KNX Telegram Counter**
+
+Each count, the node will emit a telegram like this:
+
+<pre>
+msg = {
+        topic:"",
+        payload:10,
+        countIntervalInSeconds:5,
+        currentTime:"25/10/2021, 11:11:44"
+    } 
+</pre>
+<br/>
+
+---
+
+# INPUT FLOW MESSAGE
+
+
+You can control the Logger in some ways.
+
+## ETS XML compatible BUS monitor file
+
+**START TIMER** <br/>
+<pre>
+// Start the timer
+msg.etsstarttimer = true;
+return msg;
+</pre>
+
+**STOP TIMER** <br/>
+<pre>
+// Start the timer
+msg.etsstarttimer = false;
+return msg;
+</pre>
+
+**IMMEDIATELY OUTPUT A PAYLOAD WITH THE ETS FILE** <br/>
+<pre>
+// Output payload. Restart timer as well (in case the timer was active)
+msg.etsoutputnow = true;
+return msg;
+</pre>
+
+
+
+## KNX TELEGRAM COUNTER
+
+**START TIMER** <br/>
+<pre>
+// Start the timer
+msg.telegramcounterstarttimer = true;
+return msg;
+</pre>
+
+**STOP TIMER** <br/>
+<pre>
+// Start the timer
+msg.telegramcounterstarttimer = false;
+return msg;
+</pre>
+
+**IMMEDIATELY OUTPUT TELEGRAM COUNT MESSAGE** <br/>
+<pre>
+// Output payload. 
+msg.telegramcounteroutputnow = true;
+return msg;
+</pre>
+
+
+
+
+
+
+
 ## SIEHE AUCH
-* [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Messages-from-the-node)
-* [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Messages-to-the-node)
 * *BEISPIEL*
     * [Sample Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)
