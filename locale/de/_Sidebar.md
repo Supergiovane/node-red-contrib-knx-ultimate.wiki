@@ -14,14 +14,10 @@
     * [Beispiele](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 * **SCENE CONTROLLER**
   * [Scene node CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-SceneController-Configuration)
-  * [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-SceneController-MSG-from-the-node)
-  * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-SceneController-MSG-to-the-node)
   * *BEISPIEL*
     * [Sample Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)
 * **WATCHDOG**
   * [Watchdog CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-7.-WatchDog-Configuration)
-  * [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-8.-WatchDog-Messages-from-the-node)
-  * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-9.-WathDog-Messages-to-the-node)
   * *BEISPIEL*
     * [Sample WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)
 * **LOGGER**
