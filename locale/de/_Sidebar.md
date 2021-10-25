@@ -7,8 +7,6 @@
 * **DEVICE KNOT**
   * [Gateway Einstellungen](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-1.-Gateway-configuration)
   * [Device Einstellungen](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-2.-Node-Configuration)
-  * [Message from Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-3.-Messages-from-the-node)
-  * [Message to the Node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-4.-Messages-to-the-node)
   * [Node Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Protections)
   * *BEISPIEL*
     * [Beispiele](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
