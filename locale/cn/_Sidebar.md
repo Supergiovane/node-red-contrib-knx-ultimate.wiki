@@ -21,8 +21,6 @@
     * [场景节点案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-Sample-Scene-Node)
 * **看门狗节点**
   * [看门狗节点配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-7.-WatchDog-Configuration)
-  * [从看门狗节点接收消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-8.-WatchDog-Messages-from-the-node)
-  * [发送消息到看门狗节点](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-9.-WathDog-Messages-to-the-node)
   * *案例*
     * [看门狗节点案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn--Sample---WatchDog)
 * **日志节点**

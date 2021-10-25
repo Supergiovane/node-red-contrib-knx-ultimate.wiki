@@ -56,8 +56,149 @@
 <br/>
 <br/>
 
+
+---
+
+
+## 从看门狗节点的输出的消息
+
+
+每当 WatchDog 节点从流中的 knx-ultimate 节点之一收到错误时，或者每当内部 Watchdog 拦截 KNX 总线通信错误时，它都会发出一条消息。<br />
+
+**看门狗节点自连接问题**
+
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/7.-WatchDog-Configuration" target="_blank">Please see here.</a>
+
+```javascript
+msg = {
+        type:"BUSError" 
+        checkPerformed: "Ethernet" for basic check, or "Eth+KNX" for full check. 
+        nodeid: "23HJ.2355" // (这个node ID导致错误,因此可以在node-red的搜索框里搜索这个id)
+        payload: true
+        description: 
+    } 
+```
+<br/>
+
+**如果 KNX-Ultimate 节点之一出现问题**
+
+```javascript
+msg = {
+        type:"NodeError" 
+        checkPerformed: "Self KNX-Ultimate node reporting a red color status"
+        nodeid: "23HJ.2355" // (这个node ID导致错误,因此可以在node-red的搜索框里搜索这个id)
+        payload: true
+        description: // (KNX-Ultimate 会在这里报告错误)
+        completeError:{
+            nodeid: "23HJ.2355" // (这个node ID导致错误,因此可以在node-red的搜索框里搜索这个id)
+            topic: "0/1/1" // (你也可以在knx-ultimate中设置主题名)
+            devicename: "Kitchen Light"
+            GA: "0/1/1"
+
+        }
+    }
+```
+<br/>
+
+**通过 setGatewayConfig 调用新的网关配置**
+
+```javascript
+msg = {
+        type:"setGatewayConfig" 
+        checkPerformed: "The Watchdog node changed the gateway configuration."
+        nodeid: "23HJ.2355" 
+        payload: true
+        description: "New Config issued to the gateway. IP:224.0.23.12 Port:3671 PhysicalAddress:15.15.1 BindLocalInterface:Auto"
+        completeError:""
+    }
+```
+<br/>
+
+**强制连接/断开**
+
+```javascript
+msg = {
+        type:"connectGateway" 
+        checkPerformed: "The Watchdog issued a connection/disconnection to the gateway."
+        nodeid: "23HJ.2355" // (这个node ID发出链接和断开的消息,因此可以在node-red的搜索框里搜索这个id)
+        payload: true //  如果请求链接则为true,  如果请求断开链接则为false
+        description: "Connection"
+        completeError:""
+    } 
+```
+<br/>
+
+---
+
+# 发送消息到看门狗节点
+
+
+看门狗节点既接受流的输入也传输流的输出。 下面是要发送到节点或从节点传输的消息格式的说明。    
+
+## 启用或者停用看门狗节点
+要启动和停止看门狗，您可以将其作为消息传递给节点<br/>
+
+**启用开门狗节点** <br/>
+<pre>
+msg.start = true;
+return msg;
+</pre>
+
+**停止开门勾结点** <br/>
+<pre>
+msg.start = false;
+return msg;
+</pre>
+
+
+## 即时更改 KNX/IP 路由器/接口设置
+
+使用**msg.setGatewayConfig**，您可以更改之前在配置节点中设置的 KNX/IP 接口或路由器的 IP、端口、物理地址等<br/>
+网关配置将更改设置并使用新参数重新连接。<br/>
+请注意，如果重新启动 node-red，将会启用新的设置。<br/>
+所有的参数都是可选项 <br/>
+ <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog" target="_blank">参考案例</a>.
+
+```javascript
+// IP: KNX路由器或者KNX接口的IP地址
+// Port: KNX路由器或者KNX接口的端口号
+// PhysicalAddress: KNX路由器或者KNX接口的IP物理地址 (这不是组地址，这是指示 KNX 中的安装物理设备的物理地址)
+// BindToEthernetInterface: "Auto" (for 自动探测) 或者为网络接口名, 例如 "en0".
+// 所有的参数都是可选项
+msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindToEthernetInterface:"Auto"};
+return msg;
+```
+
+所有属性都是可选的。比如，只改变IP:
+
+```javascript
+// IP: 填写你的KNX路由器或者KNX接口的IP地址
+msg.setGatewayConfig={IP:"224.0.23.12"};
+return msg;
+```
+
+
+**强制网关断开连接并禁用自动重新连接尝试** <br/>
+
+```javascript
+
+msg.connectGateway = false;
+return msg;
+```
+
+**强制网关连接并启用自动重新连接尝试** <br/>
+
+```javascript
+
+msg.connectGateway = true;
+return msg;
+```
+
+
+
+
+
+
 ## 查看更多
-* [发送消息到节点]](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/8.-WatchDog-Messages-from-the-node)
-* [从节点接收消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/9.-WathDog-Messages-to-the-node)
 * *案例*
     * [看门狗节点案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)
