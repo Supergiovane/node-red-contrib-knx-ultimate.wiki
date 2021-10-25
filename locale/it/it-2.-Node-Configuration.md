@@ -106,10 +106,222 @@ Questa sezione consente di manipolare il valore proveniente da KNX BUS e di gene
 <br/>
 <br/>
 
+---
+
+# MESSAGGI IN USCITA DAL NODO
+
+Supponiamo di aver fornito un indirizzo di gruppo e un datapoint al nodo, manualmente o con l'aiuto del file ETS.<br/>
+
+```javascript
+msg = {
+    topic: "0/1/2" // (Contiene il topic del nodo, ad esempio "MyTopic". Se il topic del nodo non è impostato, viene usato l'indirizzo di gruppo, ad esempio "0/1/2")
+    payload: false 
+    previouspayload: true // (Valore precedente del nodo)
+    payloadmeasureunit: "%" // (Unità di misura del payload)
+    payloadsubtypevalue: "Start" // (Sottotipo del datapoint, ad esempio, On/Off, Ramp/NoRamp, Start/Stop, Alarm/NoAlarm)
+    devicename: "Lampada del tavolo" // (Nome del nodo)
+    knx: 
+        event: "GroupValue_Write" // (o "GroupValue_Response", o "GroupValue_Read")
+        dpt: "1.001"
+        dptdesc: "Umidità" // (Descrizione dell'unità di misura del valore del payload)
+        source: "15.15.22"
+        destination: "0/1/2" // (E' l'indirizzo di gruppo del destinatario del telegramma)
+        rawValue: buffer[1]raw // (o null, se "GroupValue_Read")
+            0: 0x0 // (Valore non decodificato)
+    }},
+    emulate : true // In caso il gateway sia impostato in modalità simulazione (consulta la documentazione del nodo gateway), altrimenti non c'è questa proprietà.    
+ ```
+<br/>
+
+## MESSAGGI IN USCITA DAL NODO IN "MODALITA' UNIVERSALE"
+Qui hai 2 opzioni: con o senza il file ETS. <br/>
+L'importazione del file ETS è il **metodo suggerito**. Se importi il file ETS, il nodo eseguirà automaticamente la decodifica del datapoint e fornirà anche il nome del dispositivo.<br/>
+Se importi il file ETS, il nodo tenterà di decodificare il telegramma.<br/>
+
+```javascript
+msg = {
+    topic: "0/1/2" // (Contiene l'indirizzo di gruppo del destinatario del telegramma)
+    payload: false // (Telegramma decodificato automaticamente. Se non hai importato**il file ETS**, il nodo cercherà di decodificare ugualmente il telegramma**ma potresti ottenere dei valori errati**)
+    payloadmeasureunit: "%" // (Unità di misura del payload)
+    payloadsubtypevalue: "Start" // (ottotipo del datapoint, ad esempio, On/Off, Ramp/NoRamp, Start/Stop, Alarm/NoAlarm.)
+    devicename: "(Primo piano->Cucina) Luce tavolo" // (Contiene il percorso completo del dispositivo, oppure il nome del nodo nel caso in cui **non sia stato importato il file ETS**)) 
+    knx: 
+        event: "GroupValue_Write" // (o "GroupValue_Response", o "GroupValue_Read")
+        dpt: "1.001" // (Se non hai importayo **il file ETS**, rappresenta il datapoint con il quale il nodo ha cercato di decodificare il telegramma)
+        dptdesc: "Umidità" // (payload's measure unit description)
+        source: "15.15.22"
+        destination: "0/1/2" // (Contiene l'indirizzo di gruppo del destinatario del telegramma, uguale al topic)
+        rawValue: buffer[1]raw // (oppure null, se "GroupValue_Read")
+            0: 0x0 // (Valore non decodificato)
+    }},
+    emulate : true // In caso il gateway sia impostato in modalità simulazione (consulta la documentazione del nodo gateway), altrimenti non c'è questa proprietà.    
+```
+<br/>
+
+## MESSAGGI IN USCITA DAL NODO IN MODALITA' VIRTUAL DEVICE 
+
+Puoi trovare qui un esempio di [Virtual Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Virtual-Device)
+
+```javascript
+ {
+   topic: '5/0/1',
+   payload: true,
+   devicename: 'Light Status',
+   event: 'Update_NoWrite',
+   eventdesc: "The value has been updated from another node and hasn't been received from KNX BUS",
+   previouspayload: true
+ }
+ ```
+
+---
+
+# MESSAGGI IN INGRESSO AL NODO
+
+## COME CONTROLLARE I DISPOSITIVI KONNEX
+Il nodo accetta messaggi in ingresso, da inviare al bus KNX e invia in uscita i messaggi arrivati dal bus KNX. <br/>
+Supponiamo di aver fornito un indirizzo di gruppo e un datapoint al nodo, manualmente o con l'aiuto del file ETS.<br/>
+Puoi cambiare al volo queste proprietà del nodo, tramite il messaggio di input. I parametri indicati sotto sono tutti opzionali, tranne il payload.<br/>
+
+**msg.destination**<br/>
+Per esempio, "0/0/1". Imposta l'indirizzo di gruppo a 3 livelli.
+
+**msg.payload**<br/>
+Per esempio, true/false/21/"Ciao Banana". Imposta il valore da inviare al BUS KNX.
+
+**msg.event**<br/>
+"GroupValue_Write": indica di inviare il telegramma come "scrittura" sul BUS<br/>
+"GroupValue_Response": indica di inviare il telegramma come "risposta" sul BUS.<br/>
+"Update_NoWrite": non invia nulla. Aggiorna semplicemente il valore del nodo KNX-Ultimate (una specie di "Stato passivo). E' utile nel caso serva mantenere uno stato senza scriverlo sul bus, ma leggendolo in un secondo momento con un comando di lettura (per esempio "readrequest")<br/>
+Attenzione: in caso *msg.event = "Update_NoWrite"*, tutti i nodi con l'indirizzo di gruppo di cui viene aggiornato il valore, emetteranno un messaggio in uscita di questo tipo:
+```javascript
+{
+  topic: '5/0/1',
+  payload: true,
+  devicename: 'Light Status',
+  event: 'Update_NoWrite',
+  eventdesc: "The value has been updated from another node and hasn't been received from KNX BUS",
+  previouspayload: true
+}
+```
+Se vuoi inviare un comando di lettura al BUS, per favore usa msg.readstatus qui sotto.<br/>
+
+**msg.readstatus = true**<br/>
+Invia un comando di lettura sul BUS.
+
+**msg.dpt**<br/>
+Per esempio "1.001". Imposta il  <b>Datapoint</b>. (Puoi usare questi formati: 9 , "9" , "9.001" or "DPT9.001")
+
+**msg.writeraw**<br/>
+**msg.bitlenght**<br/>
+Scrive un valore RAW (non formattato) sul BUS. Per favore, leggi sotto negli esempi.<br/>
+
+<br/>
+
+## MODIFICARE LA CONFIGURAZIONE DEL NODO TRAMITE MESSAGGIO
+
+E' possibile cambiare al configurazione di KNX-Ultimate inviando un messaggio msg.setConfig al nodo.<br/>
+[Vedi qui come fare.](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample-setConfig)
+
+<br/>
+<br/>
+<br/>
+
+# HOW-TO VELOCI
+
+**ACCENDERE UNA LAMPADA** <br/>
+<pre>
+// Esempio di funzione che invia un messaggio sul bus KNX
+msg.payload = true; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
+return msg;
+</pre>
+
+**DIMMERARE UNA LAMPADA** <br/>
+<pre>
+// Esempio di funzione che invia un messaggio sul bus KNX
+msg.payload = 30; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
+return msg;
+</pre>
+
+**INVIARE DEL TESTO AD UN DISPLAY** <br/>
+<pre>
+// Esempio di funzione che invia un messaggio sul bus KNX
+msg.payload = "Temp. esterna 35°C"; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
+return msg;
+</pre>
+
+**LETTURA DELLO STATO DELLA LAVATRICE** <br/>
+<pre>
+// Esempio di richiesta stato ad un dispositivo KNX
+// Invio di una richiesta "read" al bus. Il nodo si aspetta di ricevere una "risposta" dal device KNX. Devi selezionare quindi **Reagisci agli eventi GroupValue response** nelle opzioni del nodo.
+// In questo modo il nodo reagirà alle risposte inviate dal dispositivo che stai interrogando.
+msg.readstatus = true; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
+return msg;
+</pre>
+
+**SCRIVERE UN BUFFER RAW DIRETTAMENTE SUL BUS** <br/>
+Per scrivere un bufer RAW direttamente sul bus, usa le proprietà ***writeraw*** and ***bitlenght*** del msg di ingresso.<br/>
+In questo caso, il *Datapoint* che hai selezionato nella finestra di configurazione di knx-ultimate, viene ignorato.<br/>
+Incolla il codice qui sotto in un nodo funzione e collegalo a knx-ultimate.
+<pre>
+//  If you encode the values by yourself, you can write raw buffers with writeraw.
+// The bitlenght is necessary for datapoint types where the bitlenght does not equal the buffers bytelenght * 8. This is the case for dpt 1 (bitlength 1), 2 (bitlenght 2) and 3 (bitlenght 4).
+// Write raw buffer to a groupaddress with dpt 1 (e.g light on = value true = Buffer<01>) with a bitlength of 1
+msg.writeraw = Buffer.from('01', 'hex'); // Put '00' instead of '01' to switch off the light.
+msg.bitlenght = 1;
+return msg;
+
+// Temperature sample (uncomment below and comment above)
+// Write raw buffer to a groupaddress with dpt 9 (e.g temperature 18.4 °C = Buffer<0730>) without bitlength
+// msg.writeraw = Buffer.from('0730', 'hex');
+// msg.bitlenght = 1;
+// return msg;
+</pre>
+
+**AGGIORNARE IL VALORE DEL NODO SENZA SCRIVERE SUL BUS** <br/>
+<pre>
+msg.event = "Update_NoWrite";
+msg.payload = true;
+return msg;
+</pre>
+
+## CONTROLLARE UN DISPOSITIVO KNX CON IL NODO IMPOSTATO IN "MODALITA' UNIVERSALE"
+
+Qui hai 2 opzioni: importare o meno il file ETS. <br/>
+L'importazione del tuo file ETS è il <b> metodo suggerito aboslute </b>. Se importi il tuo file ETS, devi solo impostare il payload da trasmettere. Il nodo eseguirà automaticamente la codifica del datapoint. <br/>
+Se non importi il file ETS, è necessario passare anche il datapoint. <br/>
+
+**SPEGNERE UNA LAMPADA <u>CON</u> IL FILE ETS IMPORTATO** <br/>
+<pre>
+// Esempio di funzione che invia un messaggio sul bus KNX
+msg.destination = "0/0/1"; // Imposta l'indirizzo di destinazione 
+msg.payload = false; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
+return msg;
+</pre>
+
+**SPEGNERE UNA LAMPADA <u>SENZA</u> IL FILE ETS IMPORTATO** <br/>
+<pre>
+// Esempio di funzione che invia un messaggio sul bus KNX
+msg.destination = "0/0/1"; // Imposta l'indirizzo di destinazione 
+msg.dpt = "1.001"; // Occorre quindi anche impostare il Datapoint, perchè non hai importato il file ETS.
+msg.payload = false; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
+return msg;
+</pre>
+
+**LEGGERE LO STATO DI TUTTI I DISPOSITIVI KNX <u>CON</u> IL FILE ETS IMPORTATO** <br/>
+Non è possibile inviare una richiesta di lettura a tutti i gruppi se non si importa il file ETS, poiché il nodo non può sapere a quali dispositivi inviare la richiesta di lettura.
+<pre>
+// Esempio di una funzione che invia un messaggio di stato di lettura a KNX-Ultimate
+// Invia una richiesta di lettura al bus KNX. Ti aspetterai una "risposta" dal bus. È necessario selezionare l'opzione **Reagisci all'evento GroupValue response**.
+// Il nodo reagirà al telegramma di risposta KNX proveniente dal BUS.
+msg.readstatus = true; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
+return msg;
+</pre>
+
+
+
+
 ## VEDI ANCHE
 * [CONFIG Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration)
-* [MSG dal nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-3.-Messages-from-the-node)
-* [MSG al nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-4.-Messages-to-the-node)
 * [Protezioni del nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it--Protections)
 * *ESEMPI*
   * [Esempi](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)

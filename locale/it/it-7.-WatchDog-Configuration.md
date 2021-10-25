@@ -56,8 +56,150 @@ In questo esempio: in ETS, assegnare un'uscita di questo attuatore KNX Gira allo
 <br/>
 <br/>
 
+---
+
+# MESSAGGI IN USCITA DAL WATCHDOG 
+
+Il nodo WatchDog emette un messaggio ogni volta che riceve un errore da uno dei tuoi nodi knx-ultimate nei tuoi flussi o quando il watchdog intercetta un errore di comunicazione del bus KNX.<br />
+
+**Quando il watchdog segnala un problema di connessione**
+
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-7.-WatchDog-Configuration" target="_blank">Guarda qui.</a>
+
+```javascript
+msg = {
+        type:"BUSError" 
+        checkPerformed: "Ethernet" per il controllo base, o "Eth+KNX" per il controllo completo. 
+        nodeid: "23HJ.2355" // (L'ID del nodo che ha causato l'errore. Puoi cercare il nodo che ha segnalato l'errore, usando la funzione "cerca" di node-red)
+        payload: true
+        description: // (descrizione dell'errore)
+    }
+```
+<br/>
+
+**In caso di errore di uno dei nodi KNX-Ultimate**
+
+```javascript
+msg = {
+        type:"NodeError" 
+        checkPerformed: "Self KNX-Ultimate node reporting a red color status"
+        nodeid: "23HJ.2355" // (The node ID causing the error, so you can find it using node-red "search" funtion)
+        payload: true
+        description: // (KNX-Ultimate node reports his error here)
+        completeError:{
+            nodeid: "23HJ.2355" // (L'ID del nodo che ha causato l'errore. Puoi cercare il nodo che ha segnalato l'errore, usando la funzione "cerca" di node-red)
+            topic: "0/1/1" // (o il "topic" custom impostato sul nodo knx-ultimate)
+            devicename: "Luce cucina"
+            GA: "0/1/1"
+
+        }
+    } 
+```
+<br/>
+
+**In caso di nuova impostazione del gateway, usanto il messaggio msg.setGatewayConfig**
+
+```javascript
+msg = {
+        type:"setGatewayConfig" 
+        checkPerformed: "The Watchdog node changed the gateway configuration."
+        nodeid: "23HJ.2355" // (L'ID del nodo che ha impostato la nuova configurazione. Puoi cercare il nodo usando la funzione "cerca" di node-red)
+        payload: true
+        description: "New Config issued to the gateway. IP:224.0.23.12 Port:3671 PhysicalAddress:15.15.1 BindLocalInterface:Auto"
+        completeError:""
+    } 
+```
+<br/>
+
+**In caso di fozatura connessione/disconnessione del gateway**
+
+```javascript
+msg = {
+        type:"connectGateway" 
+        checkPerformed: "The Watchdog issued a connection/disconnection to the gateway."
+        nodeid: "23HJ.2355" // (L'ID del nodo. Puoi cercare il nodo usando la funzione "cerca" di node-red)
+        payload: true // true se hai richiesto la connessione, false se hai richiesto la disconnessione
+        description: "Connection"
+        completeError:""
+    } 
+```
+<br/>
+
+
+---
+
+# MESSAGGI IN INGRESSO AL NODO
+
+Il nodo WatchDog accetta msg di input ed emette msg di output. Di seguito, una spiegazione del formato del messaggio da inviare al nodo.
+
+## AVVIO ED ARRESTO DEL WATCHDOG
+Per avviare ed arrestare il watchdog, devi utilizzare:<br/>
+
+**AVVIO WATCHDOG** <br/>
+<pre>
+// Avvio del WatchDog
+msg.start = true;
+return msg;
+</pre>
+
+**ARRESTO WATCHDOG** <br/>
+<pre>
+// Arresto del WatchDog
+msg.start = false;
+return msg;
+</pre>
+
+
+## MODIFICA IMPOSTAZIONI ROUTER/INTERFACCIA KNX/IP
+
+Con **msg.setGatewayConfig**, è possibile modificare l'IP, la porta, l'indirizzo fisico e così via, dell'interfaccia o router KNX/IP, precedentemente impostati.<br/>
+Il nodo modificherà le impostazioni e si riconnetterà con nuovi parametri. <br/>
+Fai attenzione: se riavvii node-red, le nuove impostazioni vengono ripristinate a quelle specificate nella finestra di configurazione. <br/>
+TUTTI i parametri sono OPZIONALI <br/>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog" target="_blank"> vedi qui per altri esempi. </a>
+
+```javascript
+
+// IP: IP of your KNX/IP Router or Interface
+// Port: Port of your KNX/IP Router or Interface
+// PhysicalAddress: Physical address your KNX/IP Router or Interface (this is not a Group Address, this is a physical address indicating the physical device in your KNX installation)
+// BindToEthernetInterface: "Auto" (for automatic detection) or the ethernet interface name, for example "en0".
+// All these parameters are optional
+
+msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindToEthernetInterface:"Auto"};
+return msg;
+```
+
+Tutte le proprietà sono opzionali. Se vuoi, per esempio, solamente modificare l'indirizzo IP:
+
+```javascript
+
+// IP: IP of your KNX/IP Router or Interface
+msg.setGatewayConfig={IP:"224.0.23.12"};
+return msg;
+```
+
+**FORZARE LA DISCONNESSIONE DEL GATEWAY E DISABILITARNE L'AUTORICONNESSIONE** <br/>
+
+```javascript
+// Force the gateway's disconnection from the BUS and stop the reconnection's attempts.
+msg.connectGateway = false;
+return msg;
+```
+
+**FORZARE LA CONNESSIONE DEL GATEWAY ED ABILITARNE L'AUTORICONNESSIONE** <br/>
+
+```javascript
+// Force the gateway's connection to the BUS and activate the reconnection's attempts.
+msg.connectGateway = true;
+return msg;
+```
+
+
+
+
+
+
 ## VEDI ANCHE
-* [Messaggi dal Nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-8.-WatchDog-Messages-from-the-node)
-* [Messaggi al Nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-9.-WathDog-Messages-to-the-node)
 * *ESEMPI*
     * [Esempi WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)
