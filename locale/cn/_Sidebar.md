@@ -8,8 +8,6 @@
 * **DEVICE NODE**
   * [网关配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-1.-Gateway-configuration)
   * [设备节点配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-2.-Node-Configuration)
-  * [从设备节点接收消息](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-3.-Messages-from-the-node)
-  * [发送消息到设备节点](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-4.-Messages-to-the-node)
   * [设备节点数据保护](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn--Protections)
   * *案例*
     * [案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn--SamplesHome)
