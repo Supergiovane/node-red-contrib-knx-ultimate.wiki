@@ -11,7 +11,7 @@
 日志节点记录所有电报内容并将其输出到 ETS 的总线监视器 XML 兼容文件中。 <br/>
 例如，你可以将文件保存在磁盘上或将其发送到 FTP 服务器。 然后使用 ETS 可以读取该文件，例如用于诊断或重播电报。
 <br/>
-The node can also count telegrams per second (or any interval you want).
+这个节点可以计算每秒发送的电报数量（你也可以自定义设定时间间隔）
 <br/> <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample" target="_blank">参考案例</a>
 
 
@@ -41,14 +41,16 @@ The node can also count telegrams per second (or any interval you want).
 <br/>
 <br/>
 
-## KNX Telegram Counter
+## KNX 电报统计
 ***
 
-* **Auto start timer**
-> Starts the timer automatically on deploy or on node-red start.
+* **自动启动定时器**
 
-* **Count interval (in seconds)**
-> How often emit a msg to the flow, containing the KNX telegrams count. In Seconds.
+> 在部署流程或者node-red启动时启动定时器
+
+
+* **计时间隔 (秒)**
+> 向流程发送 msg 的频率，包含 KNX 电报计数。 以秒为单位。
 
 <br/>
 <br/>
@@ -70,9 +72,9 @@ msg = {
 </pre>
 <br/>
 
-**PIN 2: KNX Telegram Counter**
+**PIN 2: KNX 电报计数**
 
-Each count, the node will emit a telegram like this:
+每次计数，节点都会发出这样的电报:
 
 <pre>
 msg = {
@@ -115,23 +117,23 @@ return msg;
 
 
 
-## KNX TELEGRAM COUNTER
+## KNX 电报计数
 
-**START TIMER** <br/>
+**开始计时器** <br/>
 <pre>
-// Start the timer
+// 启动计时器
 msg.telegramcounterstarttimer = true;
 return msg;
 </pre>
 
-**STOP TIMER** <br/>
+**停止计时器** <br/>
 <pre>
-// Start the timer
+// 定制计时器
 msg.telegramcounterstarttimer = false;
 return msg;
 </pre>
 
-**IMMEDIATELY OUTPUT TELEGRAM COUNT MESSAGE** <br/>
+**立即输出电报计数消息** <br/>
 <pre>
 // Output payload. 
 msg.telegramcounteroutputnow = true;
