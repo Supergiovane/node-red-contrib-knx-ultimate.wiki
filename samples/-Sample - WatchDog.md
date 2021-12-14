@@ -13,11 +13,12 @@ Please use the **WatchDog** node for that.<br/>
 ```javascript
 // IP: IP of your KNX/IP Router or Interface
 // Port: Port of your KNX/IP Router or Interface
-// PhysicalAddress: Physical address your KNX/IP Router or Interface (this is not a Group Address, this is a physical address indicating the physical device in your KNX installation)
+// PhysicalAddress: Physical address your KNX/IP Router or Interface (this is not a Group Address, this is a physical address indicating the physical device in your KNX installation), Protocol.
 // BindToEthernetInterface: "Auto" (for automatic detection) or the ethernet interface name, for example "en0".
+// Protocol: "TunnelUDP" or "TunnelTCP" or "Multicast"
 // All these parameters are optional
 
-msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindToEthernetInterface:"Auto"};
+msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindToEthernetInterface:"Auto", Protocol:"Multicast"};
 return msg;
 ```
 

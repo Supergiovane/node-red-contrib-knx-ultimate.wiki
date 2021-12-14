@@ -150,7 +150,7 @@ return msg;
 
 ## CHANGE THE KNX/IP ROUTER/INTERFACE SETTINGS ON THE FLY
 
-With **msg.setGatewayConfig**, you can change the IP, Port, Physical Address and so on of your KNX/IP Interface or Router, previously set in the Config-Node<br/>
+With **msg.setGatewayConfig**, you can change the IP, Port, Physical Address, Protocol and so on of your KNX/IP Interface or Router, previously set in the Config-Node<br/>
 The Config-Node will change the settings and reconnect with new parameters.<br/>
 Be careful, if you restart node-red, the new settings are reverted to the settings specified in the Config-Node.<br/>
 ALL parameters are OPTIONAL <br/>
@@ -161,8 +161,9 @@ Please <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wi
 // Port: Port of your KNX/IP Router or Interface
 // PhysicalAddress: Physical address your KNX/IP Router or Interface (this is not a Group Address, this is a physical address indicating the physical device in your KNX installation)
 // BindToEthernetInterface: "Auto" (for automatic detection) or the ethernet interface name, for example "en0".
+// Protocol: "TunnelUDP" or "TunnelTCP" or "Multicast"
 // All these parameters are optional
-msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindToEthernetInterface:"Auto"};
+msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindToEthernetInterface:"Auto", Protocol:"Multicast"};
 return msg;
 ```
 

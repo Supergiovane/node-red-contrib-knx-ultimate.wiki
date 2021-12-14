@@ -15,9 +15,10 @@ Config-Node 将更改设置并使用新参数重新连接<br/>
 // Port: KNX/IP 路由器 或者 接口的端口号
 // PhysicalAddress: KNX/IP 路由器 或者 接口的物理地址
 // BindToEthernetInterface: "Auto" (自动探测) 或者网络接口名,  例如 "en0".
+// Protocol: "TunnelUDP" or "TunnelTCP" or "Multicast"
 // 所有的参数都是可选项
 
-msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindToEthernetInterface:"Auto"};
+msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindToEthernetInterface:"Auto", Protocol:"Multicast"};
 return msg;
 ```
 
