@@ -22,7 +22,7 @@
   * [Logger CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Configuration)
   * *BEISPIEL*
     * [Sample Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)
-* **GLOBAL VARIABLE KNOT**
+* **GLOBAL CONTEXT KNOT**
   * [CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-GlobalVariable)
   * *BEISPIEL*
     * [Read and Write variable](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleGlobalContextNode)

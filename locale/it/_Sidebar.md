@@ -23,7 +23,7 @@
   * [CONFIG Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Logger-Configuration)
   * *SAMPLES*
     * [Esempi Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)
-* **NODO GLOBAL VARIABLE**
+* **NODO GLOBAL CONTEXT**
   * [CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-GlobalVariable)
   * *ESEMPI*
     * [Scrivere e leggere](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleGlobalContextNode)

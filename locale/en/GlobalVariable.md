@@ -12,7 +12,7 @@
 
 - **Variable Name**
 
-> Name of the global variable. 2 variables with this name will be created, one with _READ suffix (for reading group addresses) and the other with _WRITE suffix (for writing group addresses). For example, if the variable name is "KNXGlobalContext", the 2 variables KNXGlobalContext_READ and KNXGlobalContext_WRITE are created. Since the global variable is visible from all nodes (even non-KNX-Ultimate ones), for security reasons, set a name other than the default one. Click the sample link at the bottom of the page.
+> Name of the global context. 2 variables with this name will be created, one with _READ suffix (for reading group addresses) and the other with _WRITE suffix (for writing group addresses). For example, if the variable name is "KNXGlobalContext", the 2 variables KNXGlobalContext_READ and KNXGlobalContext_WRITE are created. Since the global variable is visible from all nodes (even non-KNX-Ultimate ones), for security reasons, set a name other than the default one. Click the sample link at the bottom of the page.
 
 ```javascript
 // Properties of the variable, both in reading and in writing
