@@ -19,211 +19,7 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
 > Adjust the nodes according to your setup
 
 <code>
-[
-    {
-        "id": "ed211117.1dfac",
-        "type": "knxUltimateSceneController",
-        "z": "06cf8c6fe851b22f",
-        "server": "67308f4f.15f4e8",
-        "name": "Recall: Gira pushbutton 1/Save: MDT tastsensor 2",
-        "outputtopic": "",
-        "topic": "0/0/7",
-        "dpt": "18.001",
-        "topicTrigger": "{save_recall:0, scenenumber:1}",
-        "topicSave": "0/0/8",
-        "dptSave": "18.001",
-        "topicSaveTrigger": "{save_recall:1, scenenumber:1}",
-        "propertyType": {},
-        "rules": [
-            {
-                "topic": "0/1/1",
-                "devicename": "Table licht",
-                "dpt": "1.001",
-                "send": "true"
-            },
-            {
-                "topic": "wait",
-                "devicename": "Wait some time",
-                "dpt": "1.001",
-                "send": "2000"
-            },
-            {
-                "topic": "0/1/2",
-                "devicename": "Applique Wohnzimmer",
-                "dpt": "1.001",
-                "send": "false"
-            },
-            {
-                "topic": "0/0/22",
-                "devicename": "Licht Kuche brightness value",
-                "dpt": "5.001",
-                "send": "70"
-            }
-        ],
-        "x": 610,
-        "y": 160,
-        "wires": [
-            [
-                "7e65bfe1.c34ac8"
-            ]
-        ]
-    },
-    {
-        "id": "7e65bfe1.c34ac8",
-        "type": "debug",
-        "z": "06cf8c6fe851b22f",
-        "name": "",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "true",
-        "targetType": "full",
-        "x": 870,
-        "y": 160,
-        "wires": []
-    },
-    {
-        "id": "1545cdc3.fb4baa",
-        "type": "inject",
-        "z": "06cf8c6fe851b22f",
-        "name": "",
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "",
-        "payloadType": "date",
-        "x": 80,
-        "y": 140,
-        "wires": [
-            [
-                "a530b939.63497"
-            ]
-        ]
-    },
-    {
-        "id": "a530b939.63497",
-        "type": "function",
-        "z": "06cf8c6fe851b22f",
-        "name": "Recall",
-        "func": "msg.recallscene=true;\nreturn msg;",
-        "outputs": 1,
-        "noerr": 0,
-        "x": 310,
-        "y": 140,
-        "wires": [
-            [
-                "ed211117.1dfac"
-            ]
-        ]
-    },
-    {
-        "id": "adc44bc0.d07bd8",
-        "type": "function",
-        "z": "06cf8c6fe851b22f",
-        "name": "Save",
-        "func": "msg.savescene=true;\nreturn msg;",
-        "outputs": 1,
-        "noerr": 0,
-        "x": 310,
-        "y": 180,
-        "wires": [
-            [
-                "ed211117.1dfac"
-            ]
-        ]
-    },
-    {
-        "id": "7cc52443.c559c4",
-        "type": "inject",
-        "z": "06cf8c6fe851b22f",
-        "name": "",
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "",
-        "payloadType": "date",
-        "x": 80,
-        "y": 180,
-        "wires": [
-            [
-                "adc44bc0.d07bd8"
-            ]
-        ]
-    },
-    {
-        "id": "aeea8d70.9331a",
-        "type": "comment",
-        "z": "06cf8c6fe851b22f",
-        "name": "Other than KNX Bus Telegram trigger, you can also trigger the Recall and Save by a flow message.",
-        "info": "",
-        "x": 340,
-        "y": 100,
-        "wires": []
-    },
-    {
-        "id": "af84c3d3.aca22",
-        "type": "function",
-        "z": "06cf8c6fe851b22f",
-        "name": "Store actuator's value",
-        "func": "msg.savevalue = true; \nmsg.topic = \"0/0/22\";\nmsg.payload = 30;\nreturn msg;",
-        "outputs": 1,
-        "noerr": 0,
-        "x": 260,
-        "y": 220,
-        "wires": [
-            [
-                "ed211117.1dfac"
-            ]
-        ]
-    },
-    {
-        "id": "84621f6f.4b30e8",
-        "type": "inject",
-        "z": "06cf8c6fe851b22f",
-        "name": "",
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "",
-        "payloadType": "date",
-        "x": 80,
-        "y": 220,
-        "wires": [
-            [
-                "af84c3d3.aca22"
-            ]
-        ]
-    },
-    {
-        "id": "67308f4f.15f4e8",
-        "type": "knxUltimate-config",
-        "host": "emulate",
-        "port": "3671",
-        "physAddr": "15.15.22",
-        "suppressACKRequest": false,
-        "csv": "\"Group name\"\t\"Address\"\t\"Central\"\t\"Unfiltered\"\t\"Description\"\t\"DatapointType\"\t\"Security\"\n\"Attuatori luci\"\t\"0/-/-\"\t\"\"\t\"\"\t\"\"\t\"\"\t\"Auto\"\n\"Luci primo piano\"\t\"0/0/-\"\t\"\"\t\"\"\t\"\"\t\"\"\t\"Auto\"\n\"Luce camera da letto\"\t\"0/0/1\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-8\"\t\"Auto\"\n\"Luce loggia camera da letto\"\t\"0/0/2\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce camera armadi\"\t\"0/0/3\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce bagno grande\"\t\"0/0/4\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce loggia bagno grande\"\t\"0/0/5\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce specchio bagno grande (switch)\"\t\"0/0/6\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce lavanderia\"\t\"0/0/7\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce specchio lavanderia (switch)\"\t\"0/0/8\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce studio\"\t\"0/0/9\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"",
-        "KNXEthInterface": "Auto",
-        "KNXEthInterfaceManuallyInput": "",
-        "statusDisplayLastUpdate": true,
-        "statusDisplayDeviceNameWhenALL": true,
-        "statusDisplayDataPoint": false,
-        "stopETSImportIfNoDatapoint": "skip",
-        "loglevel": "error",
-        "name": "Emulated",
-        "localEchoInTunneling": false,
-        "delaybetweentelegrams": "",
-        "delaybetweentelegramsfurtherdelayREAD": "",
-        "ignoreTelegramsWithRepeatedFlag": false,
-        "keyringFileXML": ""
-    }
-]
+[{"id":"ed211117.1dfac","type":"knxUltimateSceneController","z":"acf126657a0817d0","server":"67308f4f.15f4e8","name":"Recall: Gira pushbutton 1/Save: MDT tastsensor 2","outputtopic":"","topic":"0/0/7","dpt":"18.001","topicTrigger":"{save_recall:0, scenenumber:1}","topicSave":"0/0/8","dptSave":"18.001","topicSaveTrigger":"{save_recall:1, scenenumber:1}","propertyType":{},"rules":[{"topic":"0/1/1","devicename":"Table licht","dpt":"1.001","send":"true"},{"topic":"0/1/22","devicename":"Licht Kuche brightness value","dpt":"5.001","send":"70"}],"x":230,"y":240,"wires":[["7e65bfe1.c34ac8"]]},{"id":"7e65bfe1.c34ac8","type":"debug","z":"acf126657a0817d0","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"true","targetType":"full","x":490,"y":240,"wires":[]},{"id":"aeea8d70.9331a","type":"comment","z":"acf126657a0817d0","name":"Stand alone scene controller, fully working.","info":"","x":200,"y":200,"wires":[]},{"id":"67308f4f.15f4e8","type":"knxUltimate-config","host":"224.0.23.12","port":"3671","physAddr":"15.15.22","hostProtocol":"Multicast","suppressACKRequest":false,"csv":"\"Group name\"\t\"Address\"\t\"Central\"\t\"Unfiltered\"\t\"Description\"\t\"DatapointType\"\t\"Security\"\n\"Attuatori luci\"\t\"0/-/-\"\t\"\"\t\"\"\t\"\"\t\"\"\t\"Auto\"\n\"Luci primo piano\"\t\"0/0/-\"\t\"\"\t\"\"\t\"\"\t\"\"\t\"Auto\"\n\"Luce camera da letto\"\t\"0/0/1\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-8\"\t\"Auto\"\n\"Luce loggia camera da letto\"\t\"0/0/2\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce camera armadi\"\t\"0/0/3\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce bagno grande\"\t\"0/0/4\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce loggia bagno grande\"\t\"0/0/5\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce specchio bagno grande (switch)\"\t\"0/0/6\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce lavanderia\"\t\"0/0/7\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce specchio lavanderia (switch)\"\t\"0/0/8\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce studio\"\t\"0/0/9\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"","KNXEthInterface":"Auto","KNXEthInterfaceManuallyInput":"","statusDisplayLastUpdate":true,"statusDisplayDeviceNameWhenALL":true,"statusDisplayDataPoint":false,"stopETSImportIfNoDatapoint":"skip","loglevel":"error","name":"Multicast Gateway","localEchoInTunneling":true,"delaybetweentelegrams":"50","delaybetweentelegramsfurtherdelayREAD":"1","ignoreTelegramsWithRepeatedFlag":false,"keyringFileXML":"","autoReconnect":"yes"}]
 </code>
 </details>
 
@@ -253,7 +49,7 @@ With this status group address, you can update the command group addresses of th
     {
         "id": "ed211117.1dfac",
         "type": "knxUltimateSceneController",
-        "z": "ee826406.0e9c48",
+        "z": "acf126657a0817d0",
         "server": "67308f4f.15f4e8",
         "name": "Recall: Gira pushbutton 1/Save: MDT tastsensor 2",
         "outputtopic": "",
@@ -272,20 +68,14 @@ With this status group address, you can update the command group addresses of th
                 "send": "true"
             },
             {
-                "topic": "0/1/2",
-                "devicename": "Applique Wohnzimmer",
-                "dpt": "1.001",
-                "send": "false"
-            },
-            {
-                "topic": "0/0/22",
+                "topic": "0/1/22",
                 "devicename": "Licht Kuche brightness value",
                 "dpt": "5.001",
                 "send": "70"
             }
         ],
-        "x": 650,
-        "y": 640,
+        "x": 630,
+        "y": 200,
         "wires": [
             [
                 "7e65bfe1.c34ac8"
@@ -295,7 +85,7 @@ With this status group address, you can update the command group addresses of th
     {
         "id": "7e65bfe1.c34ac8",
         "type": "debug",
-        "z": "ee826406.0e9c48",
+        "z": "acf126657a0817d0",
         "name": "",
         "active": true,
         "tosidebar": true,
@@ -303,24 +93,24 @@ With this status group address, you can update the command group addresses of th
         "tostatus": false,
         "complete": "true",
         "targetType": "full",
-        "x": 910,
-        "y": 640,
+        "x": 890,
+        "y": 200,
         "wires": []
     },
     {
         "id": "1545cdc3.fb4baa",
         "type": "inject",
-        "z": "ee826406.0e9c48",
+        "z": "acf126657a0817d0",
         "name": "",
-        "topic": "",
-        "payload": "",
-        "payloadType": "date",
         "repeat": "",
         "crontab": "",
         "once": false,
         "onceDelay": 0.1,
-        "x": 120,
-        "y": 620,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 100,
+        "y": 180,
         "wires": [
             [
                 "a530b939.63497"
@@ -330,13 +120,13 @@ With this status group address, you can update the command group addresses of th
     {
         "id": "a530b939.63497",
         "type": "function",
-        "z": "ee826406.0e9c48",
+        "z": "acf126657a0817d0",
         "name": "Recall",
         "func": "msg.recallscene=true;\nreturn msg;",
         "outputs": 1,
         "noerr": 0,
-        "x": 350,
-        "y": 620,
+        "x": 330,
+        "y": 180,
         "wires": [
             [
                 "ed211117.1dfac"
@@ -346,13 +136,16 @@ With this status group address, you can update the command group addresses of th
     {
         "id": "adc44bc0.d07bd8",
         "type": "function",
-        "z": "ee826406.0e9c48",
+        "z": "acf126657a0817d0",
         "name": "Save",
         "func": "msg.savescene=true;\nreturn msg;",
         "outputs": 1,
         "noerr": 0,
-        "x": 350,
-        "y": 660,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 330,
+        "y": 220,
         "wires": [
             [
                 "ed211117.1dfac"
@@ -362,17 +155,25 @@ With this status group address, you can update the command group addresses of th
     {
         "id": "7cc52443.c559c4",
         "type": "inject",
-        "z": "ee826406.0e9c48",
+        "z": "acf126657a0817d0",
         "name": "",
-        "topic": "",
-        "payload": "",
-        "payloadType": "date",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
         "repeat": "",
         "crontab": "",
         "once": false,
         "onceDelay": 0.1,
-        "x": 120,
-        "y": 660,
+        "topic": "",
+        "payloadType": "date",
+        "x": 100,
+        "y": 220,
         "wires": [
             [
                 "adc44bc0.d07bd8"
@@ -382,23 +183,26 @@ With this status group address, you can update the command group addresses of th
     {
         "id": "aeea8d70.9331a",
         "type": "comment",
-        "z": "ee826406.0e9c48",
+        "z": "acf126657a0817d0",
         "name": "Other than KNX Bus Telegram trigger, you can also trigger the Recall and Save by a flow message.",
         "info": "",
-        "x": 380,
-        "y": 580,
+        "x": 360,
+        "y": 140,
         "wires": []
     },
     {
         "id": "af84c3d3.aca22",
         "type": "function",
-        "z": "ee826406.0e9c48",
+        "z": "acf126657a0817d0",
         "name": "Store actuator's value",
-        "func": "msg.savevalue = true; \nmsg.topic = \"0/0/22\";\nmsg.payload = 30;\nreturn msg;",
+        "func": "// This is optional. Values are updated automatically, but\n// if you wish to manually change a value, you can use this msg\nmsg.savevalue = true; \nmsg.topic = \"0/0/22\";\nmsg.payload = 30;\nreturn msg;",
         "outputs": 1,
         "noerr": 0,
-        "x": 300,
-        "y": 700,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 280,
+        "y": 320,
         "wires": [
             [
                 "ed211117.1dfac"
@@ -408,17 +212,17 @@ With this status group address, you can update the command group addresses of th
     {
         "id": "84621f6f.4b30e8",
         "type": "inject",
-        "z": "ee826406.0e9c48",
+        "z": "acf126657a0817d0",
         "name": "",
-        "topic": "",
-        "payload": "",
-        "payloadType": "date",
         "repeat": "",
         "crontab": "",
         "once": false,
         "onceDelay": 0.1,
-        "x": 120,
-        "y": 700,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 100,
+        "y": 320,
         "wires": [
             [
                 "af84c3d3.aca22"
@@ -426,12 +230,22 @@ With this status group address, you can update the command group addresses of th
         ]
     },
     {
+        "id": "fde7141597eb5dd3",
+        "type": "comment",
+        "z": "acf126657a0817d0",
+        "name": "This is optional, because the values in the scene actuators are updated automatically.",
+        "info": "",
+        "x": 320,
+        "y": 280,
+        "wires": []
+    },
+    {
         "id": "67308f4f.15f4e8",
         "type": "knxUltimate-config",
-        "z": "",
         "host": "224.0.23.12",
         "port": "3671",
         "physAddr": "15.15.22",
+        "hostProtocol": "Multicast",
         "suppressACKRequest": false,
         "csv": "\"Group name\"\t\"Address\"\t\"Central\"\t\"Unfiltered\"\t\"Description\"\t\"DatapointType\"\t\"Security\"\n\"Attuatori luci\"\t\"0/-/-\"\t\"\"\t\"\"\t\"\"\t\"\"\t\"Auto\"\n\"Luci primo piano\"\t\"0/0/-\"\t\"\"\t\"\"\t\"\"\t\"\"\t\"Auto\"\n\"Luce camera da letto\"\t\"0/0/1\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-8\"\t\"Auto\"\n\"Luce loggia camera da letto\"\t\"0/0/2\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce camera armadi\"\t\"0/0/3\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce bagno grande\"\t\"0/0/4\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce loggia bagno grande\"\t\"0/0/5\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce specchio bagno grande (switch)\"\t\"0/0/6\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce lavanderia\"\t\"0/0/7\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce specchio lavanderia (switch)\"\t\"0/0/8\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce studio\"\t\"0/0/9\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"",
         "KNXEthInterface": "Auto",
@@ -440,7 +254,14 @@ With this status group address, you can update the command group addresses of th
         "statusDisplayDeviceNameWhenALL": true,
         "statusDisplayDataPoint": false,
         "stopETSImportIfNoDatapoint": "skip",
-        "loglevel": "error"
+        "loglevel": "error",
+        "name": "Multicast Gateway",
+        "localEchoInTunneling": true,
+        "delaybetweentelegrams": "50",
+        "delaybetweentelegramsfurtherdelayREAD": "1",
+        "ignoreTelegramsWithRepeatedFlag": false,
+        "keyringFileXML": "",
+        "autoReconnect": "yes"
     }
 ]
 </code>
