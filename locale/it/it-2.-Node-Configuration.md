@@ -293,6 +293,7 @@ Se non importi il file ETS, è necessario passare anche il datapoint. <br/>
 **SPEGNERE UNA LAMPADA <u>CON</u> IL FILE ETS IMPORTATO** <br/>
 <pre>
 // Esempio di funzione che invia un messaggio sul bus KNX
+msg.event = "GroupValue_Write";
 msg.destination = "0/0/1"; // Imposta l'indirizzo di destinazione 
 msg.payload = false; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
 return msg;
@@ -301,6 +302,7 @@ return msg;
 **SPEGNERE UNA LAMPADA <u>SENZA</u> IL FILE ETS IMPORTATO** <br/>
 <pre>
 // Esempio di funzione che invia un messaggio sul bus KNX
+msg.event = "GroupValue_Write";
 msg.destination = "0/0/1"; // Imposta l'indirizzo di destinazione 
 msg.dpt = "1.001"; // Occorre quindi anche impostare il Datapoint, perchè non hai importato il file ETS.
 msg.payload = false; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX

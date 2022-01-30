@@ -292,6 +292,7 @@ If you do not import the ETS csv, you need to pass the datapoint type to the nod
 **TURN OFF A LAMP <u>WITH</u> ETS FILE IMPORTED** <br/>
 <pre>
 // Example of a function that sends a message to the KNX-Ultimate
+msg.event = "GroupValue_Write";
 msg.destination = "0/0/1"; // Set the destination 
 msg.payload = false; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
@@ -300,6 +301,7 @@ return msg;
 **TURN OFF A LAMP <u>WITHOUT</u> ETS FILE IMPORTED** <br/>
 <pre>
 // Example of a function that sends a message to the KNX-Ultimate
+msg.event = "GroupValue_Write";
 msg.destination = "0/0/1"; // Set the destination 
 msg.dpt = "1.001"; 
 msg.payload = false; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus

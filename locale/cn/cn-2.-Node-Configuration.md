@@ -262,12 +262,14 @@ return msg;
 <pre>
 // 对于 bitlenght 不等于缓冲区 bytelenght * 8 的数据点类型，bitlenght 是必需的。 dpt 1（bitlength 1）、2（bitlenght 2）和 3（bitlenght 4）。
 // 将原始缓冲区写入位长为 1 的 dpt 为 1 的组地址（例如开灯 = true = Buffer<01>）
+msg.event = "GroupValue_Write";
 msg.writeraw = Buffer.from('01', 'hex'); // Put '00' instead of '01' to switch off the light.
 msg.bitlenght = 1;
 return msg;
 
 // 发送温度数据的案例 (uncomment below and comment above)
 // 使用数据类型 dpt 9 将组地址写入原始缓冲区 (e.g temperature 18.4 °C = Buffer<0730>) 
+msg.event = "GroupValue_Write";
 // msg.writeraw = Buffer.from('0730', 'hex');
 // msg.bitlenght = 1;
 // return msg;
