@@ -7,9 +7,9 @@
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-LoadControl-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/cn.png"/></a>
 
 Con il nodo Controllo Carichi puoi gestire automaticamente il distacco dei carichi (lavatrice, forno, ecc) quando il consumo di corrente supera una determinata soglia.<br/>
-Lo spegnimento dei dispositivi avviene in modo intelligente, controllando l'eventuale consumo del dispositivo per determinare se spegnerlo insieme ad altri.<br/>
+Lo spegnimento dei dispositivi avviene in modo intelligente, controllando l'eventuale consumo del dispositivo per determinare se spegnerlo insieme ad altri, nel caso esso non sia già attivo.<br/>
 Il nodo può riattivare automaticamente i carichi.<br/>
-Il nodo spegne uno dispositivo (o più dispositivi) alla volta, in base all'ordine che hai selezionato.<br/>
+Il nodo spegne un dispositivo (o più dispositivi alla volta), in base all'ordine che hai selezionato.<br/>
 
 
 - **Gateway**
@@ -73,7 +73,7 @@ msg = {
 
 <code>msg.readstatus = true</code>
 
-Legge il valore dal BUS KNX, di ogni device nella lista.
+Forza la lettura dei valori dal BUS KNX, di ogni device nella lista. ***Il nodo fa già tutto da solo***, ma nel caso occorresse, è possibile usare questo comando per forzare una rilettura dei valori di corrente (Watt).
 
 <code>msg.enable = true</code>
 
