@@ -73,7 +73,7 @@ msg = {
 
 <code>msg.readstatus = true</code>
 
-Reads the value from the KNX BUS of each device in the list.
+Forces the reading of the values from the KNX BUS of each device in the list. ***The node already does everything by itself***, but if necessary, it is possible to use this command to force a re-reading of the current values (Watt).
 
 <code>msg.enable = true</code>
 
