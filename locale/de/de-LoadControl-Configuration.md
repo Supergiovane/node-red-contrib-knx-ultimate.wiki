@@ -61,8 +61,13 @@ Here you can add devices to turn off in case of overload. <br/>
 
 <pre>
 msg = {
-  "topic": "Home Total Consumption",
-  "payload": "Shedding stage 1" // Shedding stage number, or commands received by the input pin.
+  "topic": "Home Total Consumption", // Node Name
+  "operation": "Increase Shedding" or "Decrease Shedding" or operation reflecting the input message (disable, enable, reset), // Operation
+  "device": "Washing machine", // Device shedded
+  "ga": "", // Group address of the shedded device
+  "totalPowerConsumption": 3100, // Current power consumption
+  "wattLimit": 3000, // Limit you set in the config window
+  "payload": 1, // Current shedding stage
 }
 </pre>
 

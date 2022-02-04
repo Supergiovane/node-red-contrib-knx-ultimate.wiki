@@ -17,11 +17,11 @@ Il nodo spegne un dispositivo (o più dispositivi alla volta), in base all'ordin
 > Gateway KNX selezionato. E' possibile anche non selezionare alcun gateway; in questo caso, verranno considerati solo i messaggi in ingresso al nodo.
 
 
-- **Monitor Wh**
+- **Monitor W**
 
 > Qui devi inserire l'indirizzo di gruppo che rappresenta il consumo totale del tuo edificio.
 
-- **Soglia Wh**
+- **Soglia W**
 
 > Qui devi inserire la soglia massima che il tuo contatore elettrico può sopportare. Al superamento di tale soglia, il nodo inizia a spegnere i dispositivi.
 
@@ -61,8 +61,13 @@ Qui puoi aggiungere dispositivi da spegnere in caso di sovraccarico.<br/>
 
 <pre>
 msg = {
-  "topic": "Home Total Consumption",
-  "payload": "Shedding stage 1" // Shedding stage number, or commands received by the input pin.
+  "topic": "Home Total Consumption", // Node Name
+  "operation": "Increase Shedding" or "Decrease Shedding" or operation reflecting the input message (disable, enable, reset), // Operation
+  "device": "Washing machine", // Device shedded
+  "ga": "", // Group address of the shedded device
+  "totalPowerConsumption": 3100, // Current power consumption
+  "wattLimit": 3000, // Limit you set in the config window
+  "payload": 1, // Current shedding stage
 }
 </pre>
 
