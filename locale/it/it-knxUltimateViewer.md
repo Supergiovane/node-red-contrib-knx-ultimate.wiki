@@ -12,7 +12,7 @@ Visualizza tutti gli indirizzi di gruppo ed i loro valori, in un widget della Da
 
 - **Gateway**
 
-> Gateway KNX selezionato. E' possibile anche non selezionare alcun gateway; in questo caso, verranno considerati solo i messaggi in ingresso al nodo.
+> Gateway KNX selezionato.
 
 
 - **Nome**
