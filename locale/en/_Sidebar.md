@@ -33,3 +33,5 @@
     * [Windows open](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleAlerter)
 * **LOAD CONTROL**
   * [CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration)
+  * *SAMPLE*
+    * [Samples](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleLoadControl)

@@ -33,3 +33,5 @@
     * [开窗报警案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-SampleAlerter)
 * **LOAD CONTROL**
   * [CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-LoadControl-Configuration)
+  * *案例*
+    * [案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleLoadControl)
