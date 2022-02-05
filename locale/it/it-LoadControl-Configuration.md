@@ -95,3 +95,10 @@ Resetta gli stati del nodo e riaccende tutti i dispositivi.
 <br/>
 <br/>
 
+## ESEMPIO
+
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleLoadControl">CLICK HERE FOR THE EXAMPLE</a>
+
+<br/>
+<br/>
+<br/>
