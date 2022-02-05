@@ -35,3 +35,7 @@
   * [CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration)
   * *SAMPLE*
     * [Samples](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleLoadControl)
+* **VIEWER**
+  * [CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer)
+  * *SAMPLE*
+    * [Samples](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer)
