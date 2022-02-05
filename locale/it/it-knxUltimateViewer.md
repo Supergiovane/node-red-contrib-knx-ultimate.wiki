@@ -29,18 +29,17 @@ Visualizza tutti gli indirizzi di gruppo ed i loro valori, in un widget della Da
 
 In this example, you can see how the Viewer works.<br/>
 Just put a Viewer node attach behind a Template UI node.<br/>
-The **Template UI** node contins the default text:<br/>
+The **template** node (Dashboard's Template UI) contins the default text:<br/>
 
-<pre>
+```
 <div ng-bind-html="msg.payload"></div>
-</pre>
-
-<br/>
-<br/>
+```
 
 The Output is something as follows:<br/>
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/viewer1.png" width="90%"><br/>
+
+<br/>
 
 **Copy this code and paste it into your flow**
 
