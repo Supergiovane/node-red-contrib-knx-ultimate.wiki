@@ -40,6 +40,9 @@
 **LOAD CONTROL NODE**
   * [Samples](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleLoadControl)
 
+**VIEWER NODE**
+  * [Samples](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer)
+
 
 **YOUTUBE SAMPLES**
 * [Youtube samples](https://www.youtube.com/playlist?list=PL9Yh1bjbLAYpfy1Auz6CKDfXUusgMwOQr)

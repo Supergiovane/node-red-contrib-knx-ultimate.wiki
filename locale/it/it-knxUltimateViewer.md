@@ -6,7 +6,7 @@
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-knxUltimateViewer"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-knxUltimateViewer"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/cn.png"/></a>
 
-Questo funziona in unione con il nodo UI Template della dashboard di Node-Red.<br/>
+Questo nodo funziona in unione con il nodo UI Template della dashboard di Node-Red.<br/>
 Visualizza tutti gli indirizzi di gruppo ed i loro valori, in un widget della Dashboard.<br/>
 
 
@@ -28,8 +28,8 @@ Visualizza tutti gli indirizzi di gruppo ed i loro valori, in un widget della Da
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/viewer2.png" width="90%"><br/>
 
 In this example, you can see how the Viewer works.<br/>
-Just put a Viewer node attach behind a Template UI node.<br/>
-The **template** node (Dashboard's Template UI) contins the default text:<br/>
+Just put a Viewer node in your flow and attach a Template UI node behind it.<br/>
+The **template** node (Dashboard's Template UI) contains the default text:<br/>
 
 ```
 <div ng-bind-html="msg.payload"></div>

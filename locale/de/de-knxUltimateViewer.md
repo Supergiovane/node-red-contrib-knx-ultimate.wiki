@@ -6,7 +6,7 @@
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-knxUltimateViewer"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-knxUltimateViewer"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/cn.png"/></a>
 
-Dies funktioniert in Verbindung mit dem Node-Red-Dashboard-UI-Vorlagenknoten. <br/>
+Dies Knot funktioniert in Verbindung mit dem Node-Red-Dashboard-UI-Vorlagenknoten. <br/>
 Zeigen Sie alle Gruppenadressen und ihre Werte in einem Dashboard-Widget an. <br/>
 
 
@@ -28,8 +28,8 @@ Zeigen Sie alle Gruppenadressen und ihre Werte in einem Dashboard-Widget an. <br
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/viewer2.png" width="90%"><br/>
 
 In this example, you can see how the Viewer works.<br/>
-Just put a Viewer node attach behind a Template UI node.<br/>
-The **template** node (Dashboard's Template UI) contins the default text:<br/>
+Just put a Viewer node in your flow and attach a Template UI node behind it.<br/>
+The **template** node (Dashboard's Template UI) contains the default text:<br/>
 
 ```
 <div ng-bind-html="msg.payload"></div>
