@@ -42,7 +42,7 @@ Hier werden Geräte bzw. Verbraucher angelegt, die im Fall von Überlast abgesch
 
 - **1.Zeile:**
   
-> In der ersten Zeile (Control GA) wird die Gruppenadresse und der Name des Verbrauchers welcher ausgeschaltet werden soll eingetragen. <br/>
+> In der ersten Zeile (Control GA) wird die Gruppenadresse und der Name des Verbrauchers, welcher ausgeschaltet wird soll, eingetragen. <br/>
  
 
 - **2.Zeile:**
