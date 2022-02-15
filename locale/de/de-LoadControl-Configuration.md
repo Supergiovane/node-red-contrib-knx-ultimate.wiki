@@ -84,11 +84,11 @@ Der Node macht das selbständig, aber bei Bedarf kann mit "Readstatus" ein erneu
 
 <code>msg.enable = true</code>
 
-Enables the node.
+Aktiviert den Node.
 
 <code>msg.disable = true</code>
 
-Disables the node.
+Deaktiviert den Node.
 
 <code>msg.reset = true</code>
 
