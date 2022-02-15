@@ -7,53 +7,53 @@
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-LoadControl-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-LoadControl-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/cn.png"/></a>
 
-With the Load Control node you can automatically manage the disconnection of loads (washing machine, oven, etc.) when the current consumption exceeds a certain threshold. <br/>
-The devices are turned off intelligently, checking the possible consumption of the device to determine whether to turn it off together with others. <br/>
-The node can automatically reactivate the loads. <br/>
-The node turns off one device (or multiple devices) at a time, based on the order you have selected.<br/>
+Mit der Node „Load Control“ kann man automatisch die Abschaltung von Verbrauchern (Waschmaschine, Backofen, etc.) verwalten, wenn die aktuelle benötigte Leistung einen definierten Schwellenwert überschritten hat. <br/>
+Die Verbraucher werden erst abgeschaltet, nachdem die mögliche Leistung des Verbrauchers geprüft wurde, um ggf. mehrere Verbraucher gemeinsam abzuschalten. <br/>
+Der Node kann u.a. die Verbraucher automatisch wieder aktivieren bzw. zuschalten. <br/>
+Der Node schaltet ein Gerät (oder mehrere) zu einem definierten Zeitpunkt aus, welche man in einer Abfolge festgelegt hat. (siehe unten)<br/>
 
 
 - **Gateway**
 
-> KNX gateway selected. It is also possible not to select any gateway; in this case, only incoming messages to the node will be considered.
+> Hier wir das bestehende KNX Gateway angewählt. Es ist aber auch möglich den Node ohne ein Gateway zu konfigurieren bzw. zu betreiben. In diesem Fall werden nur eingehende Nachrichten / Informationen in der Node berücksichtigt und weiterverarbeitet.
 
 
-- **Monitor Wh**
+- **Monitor Wh / Anzeige des aktuellen Verbrauchs:**
 
-> Here you have to enter the group address which represents the total consumption of your building.
+> Hier wird die Gruppenadresse eingetragen, welche den aktuellen Verbrauch der Anlage (z.B. des Gebäudes) an den KNX Bus sendet.
 
-- **Limit Wh**
+- **Limit Wh / Leistungsgrenze:**
 
-> Here you have to enter the maximum threshold that your electricity meter can withstand. When this threshold is exceeded, the node starts to turn off the devices.
+> Hier wird die maximale Leistung angegeben, welche zur Verfügung steht. Sollte diese Grenze überschritten werden, beginnt der Node damit unten angelegte Verbraucher abzuschalten.
 
-- **Delay switch off (s)**
+- **Ausschaltverzögerung:(s)**
 
 > This value (expressed in seconds) indicates how often the node will evaluate consumption and switch off each device.
 
 
-- **Delay switch on (s)**
+- **Einschaltverzögerung:(s)**
 
-> This value (expressed in seconds) indicates how often the node will evaluate consumption and turn on each device that was turned off.
+> Hier wird der Zyklus (s) eingetragen, wie oft die aktuelle Gesamtleistung geprüft wird. Bei Bedarf werden Verbraucher wieder zugeschaltet.
 
 
+## Verwaltung der Verbraucher:
 
-## LOAD CONTROL
+Hier werden Geräte bzw. Verbraucher angelegt, die im Fall von Überlast abgeschaltet werden. <br/>
 
-Here you can add devices to turn off in case of overload. <br/>
-
-- **First row**
+- **1.Zeile:**
   
-> Choose the device to turn off. Enter the device name or its group address. <br/>
+> In der ersten Zeile (Control GA) wird die Gruppenadresse und der Name des Verbrauchers welcher ausgeschaltet werden soll eingetragen. <br/>
  
 
-- **Second row**
+- **2.Zeile:**
   
-> Here you must enter any group address that indicates the consumption of the device chosen in the first line. ** This is an optional parameter **. If the device is consuming more than a certain number of Watts, it means that it is in use. If it consumes less, the device will be considered "not in use" and both this and the next will be turned off at once. <br/>
+> In der zweiten Zeile kann optional die benötigte Leistung des Gerätes eingetragen werden.
+Wenn das Gerät mehr als die angegebene Leistung benötigt, gilt es als eingeschaltet. Würde es weniger Leistung benötigen, gilt es als ausgeschaltet. <br/>
 
 
-- **Automatic recovery**
+- **Erneute Aktivierung bzw. Einschalten:**
  
-> If enabled, the device is automatically reactivated when the "reset delay" expires.
+> Wenn aktiviert, wird das Gerät oder der Verbraucher nach der oben gesetzten Einschaltverzögerung wieder eingeschaltet.
  
 <br/>
 <br/>
@@ -79,19 +79,20 @@ msg = {
 
 <code>msg.readstatus = true</code>
 
-Forces the reading of the values from the KNX BUS of each device in the list. ***The node already does everything by itself***, but if necessary, it is possible to use this command to force a re-reading of the current values (Watt).
+Erzwingt das Lesen der Werte vom KNX-BUS von jedem Gerät aus der obigen Liste.
+Der Node macht das selbständig, aber bei Bedarf kann mit "Readstatus" ein erneutes Lesen der aktuellen Werte (W) erzwungen werden.
 
 <code>msg.enable = true</code>
 
-Enables the node.
+Aktiviert den Node.
 
 <code>msg.disable = true</code>
 
-Disables the node.
+Deaktiviert den Node.
 
 <code>msg.reset = true</code>
 
-Reset node states and turn all devices back on.
+Rücksetzen, und alle Verbraucher / Geräte wieder einschalten
 
 <br/>
 <br/>
