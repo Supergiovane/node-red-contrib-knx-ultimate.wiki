@@ -7,15 +7,15 @@
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-LoadControl-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-LoadControl-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/cn.png"/></a>
 
-Mit der Node „Load Control“ kann man automatisch die Abschaltung von Verbrauchern (Waschmaschine, Backofen, etc.) verwalten, wenn die aktuelle benötigte Leistung einen definierten Schwellenwert überschritten hat. <br/>
-Die Verbraucher werden erst abgeschaltet, nachdem die mögliche Leistung des Verbrauchers geprüft wurde, um ggf. mehrere Verbraucher gemeinsam abzuschalten. <br/>
-Der Node kann u.a. die Verbraucher automatisch wieder aktivieren bzw. zuschalten. <br/>
-Der Node schaltet ein Gerät (oder mehrere) zu einem definierten Zeitpunkt aus, welche man in einer Abfolge festgelegt hat. (siehe unten)<br/>
+Mit dem Node „Load Control“ kann man die Abschaltung von Verbrauchern (Waschmaschine, Backofen, etc.) automatisch verwalten, wenn die aktuell benötigte Leistung einen definierten Schwellenwert überschritten hat. <br/>
+Die Verbraucher werden erst abgeschaltet, nachdem die aktuelle Leistung des Verbrauchers geprüft wurde, um ggf. mehrere Verbraucher gemeinsam abzuschalten. <br/>
+Der Node kann u.a. die Verbraucher wieder automatisch aktivieren bzw. zuschalten. <br/>
+Der Node schaltet ein oder mehrere Geräte zu einem definierten Zeitpunkt aus, die in einer Reihefolge festgelegt wurden (siehe unten). <br/>
 
 
 - **Gateway**
 
-> Hier wir das bestehende KNX Gateway angewählt. Es ist aber auch möglich den Node ohne ein Gateway zu konfigurieren bzw. zu betreiben. In diesem Fall werden nur eingehende Nachrichten / Informationen in der Node berücksichtigt und weiterverarbeitet.
+> Hier wir das bestehende KNX Gateway angewählt. Es ist aber auch möglich, den Node ohne ein Gateway zu konfigurieren bzw. zu betreiben. In diesem Fall werden nur eingehende Nachrichten / Informationen in der Node berücksichtigt und weiterverarbeitet.
 
 
 - **Monitor Wh / Anzeige des aktuellen Verbrauchs:**
@@ -53,7 +53,7 @@ Wenn das Gerät mehr als die angegebene Leistung benötigt, gilt es als eingesch
 
 - **Erneute Aktivierung bzw. Einschalten:**
  
-> Wenn aktiviert, wird das Gerät oder der Verbraucher nach der oben gesetzten Einschaltverzögerung wieder eingeschaltet.
+> Wenn aktiviert, wird das Gerät oder der Verbraucher nach der oben definierten Einschaltverzögerung wieder eingeschaltet.
  
 <br/>
 <br/>
@@ -79,7 +79,7 @@ msg = {
 
 <code>msg.readstatus = true</code>
 
-Erzwingt das Lesen der Werte vom KNX-BUS von jedem Gerät aus der obigen Liste.
+Erzwingt das Lesen der Werte von jedem Gerät aus der obigen Liste vom KNX-BUS.
 Der Node macht das selbständig, aber bei Bedarf kann mit "Readstatus" ein erneutes Lesen der aktuellen Werte (W) erzwungen werden.
 
 <code>msg.enable = true</code>
@@ -92,7 +92,7 @@ Deaktiviert den Node.
 
 <code>msg.reset = true</code>
 
-Rücksetzen, und alle Verbraucher / Geräte wieder einschalten
+Rücksetzen und alle Verbraucher / Geräte wieder einschalten.
 
 <br/>
 <br/>
