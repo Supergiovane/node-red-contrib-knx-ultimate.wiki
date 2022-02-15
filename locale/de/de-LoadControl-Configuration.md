@@ -28,7 +28,7 @@ Der Node schaltet ein Gerät (oder mehrere) zu einem definierten Zeitpunkt aus, 
 
 - **Ausschaltverzögerung:(s)**
 
-> This value (expressed in seconds) indicates how often the node will evaluate consumption and switch off each device.
+> Hier wird der Zyklus (s) eingetragen, wie oft der Verbrauch der Anlage überprüft wird, und ggf. unten aufgeführte Geräte ausschaltet werden.
 
 
 - **Einschaltverzögerung:(s)**
