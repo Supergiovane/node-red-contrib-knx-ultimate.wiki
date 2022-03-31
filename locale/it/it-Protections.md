@@ -49,34 +49,5 @@ Ad esempio, se colleghi il pin **output** di un nodo con indirizzo di gruppo 0/1
 </details>
 
 <br/>
-
-
-# ELIMINARE DEFINITIVAMENTE LA CIRCULAR PROTECTION
-
-In alcuni casi, può essere utile disabilitare la protezione circolare. Utilizza questo nodo, mettendolo davanti al nodo che da il problema di riferimento circolare.
-
-**Copia il codice ed incollalo in node-red**
-
-<details><summary>Visualizza il codice</summary>
-
-> Utilizza questo nodo, mettendolo davanti al nodo che da il problema di riferimento circolare.
-
-<code>
-[
-    {
-        "id": "83826587.ff1df8",
-        "type": "function",
-        "z": "319be1e4.ed5746",
-        "name": "Wipe origin",
-        "func": "return {payload:msg.payload};",
-        "outputs": 1,
-        "noerr": 0,
-        "x": 570,
-        "y": 180,
-        "wires": [
-            []
-        ]
-    }
-]
-</code>
-</details>
+<br/>
+<br/>
