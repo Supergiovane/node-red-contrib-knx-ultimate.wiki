@@ -311,13 +311,13 @@ return msg;
 
 **LEGGERE LO STATO DI TUTTI I DISPOSITIVI KNX <u>CON</u> IL FILE ETS IMPORTATO** <br/>
 Non è possibile inviare una richiesta di lettura a tutti i gruppi se non si importa il file ETS, poiché il nodo non può sapere a quali dispositivi inviare la richiesta di lettura.
-<pre>
+```javascript
 // Esempio di una funzione che invia un messaggio di stato di lettura a KNX-Ultimate
 // Invia una richiesta di lettura al bus KNX. Ti aspetterai una "risposta" dal bus. È necessario selezionare l'opzione **Reagisci all'evento GroupValue response**.
 // Il nodo reagirà al telegramma di risposta KNX proveniente dal BUS.
 msg.readstatus = true; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
 return msg;
-</pre>
+```
 
 
 ## VEDI ANCHE
