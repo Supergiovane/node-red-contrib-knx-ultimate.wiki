@@ -100,7 +100,7 @@ Secure IP Router/Interfaces non funzionano se impostate su "sicure". Funzionano,
 
 La protezione da Flood Protection evita che l'interfaccia utente node-red smetta di rispondere, a causa di una quantità troppo elevata di messaggi inviati al pin di input del nodo, in un intervallo di tempo specificato di 1 secondo.<br/>
 Il numero massimo di msg che è possibile inviare a un nodo è 120 al secondo. <br/>
-[Vedi qui](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it--Protections)
+[Vedi qui](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Protections)
 
 - Correggi il tuo flow. Invia meno messaggi al nodo o usa un nodo **delay**.
 - Utilizza il filtro RBE per eliminare i messaggi con un payload uguale al payload corrente.
@@ -127,7 +127,7 @@ Vedrai che TUTTI i dispositivi, i software di controllo, i sistemi di visualizza
 
 La protezione ai riferimenti circolari evita che l'interfaccia utente node-red non risponda e che l'installazione di KNX venga inondata di telegrammi, disabilitando due nodi aventi lo stesso indirizzo di gruppo, che sono uniti insieme.<br/>
 Ad esempio, se si collega il pin **output** di un nodo con indirizzo di gruppo 0/1/1, al ping **input** di un altro nodo con lo stesso indirizzo di gruppo 0/1/1, la protezione verrà attivata. <br/>
-[Vedi qui](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it--Protections)
+[Vedi qui](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Protections)
 
 - Rivedi il tuo flow. Scollega i due nodi identici.
 - Utilizza il filtro RBE per scartare i messaggi con un payload uguale al payload corrente.

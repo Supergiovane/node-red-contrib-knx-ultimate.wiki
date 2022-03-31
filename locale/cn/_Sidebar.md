@@ -8,7 +8,7 @@
 * **DEVICE NODE**
   * [网关配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-1.-Gateway-configuration)
   * [设备节点配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-2.-Node-Configuration)
-  * [设备节点数据保护](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn--Protections)
+  * [设备节点数据保护](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-Protections)
   * *案例*
     * [案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn--SamplesHome)
 * **场景节点**

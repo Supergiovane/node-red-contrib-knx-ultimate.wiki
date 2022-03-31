@@ -40,7 +40,7 @@ Puoi selezionare cosa vedere nello stato (la riga sotto il nodo). Ad esempio, è
 </details>
 <details> <summary>Autoprotezione </summary>
 
-Il Nodo ti protegge da te stesso. [Vedi qui](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it--Protections)
+Il Nodo ti protegge da te stesso. [Vedi qui](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Protections)
 
 </details>
 <details> <summary>Filtro RBE input / output incorporato </summary>

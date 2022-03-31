@@ -8,7 +8,7 @@
 * **NODO DEVICE**
   * [Configurazione Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration)
   * [Configuraazione Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-2.-Node-Configuration)
-  * [Protezioni del nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it--Protections)
+  * [Protezioni del nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Protections)
   * *ESEMPI*
     * [Esempi](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 * **CONTROLLER SCENE**

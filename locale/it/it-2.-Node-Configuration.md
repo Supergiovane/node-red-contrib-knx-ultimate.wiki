@@ -324,7 +324,7 @@ return msg;
 
 ## VEDI ANCHE
 * [CONFIG Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration)
-* [Protezioni del nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it--Protections)
+* [Protezioni del nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Protections)
 * *ESEMPI*
   * [Esempi](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
@@ -344,7 +344,7 @@ return msg;
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greenring.png"></img></td>
-            <td>Protezione riferimento circolare. <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it--Protections" target="_blank">Vedi qui.</a></td>
+            <td>Protezione riferimento circolare. <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Protections" target="_blank">Vedi qui.</a></td>
         </tr>
         <tr>
         <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/bluedot.png"></img></td>
@@ -368,7 +368,7 @@ return msg;
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/redring.png"></img></td>
-            <td>Nodo disabilitato per riferimento circolare. <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it--Protections" target="_blank">Vedi qui.</a></td>
+            <td>Nodo disabilitato per riferimento circolare. <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Protections" target="_blank">Vedi qui.</a></td>
         </tr>
     </table>
 </p>
