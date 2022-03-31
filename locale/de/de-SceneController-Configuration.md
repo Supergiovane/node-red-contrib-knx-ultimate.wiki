@@ -51,7 +51,7 @@ You need to add devices to the scene, like a standard real scene controller knx 
 
 # MESSAGE OUTPUT FROM THE SCENE CONTROLLER NODE
 
-<pre>
+```javascript
 msg = {
     topic: "Scene Controller" <i>(Contains the node's topic, for example "MyTopic").</i>
     recallscene: true <i>(<b>true</b> if a scene has been recalled, otherwise <b>false</b>).</i> 
@@ -59,7 +59,7 @@ msg = {
     savevalue: <i>(<b>true</b> if a group address value belonging to an actuator in the scene, has been manually saved by a msg input, otherwise <b>false</b>).</i>
     disabled: <i>(<b>true</b> if the scene controller has been disabled via input message msg.disabled = true, otherwise <b>false</b>).</i>  
 }
-</pre>
+```
 <br/>
 
 ---
@@ -70,18 +70,18 @@ The Scene Controller node reacts primarly to KNX telegrams and rely to that to r
 You can, however, recall and save scenes by sending a msg to the node.
 
 **RECALL A SCENE** <br/>
-<pre>
+```javascript
 // Example of a function that recall the scene
 msg.recallscene = true; 
 return msg;
-</pre>
+```
 
 **SAVE A SCENE** <br/>
-<pre>
+```javascript
 // Example of a function that saves the scene
 msg.savescene = true; 
 return msg;
-</pre>
+```
 
 **SAVE CURRENT VALUE OF A GROUP ADDRESS** <br/>
 ***The scene node already saves the updated values of all actuators belonging to the scene.***
@@ -92,21 +92,21 @@ However, you can work around this by manually updating the command group address
 Think this: if you have a blind actuator, having a group address for move, a group address for step, a group address for absolute height etc... the only group address knowing the exact position of the blind, is the **absolute height value status** group address. <br/>
 With this status group address, you can update the command group addresses of the blind actuators belonging to the scene. Please see the sample in the wiki.
 
-<pre>
+```javascript
 // Example of a function that saves the status of a blind actuator belonging to the scene.
 msg.savevalue = true; 
 msg.topic = "0/1/1";
 msg.payload = 70;
 return msg;
-</pre>
+```
 
 **DISABLE SCENE CONTROLLER** <br/>
 You can disable the scene controller (it disables the reception of telegram from KNX BUS but the node still accept the input msg from the flow instead). Sometime is advisable to disable the recall and save of a scene, for example, when it's night and you call, from a KNX Pushbutton, a "TV Scene" that raises or lowers a blind, the scene won't be recalled or saved. Instead, you can enable another scene, just for night, for example to dim a series of lights.
-<pre>
+```javascript
 // Example of disabling the scene controller. The commands coming from KNX BUS will be disabled. The node still accept the input msg from the flow instead!
 msg.disabled = true; // Otherwise "msg.disabled = false" to re-enable the node.
 return msg;
-</pre>
+```
 
 
 

@@ -228,48 +228,48 @@ It's possible to programmatically change the KNX-Ultimate node configuration, by
 You can more samples [here](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 **TURN ON A LAMP** <br/>
-<pre>
+```javascript
 // Example of a function that sends a message to the KNX-Ultimate
 msg.payload = true; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
-</pre>
+```
 
 **ABSOLUTE DIM A LAMP** <br/>
-<pre>
+```javascript
 // Example of a function that sends a message to the KNX-Ultimate
 msg.payload = 30; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
-</pre>
+```
 
 **SEND TEXT TO A DISPLAY** <br/>
-<pre>
+```javascript
 // Example of a function that sends a message to the KNX-Ultimate
 msg.payload = "Output Tem. 35°C"; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
-</pre>
+```
 
 **READ THE STATUS OF THE WASHING MACHINE** <br/>
-<pre>
+```javascript
 // Example of a function that sends a read status message to the KNX-Ultimate
 // Issues a read request to the KNX bus. You'll expect a 'response' from the bus. You need to select the **React to event GroupValue response** option.
 // The node will react to the KNX Response telegram coming from the BUS.
 msg.readstatus = true; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
-</pre>
+```
 
 **UPDATE THE NODE VALUE WITHOUT SENDING IT TO THE BUS** <br/>
-<pre>
+```javascript
 msg.event = "Update_NoWrite";
 msg.payload = true;
 return msg;
-</pre>
+```
 
 **SEND RAW VALUE TO THE BUS** <br/>
 
 To send a RAW buffer value to the KNX bus, use the ***writeraw*** and ***bitlenght*** properties of the msg input.<br/>
 In this case, the *Datapoint* you set in the property window will be ignored.<br/>
 Slap a function node in front of knx-ultimate and paste his code:
-<pre>
+```javascript
 //  If you encode the values by yourself, you can write raw buffers with writeraw.
 // The bitlenght is necessary for datapoint types where the bitlenght does not equal the buffers bytelenght * 8. This is the case for dpt 1 (bitlength 1), 2 (bitlenght 2) and 3 (bitlenght 4).
 // Write raw buffer to a groupaddress with dpt 1 (e.g light on = value true = Buffer<01>) with a bitlength of 1
@@ -282,7 +282,7 @@ return msg;
 // msg.writeraw = Buffer.from('0730', 'hex');
 // msg.bitlenght = 1;
 // return msg;
-</pre>
+```
 
 ## CONTROLLING KNX DEVICES WITH THE NODE SET TO "Universal mode (listen to all Group Addresses)"
 Here you have 2 options: import ETS cvs file or not. <br/>
@@ -290,33 +290,33 @@ Importing your ETS file is the <b>aboslute suggested method</b>. If you import y
 If you do not import the ETS csv, you need to pass the datapoint type to the node as well.<br/>
 
 **TURN OFF A LAMP <u>WITH</u> ETS FILE IMPORTED** <br/>
-<pre>
+```javascript
 // Example of a function that sends a message to the KNX-Ultimate
 msg.event = "GroupValue_Write";
 msg.destination = "0/0/1"; // Set the destination 
 msg.payload = false; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
-</pre>
+```
 
 **TURN OFF A LAMP <u>WITHOUT</u> ETS FILE IMPORTED** <br/>
-<pre>
+```javascript
 // Example of a function that sends a message to the KNX-Ultimate
 msg.event = "GroupValue_Write";
 msg.destination = "0/0/1"; // Set the destination 
 msg.dpt = "1.001"; 
 msg.payload = false; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
-</pre>
+```
 
 **READ THE STATUS OF ALL KNX DEVICES <u>WITH</u> ETS FILE IMPORTED** <br/>
 You cannot issue a read request to all groups if you doesn't import your ETS file, because the node cannot know to wich devices to send the read request.
-<pre>
+```javascript
 // Example of a function that sends a read status message to the KNX-Ultimate
 // Issues a read request to the KNX bus. You'll expect a 'response' from the bus. You need to select the **React to event GroupValue response** option.
 // The node will react to the KNX Response telegram coming from the BUS.
 msg.readstatus = true; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
-</pre>
+```
 
 ## SIEHE AUCH
 * [Gateway Config](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-1.-Gateway-configuration)

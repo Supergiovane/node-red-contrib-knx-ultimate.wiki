@@ -60,7 +60,7 @@ PIN2: The node emits a unique message containing all alerted devices.<br/>
 PIN3: The node emits a message containing only the last alerted device.<br/>
 
 **PIN1**
-<pre>
+```javascript
 msg = {
     "topic":"0/1/12",
     "count":3, // TOTAL number of alerted devices
@@ -68,10 +68,10 @@ msg = {
     "longdevicename":"Bedroom main window",
     "payload":true
 }
-</pre>
+```
 
 **PIN2**
-<pre>
+```javascript
 msg = {
     "topic":"door, 0/0/11, 0/1/2, 0/0/9",
     "devicename":"Main Door, Applique soggiorno, Applique taverna, Luce studio",
@@ -79,10 +79,10 @@ msg = {
     "count":4,
     "payload":true
     }
-</pre>
+```
 
 **PIN3**
-<pre>
+```javascript
 msg = {
     "topic":"0/1/12",
     "count":3, // TOTAL number of alerted devices
@@ -90,12 +90,12 @@ msg = {
     "longdevicename":"Bedroom main window",
     "payload":true
 }
-</pre>
+```
 
 Outgoing message when all devices are at rest
 
 **PIN1, PIN2, PIN3**
-<pre>
+```javascript
 msg = {
     "topic":"",
     "count":0,
@@ -103,7 +103,7 @@ msg = {
     "longdevicename":"",
     "payload":false
 }
-</pre>
+```
 
 <br/>
 <br/>
@@ -124,12 +124,12 @@ The sending cycle of all alerted devices begins. The cycle ends with the last al
 
 To update the true/false value of a custom device, you can send this inbound message
 
-<pre>
+```javascript
 msg = {
     "topic":"door",
     "payload":true // Or false to reset the alert for this device
 }
-</pre>
+```
 
 <br/>
 

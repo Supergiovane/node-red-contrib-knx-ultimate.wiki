@@ -230,36 +230,36 @@ msg = {
 [这里有更多得案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 **开灯** <br/>
-<pre>
+```javascript
 msg.payload = true; 
 return msg;
-</pre>
+```
 
 **绝对调光** <br/>
-<pre>
+```javascript
 msg.payload = 30; 
 return msg;
-</pre>
+```
 
 **发送文本消息到显示界面** <br/>
-<pre>
+```javascript
 msg.payload = "Output Tem. 35°C"; 
 return msg;
-</pre>
+```
 
 **读取状态** <br/>
-<pre>
+```javascript
 // 你需要勾选 **反馈响应事件** 的选项，这样才会从总线上收到响应的消息.
 msg.readstatus = true;
 return msg;
-</pre>
+```
 
 **向总线发送原始值（RAW DATA）** <br/>
 
 如果要发送原始数据到总线上, 在发送的消息内需要使用 ***writeraw*** 和 ***bitlenght*** 属性。<br/>
 在这个案例中, 在属性窗口中设置的 *数据类型* 将被忽略<br/>
 在knx-ultimate前面放置一个函数节点，粘贴下面的代码:
-<pre>
+```javascript
 // 对于 bitlenght 不等于缓冲区 bytelenght * 8 的数据点类型，bitlenght 是必需的。 dpt 1（bitlength 1）、2（bitlenght 2）和 3（bitlenght 4）。
 // 将原始缓冲区写入位长为 1 的 dpt 为 1 的组地址（例如开灯 = true = Buffer<01>）
 msg.event = "GroupValue_Write";
@@ -273,39 +273,39 @@ msg.event = "GroupValue_Write";
 // msg.writeraw = Buffer.from('0730', 'hex');
 // msg.bitlenght = 1;
 // return msg;
-</pre>
+```
 
 **只更新节点的数据不发送到总线上** <br/>
-<pre>
+```javascript
 msg.event = "Update_NoWrite";
 msg.payload = true;
 return msg;
-</pre>
+```
 
 ## 将节点设置为“通用模式”控制 KNX 设备（监听所有组地址）
 有两种案例，一种是导入ETS CSV文件的，另一种是没有导入. <br/>
 
 **在导入ETS CSV文件关灯的案例** <br/>
-<pre>
+```javascript
 msg.destination = "0/0/1"; 
 msg.payload = false; 
 return msg;
-</pre>
+```
 
 **在没导入ETS CSV文件关灯的案例** <br/>
-<pre>
+```javascript
 msg.destination = "0/0/1"; 
 msg.dpt = "1.001"; 
 msg.payload = false; 
 return msg;
-</pre>
+```
 
 **在导入ETS CSV文件读取所有设备节点的案例** <br/>
 如果不导入 ETS CSV文件，则无法向所有组发出读取请求，因为节点无法知道要向哪个设备发送读取请求。
-<pre>
+```javascript
 msg.readstatus = true; 
 return msg;
-</pre>
+```
 
 
 ## 其他文章

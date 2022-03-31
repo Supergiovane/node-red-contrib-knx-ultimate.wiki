@@ -60,7 +60,7 @@
 输出3: 该节点发出一条仅包含最后一个警报设备的消息。<br/>
 
 **输出1**
-<pre>
+```javascript
 msg = {
     "topic":"0/1/12",
     "count":3, // 总共报警的设备
@@ -68,10 +68,10 @@ msg = {
     "longdevicename":"Bedroom main window",
     "payload":true
 }
-</pre>
+```
 
 **输出2**
-<pre>
+```javascript
 msg = {
     "topic":"door, 0/0/11, 0/1/2, 0/0/9",
     "devicename":"Main Door, Applique soggiorno, Applique taverna, Luce studio",
@@ -79,10 +79,10 @@ msg = {
     "count":4,
     "payload":true
     }
-</pre>
+```
 
 **输出3**
-<pre>
+```javascript
 msg = {
     "topic":"0/1/12",
     "count":3, // 总共报警的设备
@@ -90,12 +90,12 @@ msg = {
     "longdevicename":"Bedroom main window",
     "payload":true
 }
-</pre>
+```
 
 所有设备都处于未报警状态时的传出消息
 
 **输出1, 输出2, 输出3**
-<pre>
+```javascript
 msg = {
     "topic":"",
     "count":0,
@@ -103,7 +103,7 @@ msg = {
     "longdevicename":"",
     "payload":false
 }
-</pre>
+```
 
 <br/>
 <br/>
@@ -124,12 +124,12 @@ msg = {
 
 要更新自定义设备的 true/false 值，您可以发送此入站消息
 
-<pre>
+```javascript
 msg = {
     "topic":"door",
     "payload":true // false是重置报警设备
 }
-</pre>
+```
 
 <br/>
 

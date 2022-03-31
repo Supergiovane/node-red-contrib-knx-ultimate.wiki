@@ -48,7 +48,7 @@ You need to add devices to the scene, like a standard real scene controller knx 
 
 ## 来自场景节点的消息
 
-<pre>
+```javascript
 msg = {
     topic: "Scene Controller" <i>(Contains the node's topic, for example "MyTopic").</i>
     recallscene: <i>(<b>true</b> if a scene has been recalled, otherwise <b>false</b>).</i> 
@@ -56,7 +56,7 @@ msg = {
     savevalue: <i>(<b>true</b> if a group address value belonging to an actuator in the scene, has been manually saved by a msg input, otherwise <b>false</b>).</i> 
     disabled: <i>(<b>true</b> if the scene controller has been disabled via input message msg.disabled = true, otherwise <b>false</b>).</i> 
 }
-</pre>
+```
 <br/>
 
 ---
@@ -68,16 +68,16 @@ msg = {
 也可以通过向节点发送消息来调用和保存场景。 可以禁用场景节点以禁止来自 KNX 总线的命令。
 
 **调用场景** <br/>
-<pre>
+```javascript
 msg.recallscene = true; 
 return msg;
-</pre>
+```
 
 **保存场景** <br/>
-<pre>
+```javascript
 msg.savescene = true; 
 return msg;
-</pre>
+```
 
 **保存群组地址的当前值** <br/>
 ***场景节点已经保存了属于场景的所有执行器的更新值。***
@@ -87,21 +87,21 @@ return msg;
 想一想：如果你有一个百叶窗模块，有一个用于移动的组地址，一个用于步进的组地址，一个用于绝对高度的组地址等......唯一知道百叶窗确切位置的组地址是**绝对高度值状态**的组地址。 <br/>
 使用此状态组地址，您可以更新属于场景的百叶窗模块的控制组地址。 请参阅 wiki 中的示例。
 
-<pre>
+```javascript
 // 保存属于场景的百叶窗执行器状态的函数示例。
 msg.savevalue = true; 
 msg.topic = "0/1/1";
 msg.payload = 70;
 return msg;
-</pre>
+```
 
 **禁用场景节点** <br/>
 您可以禁用场景节点（它禁用从 KNX BUS 自动接收电报，但节点仍然接受来自流的输入 msg）。 有时会建议禁用场景的调用和保存，例如，当晚上并且您从 KNX 按钮调用可升高或降低百叶窗的“电视场景”时，将不会调用或保存该场景。
-<pre>
+```javascript
 // 禁用场景节点的示例。 来自 KNX 总线的命令将被禁用。 节点仍然接受来自流的输入 msg！
 msg.disabled = true; // Otherwise "msg.disabled = false" to re-enable the node.
 return msg;
-</pre>
+```
 
 ## 查看更多
 * *案例*

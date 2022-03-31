@@ -59,7 +59,7 @@ Here you can add devices to turn off in case of overload. <br/>
 
 ## OUTPUT MSG
 
-<pre>
+```javascript
 msg = {
   "topic": "Home Total Consumption", // Node Name
   "operation": "Increase Shedding" or "Decrease Shedding" or operation reflecting the input message (disable, enable, reset), // Operation
@@ -69,7 +69,7 @@ msg = {
   "wattLimit": 3000, // Limit you set in the config window
   "payload": 1, // Current shedding stage
 }
-</pre>
+```
 
 <br/>
 <br/>

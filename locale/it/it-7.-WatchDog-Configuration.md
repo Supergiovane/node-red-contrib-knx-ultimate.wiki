@@ -136,18 +136,18 @@ Il nodo WatchDog accetta msg di input ed emette msg di output. Di seguito, una s
 Per avviare ed arrestare il watchdog, devi utilizzare:<br/>
 
 **AVVIO WATCHDOG** <br/>
-<pre>
+```javascript
 // Avvio del WatchDog
 msg.start = true;
 return msg;
-</pre>
+```
 
 **ARRESTO WATCHDOG** <br/>
-<pre>
+```javascript
 // Arresto del WatchDog
 msg.start = false;
 return msg;
-</pre>
+```
 
 
 ## MODIFICA IMPOSTAZIONI ROUTER/INTERFACCIA KNX/IP

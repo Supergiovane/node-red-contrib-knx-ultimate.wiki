@@ -229,40 +229,40 @@ E' possibile cambiare al configurazione di KNX-Ultimate inviando un messaggio ms
 # HOW-TO VELOCI
 
 **ACCENDERE UNA LAMPADA** <br/>
-<pre>
+```javascript
 // Esempio di funzione che invia un messaggio sul bus KNX
 msg.payload = true; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
 return msg;
-</pre>
+```
 
 **DIMMERARE UNA LAMPADA** <br/>
-<pre>
+```javascript
 // Esempio di funzione che invia un messaggio sul bus KNX
 msg.payload = 30; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
 return msg;
-</pre>
+```
 
 **INVIARE DEL TESTO AD UN DISPLAY** <br/>
-<pre>
+```javascript
 // Esempio di funzione che invia un messaggio sul bus KNX
 msg.payload = "Temp. esterna 35°C"; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
 return msg;
-</pre>
+```
 
 **LETTURA DELLO STATO DELLA LAVATRICE** <br/>
-<pre>
+```javascript
 // Esempio di richiesta stato ad un dispositivo KNX
 // Invio di una richiesta "read" al bus. Il nodo si aspetta di ricevere una "risposta" dal device KNX. Devi selezionare quindi **Reagisci agli eventi GroupValue response** nelle opzioni del nodo.
 // In questo modo il nodo reagirà alle risposte inviate dal dispositivo che stai interrogando.
 msg.readstatus = true; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
 return msg;
-</pre>
+```
 
 **SCRIVERE UN BUFFER RAW DIRETTAMENTE SUL BUS** <br/>
 Per scrivere un bufer RAW direttamente sul bus, usa le proprietà ***writeraw*** and ***bitlenght*** del msg di ingresso.<br/>
 In questo caso, il *Datapoint* che hai selezionato nella finestra di configurazione di knx-ultimate, viene ignorato.<br/>
 Incolla il codice qui sotto in un nodo funzione e collegalo a knx-ultimate.
-<pre>
+```javascript
 //  If you encode the values by yourself, you can write raw buffers with writeraw.
 // The bitlenght is necessary for datapoint types where the bitlenght does not equal the buffers bytelenght * 8. This is the case for dpt 1 (bitlength 1), 2 (bitlenght 2) and 3 (bitlenght 4).
 // Write raw buffer to a groupaddress with dpt 1 (e.g light on = value true = Buffer<01>) with a bitlength of 1
@@ -275,14 +275,14 @@ return msg;
 // msg.writeraw = Buffer.from('0730', 'hex');
 // msg.bitlenght = 1;
 // return msg;
-</pre>
+```
 
 **AGGIORNARE IL VALORE DEL NODO SENZA SCRIVERE SUL BUS** <br/>
-<pre>
+```javascript
 msg.event = "Update_NoWrite";
 msg.payload = true;
 return msg;
-</pre>
+```
 
 ## CONTROLLARE UN DISPOSITIVO KNX CON IL NODO IMPOSTATO IN "MODALITA' UNIVERSALE"
 
@@ -291,23 +291,23 @@ L'importazione del tuo file ETS è il <b> metodo suggerito aboslute </b>. Se imp
 Se non importi il file ETS, è necessario passare anche il datapoint. <br/>
 
 **SPEGNERE UNA LAMPADA <u>CON</u> IL FILE ETS IMPORTATO** <br/>
-<pre>
+```javascript
 // Esempio di funzione che invia un messaggio sul bus KNX
 msg.event = "GroupValue_Write";
 msg.destination = "0/0/1"; // Imposta l'indirizzo di destinazione 
 msg.payload = false; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
 return msg;
-</pre>
+```
 
 **SPEGNERE UNA LAMPADA <u>SENZA</u> IL FILE ETS IMPORTATO** <br/>
-<pre>
+```javascript
 // Esempio di funzione che invia un messaggio sul bus KNX
 msg.event = "GroupValue_Write";
 msg.destination = "0/0/1"; // Imposta l'indirizzo di destinazione 
 msg.dpt = "1.001"; // Occorre quindi anche impostare il Datapoint, perchè non hai importato il file ETS.
 msg.payload = false; // invio di un messaggio di "scrittura" o "risposta" (in base all'opzione selezionata nella configurazione, in Tipo di Output) al bus KNX
 return msg;
-</pre>
+```
 
 **LEGGERE LO STATO DI TUTTI I DISPOSITIVI KNX <u>CON</u> IL FILE ETS IMPORTATO** <br/>
 Non è possibile inviare una richiesta di lettura a tutti i gruppi se non si importa il file ETS, poiché il nodo non può sapere a quali dispositivi inviare la richiesta di lettura.

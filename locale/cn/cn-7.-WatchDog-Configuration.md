@@ -139,16 +139,16 @@ msg = {
 要启动和停止看门狗，您可以将其作为消息传递给节点<br/>
 
 **启用开门狗节点** <br/>
-<pre>
+```javascript
 msg.start = true;
 return msg;
-</pre>
+```
 
 **停止开门勾结点** <br/>
-<pre>
+```javascript
 msg.start = false;
 return msg;
-</pre>
+```
 
 
 ## 即时更改 KNX/IP 路由器/接口设置
