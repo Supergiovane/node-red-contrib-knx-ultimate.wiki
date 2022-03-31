@@ -76,19 +76,19 @@ msg = {
 
 ## INPUT MSG
 
-<code>msg.readstatus = true</code>
+```javascriptmsg.readstatus = true```
 
 Forces the reading of the values from the KNX BUS of each device in the list. ***The node already does everything by itself***, but if necessary, it is possible to use this command to force a re-reading of the current values (Watt).
 
-<code>msg.enable = true</code>
+```javascriptmsg.enable = true```
 
 Enables the node.
 
-<code>msg.disable = true</code>
+```javascriptmsg.disable = true```
 
 Disables the node.
 
-<code>msg.reset = true</code>
+```javascriptmsg.reset = true```
 
 Reset node states and turn all devices back on.
 

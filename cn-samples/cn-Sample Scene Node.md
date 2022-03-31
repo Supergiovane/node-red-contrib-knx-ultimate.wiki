@@ -17,7 +17,7 @@
 
 > 根据你的需求自行调整
 
-<code>
+```javascript
 [
     {
         "id": "ed211117.1dfac",
@@ -223,7 +223,7 @@
         "keyringFileXML": ""
     }
 ]
-</code>
+```
 </details>
 
 
@@ -246,7 +246,7 @@
 
 > 根据需求自行调整
 
-<code>
+```javascript
 [
     {
         "id": "ed211117.1dfac",
@@ -441,5 +441,5 @@
         "loglevel": "error"
     }
 ]
-</code>
+```
 </details>

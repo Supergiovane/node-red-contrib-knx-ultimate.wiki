@@ -77,20 +77,20 @@ msg = {
 
 ## INPUT MSG
 
-<code>msg.readstatus = true</code>
+```javascriptmsg.readstatus = true```
 
 Erzwingt das Lesen der Werte von jedem Gerät aus der obigen Liste vom KNX-BUS.
 Der Node macht das selbständig, aber bei Bedarf kann mit "Readstatus" ein erneutes Lesen der aktuellen Werte (W) erzwungen werden.
 
-<code>msg.enable = true</code>
+```javascriptmsg.enable = true```
 
 Aktiviert den Node.
 
-<code>msg.disable = true</code>
+```javascriptmsg.disable = true```
 
 Deaktiviert den Node.
 
-<code>msg.reset = true</code>
+```javascriptmsg.reset = true```
 
 Rücksetzen und alle Verbraucher / Geräte wieder einschalten.
 

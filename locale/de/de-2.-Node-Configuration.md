@@ -12,11 +12,11 @@
 
 * **Gruppenadresse**
 
-  > Group Address. Example 0/0/1, KNX Group address to read/write to. It can be overridden by passing an input msg with * <code>msg.destination</code>.
+  > Group Address. Example 0/0/1, KNX Group address to read/write to. It can be overridden by passing an input msg with * ```javascriptmsg.destination```.
 
 * **Datenpunkt**
 
-  > KNX datapoint type (DPT). It can be overridden by * <code>msg.dpt</code>.</dd>
+  > KNX datapoint type (DPT). It can be overridden by * ```javascriptmsg.dpt```.</dd>
 
 * **Universalmodus (alle Gruppenadressen lesen)**
 
@@ -36,18 +36,18 @@
 
 * **Passthrough eingang msg**
 
-  > * <code>No</code>: the input message will not be passed to the.<br/>
-  > * <code>Yes</code>: the input message will be merged with the output message.<br/>
-  > * <code>Yes, but put the input msg into msg.inputmessage property of the output message</code>: the input message will be merged with the output message, but into a separate msg.inputmessage property. This is useful if the input message has property names in conflict with the knx-ultimte output message properties.
+  > * ```javascriptNo```: the input message will not be passed to the.<br/>
+  > * ```javascriptYes```: the input message will be merged with the output message.<br/>
+  > * ```javascriptYes, but put the input msg into msg.inputmessage property of the output message```: the input message will be merged with the output message, but into a separate msg.inputmessage property. This is useful if the input message has property names in conflict with the knx-ultimte output message properties.
 
 ### AUSGANG (sendet ein Telegramm an den KNX-Bus)
 
 * **Ausgabetyp**
 
-  > * <code>Schreiben</code>:<br/> the node will send the payload to the KNX bus as a 'write' message (standard). <br/>
-  > * <code>Antworten</code>:<br/> the node will send the payload to the KNX bus as a 'response' message (in case you wish to create your own 'response', in response to a read request).<br/>
-  > * <code>Lesen</code>:<br/> Der Knot sendet eine Leseanforderung an den KNX-Bus (Sie erwarten dann ein Telegramm vom Typ "Antwort" vom abgefragten Gerät). Sie können alles als Payload übergeben. Es spielt keine Rolle, wir kümmern uns nicht um Payload.<br/>
-  > * <code>Keine Zusendung. Nur Update (aktualisiert den Wert ohne ein Telegram auf den KNX Bus zu senden)</code>:<br/> es wird nichts an den KNX BUS gesendet. Nur den Payload aller Knoten, die zur gleichen Gruppenadresse gehören, werden aktualisiert. Dies ist bei virtuellen Geräten hilfreich. Bitte beachten Sie dazu die Beispiele im Wiki.<br/>
+  > * ```javascriptSchreiben```:<br/> the node will send the payload to the KNX bus as a 'write' message (standard). <br/>
+  > * ```javascriptAntworten```:<br/> the node will send the payload to the KNX bus as a 'response' message (in case you wish to create your own 'response', in response to a read request).<br/>
+  > * ```javascriptLesen```:<br/> Der Knot sendet eine Leseanforderung an den KNX-Bus (Sie erwarten dann ein Telegramm vom Typ "Antwort" vom abgefragten Gerät). Sie können alles als Payload übergeben. Es spielt keine Rolle, wir kümmern uns nicht um Payload.<br/>
+  > * ```javascriptKeine Zusendung. Nur Update (aktualisiert den Wert ohne ein Telegram auf den KNX Bus zu senden)```:<br/> es wird nichts an den KNX BUS gesendet. Nur den Payload aller Knoten, die zur gleichen Gruppenadresse gehören, werden aktualisiert. Dies ist bei virtuellen Geräten hilfreich. Bitte beachten Sie dazu die Beispiele im Wiki.<br/>
   
 
 * **Payload nur bei Änderung an den KNX-BUS senden (RBE-Filter)**
@@ -75,8 +75,8 @@
 
 * **Auf das Lesen von Gruppenadressen reagieren**
 
-  > When checked, received read requests will be notified, this can be used to create your own response with a <i>Output Type</i> set to 'Response'. Messages for received **read** requests have a * <code>msg.payload</code> and
-  > * <code>msg.knx.rawValue</code> with value * <code>null</code>.
+  > When checked, received read requests will be notified, this can be used to create your own response with a <i>Output Type</i> set to 'Response'. Messages for received **read** requests have a * ```javascriptmsg.payload``` and
+  > * ```javascriptmsg.knx.rawValue``` with value * ```javascriptnull```.
 
 * **Node Werte automatisch als Antwort auf den KNX-Bus senden**
   > Only enabled if "Universalmodus (alle Gruppenadressen lesen)" is not selected, it works in conjunction with **Auf das Lesen von Gruppenadressen reagieren** . When checked, whenever the node receives a read request from bus, it sends a response to the KNX Bus with the stored payload value. If the value is unknown/not initialized, it sends a default value you've selected in the text box.

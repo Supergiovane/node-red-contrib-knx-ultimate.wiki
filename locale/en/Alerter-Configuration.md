@@ -110,11 +110,11 @@ msg = {
 
 ## MESSAGE INTO THE NODE
 
-<code>msg.readstatus = true</code>
+```javascriptmsg.readstatus = true```
 
 Read the value of each device belonging to the list.
 
-<code>msg.start = true</code>
+```javascriptmsg.start = true```
 
 The sending cycle of all alerted devices begins. The cycle ends with the last alerted device. To repeat the cycle, send this inbound message again.
 

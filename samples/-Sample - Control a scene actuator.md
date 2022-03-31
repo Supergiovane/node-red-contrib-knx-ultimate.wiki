@@ -12,7 +12,7 @@ The node is able to control a scene actuator already present and configured in y
 
 > Adjust the nodes according to your setup
 
-<code>
+```javascript
 [
     {
         "id": "35d7d4f5.61a1e4",
@@ -130,7 +130,7 @@ The node is able to control a scene actuator already present and configured in y
         "localEchoInTunneling": true
     }
 ]
-</code>
+```
 </details>
 
 <br/>

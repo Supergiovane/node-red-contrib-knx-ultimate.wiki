@@ -110,11 +110,11 @@ msg = {
 
 ## 向节点发送消息
 
-<code>msg.readstatus = true</code>
+```javascriptmsg.readstatus = true```
 
 读取属于列表的每个设备的值。
 
-<code>msg.start = true</code>
+```javascriptmsg.start = true```
 
 所有收到警报的设备的发送周期开始。 循环以最后一个发出警报的设备结束。 要重复循环，请再次发送此入站消息。
 

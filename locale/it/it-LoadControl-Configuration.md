@@ -76,19 +76,19 @@ msg = {
 
 ## MESSAGGIO IN INGRESSO AL NODO
 
-<code>msg.readstatus = true</code>
+```javascriptmsg.readstatus = true```
 
 Forza la lettura dei valori dal BUS KNX, di ogni device nella lista. ***Il nodo fa già tutto da solo***, ma nel caso occorresse, è possibile usare questo comando per forzare una rilettura dei valori di corrente (Watt).
 
-<code>msg.enable = true</code>
+```javascriptmsg.enable = true```
 
 Abilita il nodo.
 
-<code>msg.disable = true</code>
+```javascriptmsg.disable = true```
 
 Disabilita il nodo.
 
-<code>msg.reset = true</code>
+```javascriptmsg.reset = true```
 
 Resetta gli stati del nodo e riaccende tutti i dispositivi.
 

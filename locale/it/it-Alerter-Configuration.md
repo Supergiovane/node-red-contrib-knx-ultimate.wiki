@@ -113,11 +113,11 @@ msg = {
 
 ## MESSAGGIO IN INGRESSO AL NODO
 
-<code>msg.readstatus = true</code>
+```javascriptmsg.readstatus = true```
 
 Legge il valore di ogni device nella lista.
 
-<code>msg.start = true</code>
+```javascriptmsg.start = true```
 
 Inizia il ciclo di invio di tutti i dispositivi allertati. Il ciclo termina con l'ultimo dispositivo allertato. Per riperter il ciclo, inviare nuovamente questo messaggio in ingresso.
 

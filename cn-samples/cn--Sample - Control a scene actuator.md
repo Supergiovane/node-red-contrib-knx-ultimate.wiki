@@ -14,7 +14,7 @@
 
 > 自行调整配置内容
 
-<code>
+```javascript
 [
     {
         "id": "35d7d4f5.61a1e4",
@@ -132,7 +132,7 @@
         "localEchoInTunneling": true
     }
 ]
-</code>
+```
 </details>
 
 <br/>

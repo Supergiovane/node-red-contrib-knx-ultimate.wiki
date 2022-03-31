@@ -111,11 +111,11 @@ msg = {
 
 ## MSG IN DEN NODE
 
-<code>msg.readstatus = true</code>
+```javascriptmsg.readstatus = true```
 
 Alle Geräte der Liste werden gelesen und der Wert wird aktualisiert.
 
-<code>msg.start = true</code>
+```javascriptmsg.start = true```
 
 Der Sendezyklus aller alarmierten Geräte beginnt. Der Zyklus endet mit dem zuletzt alarmierten Gerät. Senden Sie diese eingehende Nachricht erneut, um den Zyklus zu wiederholen.
 

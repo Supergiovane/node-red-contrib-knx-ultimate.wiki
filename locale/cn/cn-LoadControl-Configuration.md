@@ -74,19 +74,19 @@ msg = {
 
 ## INPUT MSG
 
-<code>msg.readstatus = true</code>
+```javascriptmsg.readstatus = true```
 
 强制从列表中每个设备的KNX总线读取值。 ***节点本身已经完成了所有操作***, 但如有必要，可以使用此命令强制重新读取当前值（瓦特）.
 
-<code>msg.enable = true</code>
+```javascriptmsg.enable = true```
 
 启用这个节点。
 
-<code>msg.disable = true</code>
+```javascriptmsg.disable = true```
 
 禁用这个节点。
 
-<code>msg.reset = true</code>
+```javascriptmsg.reset = true```
 
 重置节点状态并重新打开所有设备。
 
