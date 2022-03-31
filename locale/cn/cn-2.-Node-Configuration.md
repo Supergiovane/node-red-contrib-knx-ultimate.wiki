@@ -332,7 +332,7 @@ return msg;
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greenring.png"></img></td>
-            <td>数据循环保护。 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki" target="_blank">请参阅这个页面</a></td>
+            <td>数据循环保护。 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn--Protections" target="_blank">请参阅这个页面</a></td>
         </tr>
         <tr>
         <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/bluedot.png"></img></td>
@@ -356,7 +356,7 @@ return msg;
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/redring.png"></img></td>
-            <td>由于循环引用组地址，节点已禁用。 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki" target="_blank">请参阅这个页面。</a></td>
+            <td>由于循环引用组地址，节点已禁用。 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn--Protections" target="_blank">请参阅这个页面。</a></td>
         </tr>
     </table>
 </p>
