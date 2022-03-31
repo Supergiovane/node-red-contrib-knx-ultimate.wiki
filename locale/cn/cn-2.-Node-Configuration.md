@@ -308,14 +308,9 @@ return msg;
 </pre>
 
 
-
-
-
-
-
 ## 其他文章
 * [网关配置](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration)
-* [设备节点数据保护](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Protections)
+* [设备节点数据保护 CIRCULAR REFERENCE PROTECTION and FLOOD PROTECTION](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Protections)
 * *案例*
   * [设备节点案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 

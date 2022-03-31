@@ -318,12 +318,9 @@ msg.readstatus = true; // issues a write or response (based on the options <b>Ou
 return msg;
 </pre>
 
-
-
-
 ## SIEHE AUCH
-* [Gateway CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-1.-Gateway-configuration)
-* [Node Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Protections)
+* [Gateway Config](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-1.-Gateway-configuration)
+* [CIRCULAR REFERENCE PROTECTION und FLOOD PROTECTION](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Protections)
 * *BEISPIEL*
   * [Beispiele](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
