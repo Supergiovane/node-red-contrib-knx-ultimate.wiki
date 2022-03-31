@@ -50,17 +50,7 @@ The name you give to the node, will become the global context variable's name.<b
 That's all. For security reasons, please **change the default node name**<br/>
 You can access the global variable by adding the suffix _READ to the node's name.<br/>
 You can enable/disable the global context variable, or enable READONLY or READ/WRITE in the configuration window.<br/>
-You can issue a KNX BUS write command, by simply modify the global variable name with suffix _WRITE and pass this object to it:<br/>
-
-```javascript
-{
-    address,
-    dpt, 
-    payload
-}
-```
-
-***After the commands have been executed, the global variable with suffix _WRITE is automatically emptied, not to infinitely repeat the commands.***
+You can issue a KNX BUS write command, by simply modify the global variable name with suffix _WRITE. ***After the commands have been executed, the global variable with suffix _WRITE is automatically emptied, not to infinitely repeat the commands.***<br/>
 
 <br/>
 <br/>
