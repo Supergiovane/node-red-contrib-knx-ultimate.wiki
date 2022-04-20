@@ -73,10 +73,6 @@
 > 您可以混合使用 设备 节点，其中一些带有 **通用模式（监听所有组地址）** 选中，而另一些则不选中。 你是完全免费的！
 
 
-<br />
-<br />
-<br />
-<img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/yt.png'>
 
 
 * **ETS CSV 组地址列表导入**
