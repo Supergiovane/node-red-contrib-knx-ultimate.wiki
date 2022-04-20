@@ -61,6 +61,7 @@
 * **所有流中的设备节点列表**
 > 这是你插入到node-red流程中的所有 设备 节点的列表。 例如，这对于复制每个组地址并将其粘贴到 KNX 路由器过滤器表中非常有用。 或者可以检查一下，如果错误地添加了两个具有相同组地址但具有不同数据类型的 设备 节点。
 
+<img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/etslogo.png'>
 
 ### 使用 ETS CSV 或 ESF 文件
 你可以导入 ETS csv 组地址文件，或者从 V1.1.35 开始，就可以导入 ESF 文件了（例如，如果您只有 ETS Inside），而不是为每个组地址创建 设备 节点以进行控制. 支持的 ETS 版本：ETS 4 及更高版本。<br/>
