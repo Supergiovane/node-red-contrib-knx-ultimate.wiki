@@ -60,6 +60,11 @@ Se usi un Router KNX/IP, lascia pure i valori predefiniti.
 > Questa è una lista di tutti i nodi knx-ultimate che hai inserito nei tuoi flows. Ciò è utile, ad esempio, per copiare ciascun indirizzo di gruppo e incollarlo in una tabella di filtri del router KNX. Oppure puoi semplicemente verificare se hai aggiunto erroneamente due nodi knx-ultimate con lo stesso indirizzo di gruppo ma con un diverso datapointi.
 
 
+<br />
+<br />
+<img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/etslogo.png'>
+
+
 ### LAVORARE CON IL FILE ETS CSV O ESF
 Invece di creare un nodo knx-ultimate per ogni indirizzo di gruppo da controllare, puoi importare il tuo file di indirizzi di gruppo **CSV** ETS o, a partire da V 1.1.35, anche un file **ESF** (se, ad esempio, hai solo ETS Inside) . Versioni ETS supportate: ETS 4 e successive. <br/>
 Il nodo knx-ultimate in cui hai selezionato **Modalità universale**, diventa un nodo di input/output universale, che conosce tutti i datapoints, gli indirizzi di gruppo e i nomi dei dispositivi (es: lampada soggiorno). Basta inviare il payload al nodo knx-ultimate che lo codificherà con il datapoint corretto e lo invierà al bus. Allo stesso modo, quando il nodo knx-ultimate riceve un telegramma dal bus, genera un payload decodificato usando il datapoint specificato nel file CSV o ESF ETS.
