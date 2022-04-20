@@ -91,7 +91,10 @@
 > 该节点在使用之前会解析您的 ETS CSV 文件，并将在 Node-Red 页面的 调试页面 中告诉您结果. <br />
 > 结果会有两种类型：**ERROR** 和 **WARNING** <br />
 > **ERROR** 当未为组地址指定数据类型时发生。 这是一个严重错误，会停止导入 ETS CSV 文件的过程。 <br />
-> **WARNING** 当未指定数据类型的子类型时发生。 在这种情况下，节点解析器将附加一个默认值，但会警告您应该通过添加子类型来监视和更正数据类型。 子类型是位于“.”右侧的数字。 在数据类型中（例如：5.001）。
+> **WARNING** 当未指定数据类型的子类型时发生。 在这种情况下，节点解析器将附加一个默认值，但会警告您应该通过添加子类型来监视和更正数据类型。 子类型是位于“.”右侧的数字。 在数据类型中（例如：5.001）。<br />
+> Note: the fields must be surrounded by **"** For example:<br />
+>>"Group name"	"Address"	"Central"	"Unfiltered"	"Description"	"DatapointType"	"Security"<br />
+>>"Attuatori luci"	"0/-/-"	""	""	""	""	"Auto"<br />
 
 **如何导出 ETS -> ESF <- 组地址列表**
 > 在 ETS 窗口中，选择您的项目，然后单击导出图标（带有向上箭头的图标）<br />

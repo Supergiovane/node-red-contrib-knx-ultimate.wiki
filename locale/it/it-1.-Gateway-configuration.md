@@ -90,7 +90,10 @@ Se puoi sceglieree entrambi, preferisci il **file CSV**, poiché l'ESF può port
 > Il nodo analizza il tuo FILE CSV ETS prima di usarlo e ti dirà i risultati nella SCHEDA DEBUG della pagina Node-Red. <br />
 > Il risultato può essere di due tipi: **ERRORE** e **AVVISO** <br />
 > **ERRORE** si verifica quando non hai specificato un datapoint per un indirizzo di gruppo. Questo è un errore critico e interrompe il processo di importazione del FILE CSV ETS. <br />
-> **AVVISO** si verifica quando non hai specificato un sottotipo di un Datapoint. In questo caso il parser del nodo ne aggiungerà uno predefinito, ma ti avverte che devi guardare e correggere il Datapoint, aggiungendo un sottotipo. Un sottotipo è il numero che si trova alla destra del "." in un Datapoint (es: 5.**001**).
+> **AVVISO** si verifica quando non hai specificato un sottotipo di un Datapoint. In questo caso il parser del nodo ne aggiungerà uno predefinito, ma ti avverte che devi guardare e correggere il Datapoint, aggiungendo un sottotipo. Un sottotipo è il numero che si trova alla destra del "." in un Datapoint (es: 5.**001**).<br />
+> Nota: i campi devono essere racchiusi con il **doppio apice "** Per esempio:<br />
+>>"Group name"	"Address"	"Central"	"Unfiltered"	"Description"	"DatapointType"	"Security"<br />
+>>"Attuatori luci"	"0/-/-"	""	""	""	""	"Auto"<br />
 
 **Come esportare il file ETS -> ESF <- Elenco indirizzi di gruppo**
 > Nella finestra ETS, seleziona il tuo progetto, quindi fai clic sull'icona di esportazione (l'icona con la freccia su) <br/>
