@@ -65,7 +65,7 @@ To be able to interact with the KNX bus, you need to configure the Node's gatewa
 
 <br />
 <br />
-<img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/yt.png'>
+<img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/etslogo.png'>
 
 
 ### WORKING WITH THE ETS CSV OR ESF FILE
