@@ -76,9 +76,7 @@
 <br />
 <br />
 <br />
-<p>
-<a href="https://youtu.be/egRbR_KwP9I"><img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/yt.png'></a>
-</p>
+<img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/yt.png'>
 
 
 * **ETS CSV 组地址列表导入**
