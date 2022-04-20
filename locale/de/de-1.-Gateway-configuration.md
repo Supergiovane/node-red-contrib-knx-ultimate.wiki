@@ -63,6 +63,10 @@ To be able to interact with the KNX bus, you need to configure the Node's gatewa
 * **Liste aller KNX-Ultimate Nodes in allen Flows**
 > This is a list of all the knx-ultimate nodes, you inserted into your flows. This is useful, for example, to copy each group address and to paste it into a KNX Router filter table, for example. Or you can just check, if you wrongly added two knx-ultimate node with same Group Address but with different Datapoint.
 
+<br />
+<br />
+<img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/yt.png'>
+
 
 ### WORKING WITH THE ETS CSV OR ESF FILE
 Instead of create a knx-ultimate node for each Group Address to control, you can import your ETS csv group addresses file or, starting from V 1.1.35, an ESF file as well (If, for example,  you only have ETS Inside). Supported ETS versions: ETS 4 and onwards.<br/>
