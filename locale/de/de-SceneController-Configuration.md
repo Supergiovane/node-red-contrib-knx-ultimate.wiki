@@ -38,6 +38,10 @@ You need to add devices to the scene, like a standard real scene controller knx 
 - **Szene Feldern**
 
   > First field is the group address, second is the datapoint, third is the default value for this device in the scene (this can be overridden by the *scene save* function). Below, is the device name.<br/> Um eine *Pause* einzufügen, geben Sie **wait** in das erste Feld und eine Zahl in das letzte Feld ein, die die Zeit (in Millisekunden) der Pause angibt, zum Beispiel **2000** <br/>
+  > Der **wait**-Befehl akzeptiert auch Sekunden-, Minuten- oder Stundenwerte.<br/>
+  > Um einen Wert in Sekunden festzulegen, fügen Sie **s** nach dem numerischen Wert hinzu, zum Beispiel (**12s**)<br/>
+  > Um einen Wert in Minuten einzustellen, fügen Sie **m** nach dem numerischen Wert hinzu, zum Beispiel (**5m**)<br/>
+  > Um einen Wert in Stunden einzustellen, fügen Sie **h** nach dem numerischen Wert hinzu, zum Beispiel (**1h**)<br/>
 
 - **Remove button**
 

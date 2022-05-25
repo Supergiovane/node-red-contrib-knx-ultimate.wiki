@@ -38,7 +38,7 @@ Devi aggiungere dispositivi alla scena, come un normale dispositivo reale di con
 - **Righe dei dispositivi**
 
     > Il primo campo è l'indirizzo del gruppo, il secondo è il datapoint, il terzo è il valore predefinito per questo dispositivo nella scena (questo valore verrà ignorato se hai salvato una scena tramite l'indirizzo di gruppo del campo **salvataggio scena**). Sotto, c'è il nome del dispositivo, che puoi cambiare a piacimento.<br/>Per inserire una *pausa*, digita **wait** nel primo campo ed un numero che rappresenta il tempo (in millisecondi) della pausa, ad esempio **2000**<br/>
-    > **wait** accetta anche un valore temporale che indica secondi, minuti oppure ore.<br/>
+    > Il comando **wait** accetta anche un valore temporale che indica secondi, minuti oppure ore.<br/>
     > Per specificare i secondi, aggiungi **s** al valore, per esempio (**12s**)<br/>
     > Per specificare i minuti, aggiungi **m** al valore, per esempio (**5m**)<br/>
     > Per specificare le ore, aggiungi **h** al valore, per esempio (**1h**)<br/>
