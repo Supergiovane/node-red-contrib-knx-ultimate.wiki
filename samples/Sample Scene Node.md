@@ -14,15 +14,9 @@ It can Save a scene as well, by reading the values of KNX devices and saving it 
 
 **Copy this code and paste it into your flow**
 
-<details><summary>View code</summary>
-
-> Adjust the nodes according to your setup
-
-```javascript
+<code>
 [{"id":"ed211117.1dfac","type":"knxUltimateSceneController","z":"acf126657a0817d0","server":"67308f4f.15f4e8","name":"Recall: Gira pushbutton 1/Save: MDT tastsensor 2","outputtopic":"","topic":"0/0/7","dpt":"18.001","topicTrigger":"{save_recall:0, scenenumber:1}","topicSave":"0/0/8","dptSave":"18.001","topicSaveTrigger":"{save_recall:1, scenenumber:1}","propertyType":{},"rules":[{"topic":"0/1/1","devicename":"Table licht","dpt":"1.001","send":"true"},{"topic":"0/1/22","devicename":"Licht Kuche brightness value","dpt":"5.001","send":"70"}],"x":230,"y":240,"wires":[["7e65bfe1.c34ac8"]]},{"id":"7e65bfe1.c34ac8","type":"debug","z":"acf126657a0817d0","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"true","targetType":"full","x":490,"y":240,"wires":[]},{"id":"aeea8d70.9331a","type":"comment","z":"acf126657a0817d0","name":"Stand alone scene controller, fully working.","info":"","x":200,"y":200,"wires":[]},{"id":"67308f4f.15f4e8","type":"knxUltimate-config","host":"224.0.23.12","port":"3671","physAddr":"15.15.22","hostProtocol":"Multicast","suppressACKRequest":false,"csv":"\"Group name\"\t\"Address\"\t\"Central\"\t\"Unfiltered\"\t\"Description\"\t\"DatapointType\"\t\"Security\"\n\"Attuatori luci\"\t\"0/-/-\"\t\"\"\t\"\"\t\"\"\t\"\"\t\"Auto\"\n\"Luci primo piano\"\t\"0/0/-\"\t\"\"\t\"\"\t\"\"\t\"\"\t\"Auto\"\n\"Luce camera da letto\"\t\"0/0/1\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-8\"\t\"Auto\"\n\"Luce loggia camera da letto\"\t\"0/0/2\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce camera armadi\"\t\"0/0/3\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce bagno grande\"\t\"0/0/4\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce loggia bagno grande\"\t\"0/0/5\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce specchio bagno grande (switch)\"\t\"0/0/6\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce lavanderia\"\t\"0/0/7\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce specchio lavanderia (switch)\"\t\"0/0/8\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"Luce studio\"\t\"0/0/9\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"","KNXEthInterface":"Auto","KNXEthInterfaceManuallyInput":"","statusDisplayLastUpdate":true,"statusDisplayDeviceNameWhenALL":true,"statusDisplayDataPoint":false,"stopETSImportIfNoDatapoint":"skip","loglevel":"error","name":"Multicast Gateway","localEchoInTunneling":true,"delaybetweentelegrams":"50","delaybetweentelegramsfurtherdelayREAD":"1","ignoreTelegramsWithRepeatedFlag":false,"keyringFileXML":"","autoReconnect":"yes"}]
-```
-</details>
-
+</code>
 
 ## Stand alone scene controller, plus control via message flow and manually store an actuator's value
 
@@ -40,9 +34,6 @@ With this status group address, you can update the command group addresses of th
 
 **Copy this code and paste it into your flow**
 
-<details><summary>View code</summary>
-
-> Adjust the nodes according to your setup
 
 ```javascript
 [
@@ -265,4 +256,3 @@ With this status group address, you can update the command group addresses of th
     }
 ]
 ```
-</details>
