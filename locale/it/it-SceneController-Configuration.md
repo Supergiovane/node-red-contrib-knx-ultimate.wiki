@@ -8,23 +8,23 @@
 
 - **Gateway**
 
-> Gateway KNX selezionato.
+    > Gateway KNX selezionato.
 
 - **Richiamo scena**, **Datapoint** e **Valore trigger**
 
-> Indirizzo di gruppo per il richiamo della scena. Esempio 0/0/1. Il controller di scena reagirà ai telegrammi provenienti da questo indirizzo di gruppo, per richiamare la scena. Il datapoint è il tipo di datapoint (DPT) dell'indirizzo di gruppo *Richiamo scena*. Il valore di trigger è il valore che deve essere inviato sul BUS KNX per attivare la scena. **Ricorda**: richiamare o salvare una scena tramite un comando DIM, inserisci nel **Valore Trigger**, la stringa corretta ({decr_incr:1,data:5} se dim a cresere, {decr_incr:0,data:5} se dim a diminuire).
+    > Indirizzo di gruppo per il richiamo della scena. Esempio 0/0/1. Il controller di scena reagirà ai telegrammi provenienti da questo indirizzo di gruppo, per richiamare la scena. Il datapoint è il tipo di datapoint (DPT) dell'indirizzo di gruppo *Richiamo scena*. Il valore di trigger è il valore che deve essere inviato sul BUS KNX per attivare la scena. **Ricorda**: richiamare o salvare una scena tramite un comando DIM, inserisci nel **Valore Trigger**, la stringa corretta ({decr_incr:1,data:5} se dim a cresere, {decr_incr:0,data:5} se dim a diminuire).
 
 
 - **Salvataggio scena**, **Datapoint** e **Valore trigger**
 
-> Indirizzo di gruppo per il salvataggio di una scena. Esempio 0/0/2. Il controller di scena reagirà ai telegrammi provenienti da questo indirizzo di gruppo, salvando tutti i valori correnti di tutti i dispositivi nella scena. Ogni volta che si preme un reale pulsante knx, ad esempio di una pulsantiera in soggiorno, il controller di scena leggerà i valori di tutti i dispositivi nella scena e lo salverà in una memoria non volatile. Il datapoint è il tipo di datapoint (DPT) dell'indirizzo di gruppo *Salvataggio scena*. Il valore di trigger è il valore che deve essere inviato sul BUS KNX per salvare la scena. **Ricorda**: richiamare o salvare una scena tramite un comando DIM, inserisci nel **Valore Trigger**, la stringa apposita ({decr_incr:1,data:5} se dim a cresere, {decr_incr:0,data:5} se dim a diminuire).
+    > Indirizzo di gruppo per il salvataggio di una scena. Esempio 0/0/2. Il controller di scena reagirà ai telegrammi provenienti da questo indirizzo di gruppo, salvando tutti i valori correnti di tutti i dispositivi nella scena. Ogni volta che si preme un reale pulsante knx, ad esempio di una pulsantiera in soggiorno, il controller di scena leggerà i valori di tutti i dispositivi nella scena e lo salverà in una memoria non volatile. Il datapoint è il tipo di datapoint (DPT) dell'indirizzo di gruppo *Salvataggio scena*. Il valore di trigger è il valore che deve essere inviato sul BUS KNX per salvare la scena. **Ricorda**: richiamare o salvare una scena tramite un comando DIM, inserisci nel **Valore Trigger**, la stringa apposita ({decr_incr:1,data:5} se dim a cresere, {decr_incr:0,data:5} se dim a diminuire).
 
 - **Nome**
 
-> Nome nodo, nel formato "*Richiama:* nome dispositivo utilizzato per richiamare la scena / *Salva:* nome dispositivo per salvare la scena". Ma puoi impostare qualsiasi nome tu voglia.
+    > Nome nodo, nel formato "*Richiama:* nome dispositivo utilizzato per richiamare la scena / *Salva:* nome dispositivo per salvare la scena". Ma puoi impostare qualsiasi nome tu voglia.
 
 - **Topic**
-> Topic del nodo.
+    > Topic del nodo.
 
 ## CONFIGURARE UNA SCENA
 
@@ -33,15 +33,19 @@ Devi aggiungere dispositivi alla scena, come un normale dispositivo reale di con
 
 - **Pulsante AGGIUNGI**
 
-> Aggiungi una riga all'elenco.
+    > Aggiungi una riga all'elenco.
 
 - **Righe dei dispositivi**
 
-> Il primo campo è l'indirizzo del gruppo, il secondo è il datapoint, il terzo è il valore predefinito per questo dispositivo nella scena (questo valore verrà ignorato se hai salvato una scena tramite l'indirizzo di gruppo del campo **salvataggio scena**). Sotto, c'è il nome del dispositivo, che puoi cambiare a piacimento.<br/>Per inserire una *pausa*, digita **wait** nel primo campo ed un numero che rappresenta il tempo (in millisecondi) della pausa, ad esempio **2000**<br/>
+    > Il primo campo è l'indirizzo del gruppo, il secondo è il datapoint, il terzo è il valore predefinito per questo dispositivo nella scena (questo valore verrà ignorato se hai salvato una scena tramite l'indirizzo di gruppo del campo **salvataggio scena**). Sotto, c'è il nome del dispositivo, che puoi cambiare a piacimento.<br/>Per inserire una *pausa*, digita **wait** nel primo campo ed un numero che rappresenta il tempo (in millisecondi) della pausa, ad esempio **2000**<br/>
+    > **wait** accetta anche un valore temporale che indica secondi, minuti oppure ore.<br/>
+    > Per specificare i secondi, aggiungi **s** al valore, per esempio (**12s**)<br/>
+    > Per specificare i minuti, aggiungi **m** al valore, per esempio (**5m**)<br/>
+    > Per specificare le ore, aggiungi **h** al valore, per esempio (**1h**)<br/>
 
 - **Pulsante Rimuovi**
 
-> Rimuove un dispositivo dalla scena.
+    > Rimuove un dispositivo dalla scena.
 
 <br/>
 <br/>
