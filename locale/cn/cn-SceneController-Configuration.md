@@ -26,8 +26,8 @@
 
 ## 场景的配置
 
-You need to add devices to the scene, like a standard real scene controller knx device. This is a list, each row represents a device.<br/>
-***The scene node automatically saves the updated values of all actuators belonging to the scene, whenever it receives a new value from the BUS.***
+你需要在场景节点中添加你想控制的设备；这是一个列表，每一行代表一个设备。<br/>
+***当总线上有数据变化时，场景节点会自动更新节点内对应设备数据的值.***
 
 - **添加按钮**
 
@@ -35,7 +35,7 @@ You need to add devices to the scene, like a standard real scene controller knx 
 
 - **设备字段**
 
-  > 第一个字段是组地址，第二个是数据类型，第三个是场景中此设备的默认值（这可以被 *scene save* 函数覆盖）。 下面是设备名称。<br/>如果要插入*pause*，请在第一个字段中输入**wait**，在最后一个字段中输入一个数字，表示暂停的时间（以毫秒为单位），例如 **2000** <br/>
+  > 第一个字段是组地址，第二个是数据类型，第三个是场景中此设备的默认值（这可以被 *scene save* 函数覆盖）。 下面是设备名称。<br/>如果想要实现延时功能，请在第一个字段中输入**wait**，在最后一个字段中输入数字，表示延时的时间（以毫秒为单位），例如 **2000** <br/>
 
 - **删除按钮**
 
