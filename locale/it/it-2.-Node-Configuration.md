@@ -227,6 +227,8 @@ Per esempio "1.001". Imposta il  <b>Datapoint</b>. (Puoi usare questi formati: 9
 **msg.bitlenght**<br/>
 Scrive un valore RAW (non formattato) sul BUS. Per favore, leggi sotto negli esempi.<br/>
 
+**msg.resetRBE**<br/> passa msg.resetRBE ad un nodo device, per resettare i filtri RBE in ingresso ed uscita, in quel particolare nodo.<br/>
+
 <br/>
 
 ## MODIFICARE LA CONFIGURAZIONE DEL NODO TRAMITE MESSAGGIO
