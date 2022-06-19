@@ -14,15 +14,13 @@
 
   > 组地址。 示例 0/0/1，要读/写的 KNX 组地址。也可以通过传递输入 msg 来覆盖它 
 ```javascript
-msg.destination
-```.
+msg.destination</code>
 
 - **数据类型**
 
   > KNX 定义的数据类型 (DPT). 可以通过使用 
 ```javascript
-msg.dpt
-``` 自定义组地址.</dd>
+msg.dpt</code>自定义组地址.</dd>
 
 - **通用模式（监听所有组地址）**
 
@@ -42,45 +40,24 @@ msg.dpt
 
 - **输入直通**
 
-  > * 
-```javascript
-NO
-```: 输入的信息不会直通到输出<br/>
-  > * 
-```javascript
-Yes
-```: 输入的信息会直通到输出<br/>
-  > * 
-```javascript
-Yes, 但将输入消息放入输出消息的 msg.inputmessage 属性中
-```: 输入消息将与输出消息合并，但会合并到单独的 msg.inputmessage 属性中。 如果输入消息的属性名称与 knx-ultimte 输出消息属性冲突，这将非常有用。
+  > <code>NO</code> 输入的信息不会直通到输出<br/>
+  > <code>Yes</code> 输入的信息会直通到输出<br/>
+  > <code>Yes, 但将输入消息放入输出消息的 msg.inputmessage 属性中</code> 输入消息将与输出消息合并，但会合并到单独的 msg.inputmessage 属性中。 如果输入消息的属性名称与 knx-ultimte 输出消息属性冲突，这将非常有用。
 
 
 ### 输出（发送 KNX 数据报至总线）
 
 - **输出类型**
 
-  > * 
-```javascript
-写入
-```:<br/> 节点会将
+  > <code>写入</code><br/> 节点会将
 ```javascript
 msg.payload
 ```作为“写入”消息（标准）发送到 KNX 总线。 <br/>
-  > * 
+  > <code>响应</code><br/> 节点会将 
 ```javascript
-响应
-```:<br/> 节点会将 
-```javascript
-msg.payload
-``` 作为“响应”消息发送到 KNX 总线（如果您希望创建自己的“响应”，以响应读取请求）。<br/>
-  > * 
-```javascript
-读取
-```:<br/> 节点将向 KNX 总线发送“读取”请求（然后您将期望来自被查询设备的“响应”类型的电报）。<br/>
-  > * 
-```javascript
-没有输出. 仅更新（更新值而不向 KNX 总线发送任何电报）
+msg.payload</code>作为“响应”消息发送到 KNX 总线（如果您希望创建自己的“响应”，以响应读取请求）。<br/>
+  > <code>读取</code><br/> 节点将向 KNX 总线发送“读取”请求（然后您将期望来自被查询设备的“响应”类型的电报）。<br/>
+  > <code>没有输出. 仅更新（更新值而不向 KNX 总线发送任何电报）
 ```：<br/>不会向 KNX 总线发送任何内容。 只有属于同一组地址的所有节点的数据才会被更新。 这在虚拟设备中很有用。 请参阅 wiki 中的示例。<br/>
   
 

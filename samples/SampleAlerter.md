@@ -9,8 +9,7 @@ The example explains how to use the node. <br/>
 
 You can issue a KNX Read for each device, by sending 
 ```javascript
-msg.readstatus = true
-``` to the node.
+msg.readstatus = true</code>to the node.
 
 <br/>
 <br/>
