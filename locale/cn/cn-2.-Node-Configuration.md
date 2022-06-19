@@ -238,7 +238,7 @@ msg = {
 **msg.bitlenght**<br/>
 写入未解析数据（RAW DATA）到总线上. 请参考下面的案例.<br/>
 
-**msg.resetRBE**<br/> pass msg.resetRBE to a device node, to reset both input and output RBE filter on that particular node.<br/>
+**msg.resetRBE**<br/> pass msg.resetRBE = true to a device node, to reset both input and output RBE filter on that particular node.<br/>
 
 <br/>
 
