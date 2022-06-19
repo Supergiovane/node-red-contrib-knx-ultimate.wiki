@@ -9,23 +9,29 @@ Please note that you need to uncheck **"Send payload to BUS only if changed (RBE
 Then add a function node, and paste this code<br/>
 
 **Increase the light/open blind**
+
 ```javascript
+
 // The parameter "data" indicates the relative amount of the dimming commmand (how much to dim).
 // The parameter "data" can be any integer value from 0 to 7
 // The parameter decr_incr:1 increases the light
 // The parameter decr_incr:0 decreases the light
 msg.payload={decr_incr: 1, data: 5};
 return msg;
+
 ```
 
 **Decrease the light/close blind**
+
 ```javascript
+
 // The parameter "data" indicates the relative amount of the dimming commmand (how much to dim).
 // The parameter "data" can be any integer value from 0 to 7
 // The parameter decr_incr:1 increases the light
 // The parameter decr_incr:0 decreases the light
 msg.payload={decr_incr: 0, data: 5};
 return msg;
+
 ```
 
 ## ABSOLUTE DIMMING
@@ -34,8 +40,11 @@ Create a knx-ultimate node with the Group Address and the Datapooint set to 5.00
 Then add a function node, and paste this code<br/>
 
 **Set brightness of the light/set the position of the blind**
+
 ```javascript
+
 msg.payload=50; // values from 0 to 100
 return msg;
+
 ```
 

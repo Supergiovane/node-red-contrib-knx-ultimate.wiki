@@ -57,7 +57,9 @@
 
 ## OUTPUT MSG
 
+
 ```javascript
+
 msg = {
   "topic": "Home Total Consumption", // Node Name
   "operation": "Increase Shedding" or "Decrease Shedding" or operation reflecting the input message (disable, enable, reset), // Operation
@@ -67,6 +69,7 @@ msg = {
   "wattLimit": 3000, // Limit you set in the config window
   "payload": 1, // Current shedding stage
 }
+
 ```
 
 <br/>
@@ -74,19 +77,31 @@ msg = {
 
 ## INPUT MSG
 
-```javascriptmsg.readstatus = true```
+
+```javascript
+msg.readstatus = true
+```
 
 强制从列表中每个设备的KNX总线读取值。 ***节点本身已经完成了所有操作***, 但如有必要，可以使用此命令强制重新读取当前值（瓦特）.
 
-```javascriptmsg.enable = true```
+
+```javascript
+msg.enable = true
+```
 
 启用这个节点。
 
-```javascriptmsg.disable = true```
+
+```javascript
+msg.disable = true
+```
 
 禁用这个节点。
 
-```javascriptmsg.reset = true```
+
+```javascript
+msg.reset = true
+```
 
 重置节点状态并重新打开所有设备。
 

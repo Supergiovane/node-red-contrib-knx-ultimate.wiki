@@ -60,7 +60,9 @@ Wenn das Gerät mehr als die angegebene Leistung benötigt, gilt es als eingesch
 
 ## OUTPUT MSG
 
+
 ```javascript
+
 msg = {
   "topic": "Home Total Consumption", // Node Name
   "operation": "Increase Shedding" or "Decrease Shedding" or operation reflecting the input message (disable, enable, reset), // Operation
@@ -70,6 +72,7 @@ msg = {
   "wattLimit": 3000, // Limit you set in the config window
   "payload": 1, // Current shedding stage
 }
+
 ```
 
 <br/>
@@ -77,20 +80,32 @@ msg = {
 
 ## INPUT MSG
 
-```javascriptmsg.readstatus = true```
+
+```javascript
+msg.readstatus = true
+```
 
 Erzwingt das Lesen der Werte von jedem Gerät aus der obigen Liste vom KNX-BUS.
 Der Node macht das selbständig, aber bei Bedarf kann mit "Readstatus" ein erneutes Lesen der aktuellen Werte (W) erzwungen werden.
 
-```javascriptmsg.enable = true```
+
+```javascript
+msg.enable = true
+```
 
 Aktiviert den Node.
 
-```javascriptmsg.disable = true```
+
+```javascript
+msg.disable = true
+```
 
 Deaktiviert den Node.
 
-```javascriptmsg.reset = true```
+
+```javascript
+msg.reset = true
+```
 
 Rücksetzen und alle Verbraucher / Geräte wieder einschalten.
 

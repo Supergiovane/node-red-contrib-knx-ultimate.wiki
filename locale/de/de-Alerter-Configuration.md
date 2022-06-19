@@ -61,7 +61,10 @@ PIN2: Der Knot gibt eine eindeutige MSG aus, die alle alarmierten Geräte enthä
 PIN3: Der Knot sendet nur das letzte alarmierte Gerät.<br/>
 
 **PIN1**
+
+
 ```javascript
+
 msg = {
     "topic":"0/1/12",
     "count":3, // GESAMT Anzahl der alarmierten Geräte
@@ -69,10 +72,14 @@ msg = {
     "longdevicename":"Bath Nord Fenster",
     "payload":true
 }
+
 ```
 
 **PIN2**
+
+
 ```javascript
+
 msg = {
     "topic":"door, 0/0/11, 0/1/2, 0/0/9",
     "devicename":"Tuer, Applique soggioWohnzimmerrno, Applique2 Wohnzimmer, Licht studio",
@@ -80,10 +87,14 @@ msg = {
     "count":4,
     "payload":true
     }
+
 ```
 
 **PIN3**
+
+
 ```javascript
+
 msg = {
     "topic":"0/1/12",
     "count":3, // GESAMT Anzahl der alarmierten Geräte
@@ -91,12 +102,16 @@ msg = {
     "longdevicename":"Bath Nord Fenster",
     "payload":true
 }
+
 ```
 
 Ausgehende Nachricht, wenn alle Geräte in Ruhe sind
 
 **PIN1, PIN2, PIN3**
+
+
 ```javascript
+
 msg = {
     "topic":"",
     "count":0,
@@ -104,6 +119,7 @@ msg = {
     "longdevicename":"",
     "payload":false
 }
+
 ```
 
 <br/>
@@ -111,11 +127,21 @@ msg = {
 
 ## MSG IN DEN NODE
 
-```javascriptmsg.readstatus = true```
+
+```javascript
+
+msg.readstatus = true
+
+```
 
 Alle Geräte der Liste werden gelesen und der Wert wird aktualisiert.
 
-```javascriptmsg.start = true```
+
+```javascript
+
+msg.start = true
+
+```
 
 Der Sendezyklus aller alarmierten Geräte beginnt. Der Zyklus endet mit dem zuletzt alarmierten Gerät. Senden Sie diese eingehende Nachricht erneut, um den Zyklus zu wiederholen.
 
@@ -125,11 +151,14 @@ Der Sendezyklus aller alarmierten Geräte beginnt. Der Zyklus endet mit dem zule
 
 Um den True/False Wert eines benutzerdefinierten Geräts zu aktualisieren, können Sie diese eingehende MSG senden
 
+
 ```javascript
+
 msg = {
     "topic":"door",
     "payload":true // Oder false, um die Warnung für dieses Gerät zurückzusetzen
 }
+
 ```
 
 <br/>

@@ -7,8 +7,11 @@
 创建一个函数节点并且将下面的内容粘贴到节点里<br/>
 
 **设置RGB, DPT 232.600**
+
 ```javascript
+
 // 每种颜色的取值范围是0-255
 msg.payload={red:255, green:200, blue:30};
 return msg;
+
 ```

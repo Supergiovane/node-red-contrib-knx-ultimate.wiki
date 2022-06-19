@@ -59,7 +59,9 @@ Here you can add devices to turn off in case of overload. <br/>
 
 ## OUTPUT MSG
 
+
 ```javascript
+
 msg = {
   "topic": "Home Total Consumption", // Node Name
   "operation": "Increase Shedding" or "Decrease Shedding" or operation reflecting the input message (disable, enable, reset), // Operation
@@ -69,6 +71,7 @@ msg = {
   "wattLimit": 3000, // Limit you set in the config window
   "payload": 1, // Current shedding stage
 }
+
 ```
 
 <br/>
@@ -76,19 +79,31 @@ msg = {
 
 ## INPUT MSG
 
-```javascriptmsg.readstatus = true```
+
+```javascript
+msg.readstatus = true
+```
 
 Forces the reading of the values from the KNX BUS of each device in the list. ***The node already does everything by itself***, but if necessary, it is possible to use this command to force a re-reading of the current values (Watt).
 
-```javascriptmsg.enable = true```
+
+```javascript
+msg.enable = true
+```
 
 Enables the node.
 
-```javascriptmsg.disable = true```
+
+```javascript
+msg.disable = true
+```
 
 Disables the node.
 
-```javascriptmsg.reset = true```
+
+```javascript
+msg.reset = true
+```
 
 Reset node states and turn all devices back on.
 

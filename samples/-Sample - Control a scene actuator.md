@@ -13,7 +13,9 @@ This has not to be mistaken with the **SCENE CONTROLLER** node.<br/> If you're s
 
 > Adjust the nodes according to your setup
 
+
 ```javascript
+
 [
     {
         "id": "35d7d4f5.61a1e4",
@@ -131,6 +133,7 @@ This has not to be mistaken with the **SCENE CONTROLLER** node.<br/> If you're s
         "localEchoInTunneling": true
     }
 ]
+
 ```
 </details>
 
@@ -139,10 +142,13 @@ This has not to be mistaken with the **SCENE CONTROLLER** node.<br/> If you're s
 <br/>
 
 **Function node to recall or save a scene from/to a scene actuator**
+
 ```javascript
+
 // To save and recall scene, use payload:{save_recall:0, scenenumber:2}
 // save_recall = 0 recalls the scene
 // save_recall = 1 saves the scene
 // scenenumber is the number of the scene to be recalled or saved
 return {payload:{save_recall:0, scenenumber:2}};
+
 ```

@@ -63,7 +63,9 @@ PIN2: Il nodo emette un messaggio unico contenente tutti i dispositivi allertati
 PIN3: Il nodo emette un messaggio contenente solamente l'ultimo dispositivo allertato.<br/>
 
 **PIN1**
+
 ```javascript
+
 msg = {
     "topic":"0/1/12",
     "count":3, // numero TOTALE di dispositivi allertati
@@ -71,10 +73,13 @@ msg = {
     "longdevicename":"Main Bedroom window",
     "payload":true
 }
+
 ```
 
 **PIN2**
+
 ```javascript
+
 msg = {
     "topic":"door, 0/0/11, 0/1/2, 0/0/9",
     "devicename":"Main Door, Applique soggiorno, Applique taverna, Luce studio",
@@ -82,10 +87,13 @@ msg = {
     "count":4,
     "payload":true
     }
+
 ```
 
 **PIN3**
+
 ```javascript
+
 msg = {
     "topic":"0/1/12",
     "count":3, // numero TOTALE di dispositivi allertati
@@ -93,12 +101,15 @@ msg = {
     "longdevicename":"Finestra camera da letto",
     "payload":true
 }
+
 ```
 
 Messaggio in uscita quando tutti i dispositivi sono a riposo
 
 **PIN1, PIN2, PIN3**
+
 ```javascript
+
 msg = {
     "topic":"",
     "count":0,
@@ -106,6 +117,7 @@ msg = {
     "longdevicename":"",
     "payload":false
 }
+
 ```
 
 <br/>
@@ -113,11 +125,17 @@ msg = {
 
 ## MESSAGGIO IN INGRESSO AL NODO
 
-```javascriptmsg.readstatus = true```
+
+```javascript
+msg.readstatus = true
+```
 
 Legge il valore di ogni device nella lista.
 
-```javascriptmsg.start = true```
+
+```javascript
+msg.start = true
+```
 
 Inizia il ciclo di invio di tutti i dispositivi allertati. Il ciclo termina con l'ultimo dispositivo allertato. Per riperter il ciclo, inviare nuovamente questo messaggio in ingresso.
 
@@ -127,11 +145,14 @@ Inizia il ciclo di invio di tutti i dispositivi allertati. Il ciclo termina con 
 
 Per aggiornare il valore true/false di un dispositivo personalizzato, puoi inviare questo messaggio in ingresso
 
+
 ```javascript
+
 msg = {
     "topic":"door",
     "payload":true // Oppure false per resettare l'alert di questo dispositivo
 }
+
 ```
 
 <br/>

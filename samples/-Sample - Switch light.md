@@ -3,48 +3,68 @@
 Assuming you send a message from a **function node**, to a knx-ultimate node with Group Address and Datapoint properties set.
 
 **Turn on/off a Lamp**
+
 ```javascript
+
 return {payload:true}
+
 ```
+
 ```javascript
+
 return {payload:false}
+
 ```
 
 **Read Lamp Status**
+
 ```javascript
+
 return ({readstatus: true});
+
 ```
 > You'll expect a "response" from the KNX bus, that you can read using a knx-ultimate node set to react to "response" messages. [Please see the node config wiki](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/2.-Node-Configuration)
 
 Assuming you send a message from a **function node**, to a knx-ultimate node with **Listen to all Group Addresses** and and a ETS csv file set.
 
 **Turn on/off a Lamp**
+
 ```javascript
+
 return ({
       payload: true,
       destination: "0/0/1"
     });
+
 ```
+
 ```javascript
+
 return ({
       payload: false,
       destination: "0/0/1"
     });
+
 ```
 
 **Read Lamp Status**
+
 ```javascript
+
 return ({
       readstatus: true,
       destination: "0/0/1"
     });
+
 ```
 
 
 **Sample ETS csv file to paste into your config for testing pourposes**
 
 > Copy/Paste this into your configuration node.
+
 ```javascript
+
 "Group name"	"Address"	"Central"	"Unfiltered"	"Description"	"DatapointType"	"Security"
 "Attuatori luci"	"0/-/-"	""	""	"Attuatori luci"	""	"Auto"
 "Luci primo piano"	"0/0/-"	""	""	"Luci primo piano"	""	"Auto"
@@ -71,4 +91,5 @@ return ({
 "Scala LED cambiacolori RGB"	"0/0/21"	""	""	""	"DPST-1-1"	"Auto"
 "Bagno grande specchio brightness value"	"0/0/22"	""	""	""	"DPST-5-1"	"Auto"
 "Soggiorno luce (dim)"	"0/0/23"	""	""	"Soggiorno luce dim"	"DPST-3-7"	"Auto"
+
 ```

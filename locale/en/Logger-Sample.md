@@ -10,7 +10,9 @@
 
 > Adjust the nodes according to your setup and set **the path into the file node**.
 
+
 ```javascript
+
 [
     {
         "id": "b8e9e444.0af1f",
@@ -66,5 +68,6 @@
         "localEchoInTunneling": true
     }
 ]
+
 ```
 </details>

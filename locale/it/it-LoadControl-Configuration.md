@@ -59,7 +59,9 @@ Qui puoi aggiungere dispositivi da spegnere in caso di sovraccarico.<br/>
 
 ## MESSAGGIO IN USCITA DAL NODO
 
+
 ```javascript
+
 msg = {
   "topic": "Home Total Consumption", // Node Name
   "operation": "Increase Shedding" or "Decrease Shedding" or operation reflecting the input message (disable, enable, reset), // Operation
@@ -69,6 +71,7 @@ msg = {
   "wattLimit": 3000, // Limit you set in the config window
   "payload": 1, // Current shedding stage
 }
+
 ```
 
 <br/>
@@ -76,19 +79,31 @@ msg = {
 
 ## MESSAGGIO IN INGRESSO AL NODO
 
-```javascriptmsg.readstatus = true```
+
+```javascript
+msg.readstatus = true
+```
 
 Forza la lettura dei valori dal BUS KNX, di ogni device nella lista. ***Il nodo fa già tutto da solo***, ma nel caso occorresse, è possibile usare questo comando per forzare una rilettura dei valori di corrente (Watt).
 
-```javascriptmsg.enable = true```
+
+```javascript
+msg.enable = true
+```
 
 Abilita il nodo.
 
-```javascriptmsg.disable = true```
+
+```javascript
+msg.disable = true
+```
 
 Disabilita il nodo.
 
-```javascriptmsg.reset = true```
+
+```javascript
+msg.reset = true
+```
 
 Resetta gli stati del nodo e riaccende tutti i dispositivi.
 

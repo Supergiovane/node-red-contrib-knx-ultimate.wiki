@@ -12,11 +12,17 @@
 
 * **Gruppenadresse**
 
-  > Group Address. Example 0/0/1, KNX Group address to read/write to. It can be overridden by passing an input msg with * ```javascriptmsg.destination```.
+  > Group Address. Example 0/0/1, KNX Group address to read/write to. It can be overridden by passing an input msg with * 
+```javascript
+msg.destination
+```.
 
 * **Datenpunkt**
 
-  > KNX datapoint type (DPT). It can be overridden by * ```javascriptmsg.dpt```.</dd>
+  > KNX datapoint type (DPT). It can be overridden by * 
+```javascript
+msg.dpt
+```.</dd>
 
 * **Universalmodus (alle Gruppenadressen lesen)**
 
@@ -36,18 +42,39 @@
 
 * **Passthrough eingang msg**
 
-  > * ```javascriptNo```: the input message will not be passed to the.<br/>
-  > * ```javascriptYes```: the input message will be merged with the output message.<br/>
-  > * ```javascriptYes, but put the input msg into msg.inputmessage property of the output message```: the input message will be merged with the output message, but into a separate msg.inputmessage property. This is useful if the input message has property names in conflict with the knx-ultimte output message properties.
+  > * 
+```javascript
+No
+```: the input message will not be passed to the.<br/>
+  > * 
+```javascript
+Yes
+```: the input message will be merged with the output message.<br/>
+  > * 
+```javascript
+Yes, but put the input msg into msg.inputmessage property of the output message
+```: the input message will be merged with the output message, but into a separate msg.inputmessage property. This is useful if the input message has property names in conflict with the knx-ultimte output message properties.
 
 ### AUSGANG (sendet ein Telegramm an den KNX-Bus)
 
 * **Ausgabetyp**
 
-  > * ```javascriptSchreiben```:<br/> the node will send the payload to the KNX bus as a 'write' message (standard). <br/>
-  > * ```javascriptAntworten```:<br/> the node will send the payload to the KNX bus as a 'response' message (in case you wish to create your own 'response', in response to a read request).<br/>
-  > * ```javascriptLesen```:<br/> Der Knot sendet eine Leseanforderung an den KNX-Bus (Sie erwarten dann ein Telegramm vom Typ "Antwort" vom abgefragten Gerät). Sie können alles als Payload übergeben. Es spielt keine Rolle, wir kümmern uns nicht um Payload.<br/>
-  > * ```javascriptKeine Zusendung. Nur Update (aktualisiert den Wert ohne ein Telegram auf den KNX Bus zu senden)```:<br/> es wird nichts an den KNX BUS gesendet. Nur den Payload aller Knoten, die zur gleichen Gruppenadresse gehören, werden aktualisiert. Dies ist bei virtuellen Geräten hilfreich. Bitte beachten Sie dazu die Beispiele im Wiki.<br/>
+  > * 
+```javascript
+Schreiben
+```:<br/> the node will send the payload to the KNX bus as a 'write' message (standard). <br/>
+  > * 
+```javascript
+Antworten
+```:<br/> the node will send the payload to the KNX bus as a 'response' message (in case you wish to create your own 'response', in response to a read request).<br/>
+  > * 
+```javascript
+Lesen
+```:<br/> Der Knot sendet eine Leseanforderung an den KNX-Bus (Sie erwarten dann ein Telegramm vom Typ "Antwort" vom abgefragten Gerät). Sie können alles als Payload übergeben. Es spielt keine Rolle, wir kümmern uns nicht um Payload.<br/>
+  > * 
+```javascript
+Keine Zusendung. Nur Update (aktualisiert den Wert ohne ein Telegram auf den KNX Bus zu senden)
+```:<br/> es wird nichts an den KNX BUS gesendet. Nur den Payload aller Knoten, die zur gleichen Gruppenadresse gehören, werden aktualisiert. Dies ist bei virtuellen Geräten hilfreich. Bitte beachten Sie dazu die Beispiele im Wiki.<br/>
   
 
 * **Payload nur bei Änderung an den KNX-BUS senden (RBE-Filter)**
@@ -75,8 +102,17 @@
 
 * **Auf das Lesen von Gruppenadressen reagieren**
 
-  > When checked, received read requests will be notified, this can be used to create your own response with a <i>Output Type</i> set to 'Response'. Messages for received **read** requests have a * ```javascriptmsg.payload``` and
-  > * ```javascriptmsg.knx.rawValue``` with value * ```javascriptnull```.
+  > When checked, received read requests will be notified, this can be used to create your own response with a <i>Output Type</i> set to 'Response'. Messages for received **read** requests have a * 
+```javascript
+msg.payload
+``` and
+  > * 
+```javascript
+msg.knx.rawValue
+``` with value * 
+```javascript
+null
+```.
 
 * **Node Werte automatisch als Antwort auf den KNX-Bus senden**
   > Only enabled if "Universalmodus (alle Gruppenadressen lesen)" is not selected, it works in conjunction with **Auf das Lesen von Gruppenadressen reagieren** . When checked, whenever the node receives a read request from bus, it sends a response to the KNX Bus with the stored payload value. If the value is unknown/not initialized, it sends a default value you've selected in the text box.
@@ -108,7 +144,9 @@ This section allow you to manipulate the value coming from KNX BUS and to output
 # MESSAGE OUTPUT FROM THE NODE SET AS DEVICE (Default)
 
 Supposing you provided a Group Address and a Datapoint to the node, either manually or with auto populating fields by selecting your device from the device's list after you've importet the ETS file.<br/>
+
 ```javascript
+
 msg = {
     topic: "0/1/2" // (Contains the node's topic, for example "MyTopic". If the node's topic is not set, contains the Group Address, for example "0/1/2")
     payload: false 
@@ -126,6 +164,7 @@ msg = {
             0: 0x0 // (This is the RAW undecoded value)
     }} ,
     emulate : true // Befindet sich das Gateway im Simulationsmodus (siehe Gateway-Dokumentation), ist diese Property ansonsten nicht vorhanden.
+
 ```
 <br/>
 
@@ -134,7 +173,9 @@ Here you have 2 options: import ETS cvs file or not. <br/>
 Importing your ETS file is the <b>aboslute suggested method</b>. If you import your ETS file, the node will do the datapoint decoding automatically and gives you the device name as well.<br/>
 If you do not import the ETS, the node will output the RAW telegram and it tries to decode it as well.<br/>
 
+
 ```javascript
+
 msg = {
     topic: "0/1/2" // (Contains the Group Address of the incoming telegram)
     payload: false // (Automatically decoded telegram. If you've <b>not imported the ETS file</b>, the node will try to decode the telegram <b>but you can obtain an erroneus value</b>)
@@ -151,6 +192,7 @@ msg = {
             0: 0x0 // (This is the RAW undecoded value)
     }},
     emulate : true // Befindet sich das Gateway im Simulationsmodus (siehe Gateway-Dokumentation), ist diese Property ansonsten nicht vorhanden.
+
 ```
 <br/>
 
@@ -158,7 +200,9 @@ msg = {
 
 Here you'll find a sample of [Virtual Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Virtual-Device)
 
+
 ```javascript
+
  {
    topic: '5/0/1',
    payload: true,
@@ -167,7 +211,8 @@ Here you'll find a sample of [Virtual Device](https://github.com/Supergiovane/no
    eventdesc: "The value has been updated from another node and hasn't been received from KNX BUS",
    previouspayload: true
  }
- ```
+ 
+```
 
 ---
 
@@ -190,7 +235,9 @@ For example, true/false/21/"Hello". Set the payload you want to send to the KNX 
 "GroupValue_Response": sends a response telegram to the KNX BUS.<br/>
 "Update_NoWrite": sends nothings to the KNX BUS, just updates the internal value of the KNX-Ultimate node. This is useful if you wanna only store the value into the node and read it later with a read request.<br/>
 CAUTION: in case of *msg.event = "Update_NoWrite"* all nodes with the same group address will emit to the flow a msg like this:
+
 ```javascript
+
 {
   topic: '5/0/1',
   payload: true,
@@ -199,6 +246,7 @@ CAUTION: in case of *msg.event = "Update_NoWrite"* all nodes with the same group
   eventdesc: "The value has been updated from another node and hasn't been received from KNX BUS",
   previouspayload: true
 }
+
 ```
 If you wish to issua a "read" command, please use "readstatus" instead (see below).<br/>
 
@@ -228,40 +276,55 @@ It's possible to programmatically change the KNX-Ultimate node configuration, by
 You can more samples [here](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 **TURN ON A LAMP** <br/>
+
 ```javascript
+
 // Example of a function that sends a message to the KNX-Ultimate
 msg.payload = true; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
+
 ```
 
 **ABSOLUTE DIM A LAMP** <br/>
+
 ```javascript
+
 // Example of a function that sends a message to the KNX-Ultimate
 msg.payload = 30; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
+
 ```
 
 **SEND TEXT TO A DISPLAY** <br/>
+
 ```javascript
+
 // Example of a function that sends a message to the KNX-Ultimate
 msg.payload = "Output Tem. 35°C"; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
+
 ```
 
 **READ THE STATUS OF THE WASHING MACHINE** <br/>
+
 ```javascript
+
 // Example of a function that sends a read status message to the KNX-Ultimate
 // Issues a read request to the KNX bus. You'll expect a 'response' from the bus. You need to select the **React to event GroupValue response** option.
 // The node will react to the KNX Response telegram coming from the BUS.
 msg.readstatus = true; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
+
 ```
 
 **UPDATE THE NODE VALUE WITHOUT SENDING IT TO THE BUS** <br/>
+
 ```javascript
+
 msg.event = "Update_NoWrite";
 msg.payload = true;
 return msg;
+
 ```
 
 **SEND RAW VALUE TO THE BUS** <br/>
@@ -269,7 +332,9 @@ return msg;
 To send a RAW buffer value to the KNX bus, use the ***writeraw*** and ***bitlenght*** properties of the msg input.<br/>
 In this case, the *Datapoint* you set in the property window will be ignored.<br/>
 Slap a function node in front of knx-ultimate and paste his code:
+
 ```javascript
+
 //  If you encode the values by yourself, you can write raw buffers with writeraw.
 // The bitlenght is necessary for datapoint types where the bitlenght does not equal the buffers bytelenght * 8. This is the case for dpt 1 (bitlength 1), 2 (bitlenght 2) and 3 (bitlenght 4).
 // Write raw buffer to a groupaddress with dpt 1 (e.g light on = value true = Buffer<01>) with a bitlength of 1
@@ -282,6 +347,7 @@ return msg;
 // msg.writeraw = Buffer.from('0730', 'hex');
 // msg.bitlenght = 1;
 // return msg;
+
 ```
 
 ## CONTROLLING KNX DEVICES WITH THE NODE SET TO "Universal mode (listen to all Group Addresses)"
@@ -290,32 +356,41 @@ Importing your ETS file is the <b>aboslute suggested method</b>. If you import y
 If you do not import the ETS csv, you need to pass the datapoint type to the node as well.<br/>
 
 **TURN OFF A LAMP <u>WITH</u> ETS FILE IMPORTED** <br/>
+
 ```javascript
+
 // Example of a function that sends a message to the KNX-Ultimate
 msg.event = "GroupValue_Write";
 msg.destination = "0/0/1"; // Set the destination 
 msg.payload = false; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
+
 ```
 
 **TURN OFF A LAMP <u>WITHOUT</u> ETS FILE IMPORTED** <br/>
+
 ```javascript
+
 // Example of a function that sends a message to the KNX-Ultimate
 msg.event = "GroupValue_Write";
 msg.destination = "0/0/1"; // Set the destination 
 msg.dpt = "1.001"; 
 msg.payload = false; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
+
 ```
 
 **READ THE STATUS OF ALL KNX DEVICES <u>WITH</u> ETS FILE IMPORTED** <br/>
 You cannot issue a read request to all groups if you doesn't import your ETS file, because the node cannot know to wich devices to send the read request.
+
 ```javascript
+
 // Example of a function that sends a read status message to the KNX-Ultimate
 // Issues a read request to the KNX bus. You'll expect a 'response' from the bus. You need to select the **React to event GroupValue response** option.
 // The node will react to the KNX Response telegram coming from the BUS.
 msg.readstatus = true; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
 return msg;
+
 ```
 
 ## SIEHE AUCH

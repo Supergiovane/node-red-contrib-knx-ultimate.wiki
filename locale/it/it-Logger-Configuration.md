@@ -61,11 +61,14 @@ Inoltre, conta i telegrammi in un periodo di tempo prestabilito.
 
 Puoi salvare il payload sul filesystem o, per esempio, puoi inviarlo ad un server FTP. Successivamente lo puoi leggere con la diagnostica di ETS.
 
+
 ```javascript
+
 msg = {
         topic:"MyLogger" 
         payload: "CommunicationLog xmlns=http://knx.org/xml/telegrams/01 Telegram Timestamp=2020-03-27T07:32:39.470Z Service=L_Data.ind...." (Rappresenta la stringa contenente tutto il file XML di ETS)
     } 
+
 ```
 <br/>
 
@@ -74,13 +77,16 @@ msg = {
 
 Messaggio emesso dal nodo ad ogni conteggio:
 
+
 ```javascript
+
 msg = {
         topic:"",
         payload:10,
         countIntervalInSeconds:5,
         currentTime:"25/10/2021, 11:11:44"
     } 
+
 ```
 <br/>
 <br/>
@@ -94,50 +100,68 @@ Puoi controllare il logger attraverso dei messaggi in ingresso.
 ## File compatibile con diagnostica ETS
 
 **AVVIA TIMER** <br/>
+
 ```javascript
+
 // Avvia il timer
 msg.etsstarttimer = true;
 return msg;
+
 ```
 
 **FERMA IL TIMER ETS** <br/>
+
 ```javascript
+
 // Ferma il timer
 msg.etsstarttimer = false;
 return msg;
+
 ```
 
 **INVIA SUBITO IL PAYLOAD** <br/>
+
 ```javascript
+
 // Invia subito il payload con l'XML, poi riattiva il timer (nel caso il timer fosse attivo)
 msg.etsoutputnow = true;
 return msg;
+
 ```
 
 
 ## CONTEGGIO TELEGRAMMI KNX
 
 **AVVIA TIMER** <br/>
+
 ```javascript
+
 // Avvia il timer
 msg.telegramcounterstarttimer = true;
 return msg;
+
 ```
 
 <br/>
 
 **FERMA IL TIMER** <br/>
+
 ```javascript
+
 // Ferma il timer
 msg.telegramcounterstarttimer = false;
 return msg;
+
 ```
 
 **INVIA SUBITO IL PAYLOAD** <br/>
+
 ```javascript
+
 // Invia subito il payload con in conteggio dei telegrammi
 msg.telegramcounteroutputnow = true;
 return msg;
+
 ```
 
 

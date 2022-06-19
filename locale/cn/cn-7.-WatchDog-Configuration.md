@@ -69,7 +69,9 @@
 
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/7.-WatchDog-Configuration" target="_blank">Please see here.</a>
 
+
 ```javascript
+
 msg = {
         type:"BUSError" 
         checkPerformed: "Ethernet" for basic check, or "Eth+KNX" for full check. 
@@ -77,12 +79,15 @@ msg = {
         payload: true
         description: 
     } 
+
 ```
 <br/>
 
 **如果 KNX-Ultimate 节点之一出现问题**
 
+
 ```javascript
+
 msg = {
         type:"NodeError" 
         checkPerformed: "Self KNX-Ultimate node reporting a red color status"
@@ -97,12 +102,15 @@ msg = {
 
         }
     }
+
 ```
 <br/>
 
 **通过 setGatewayConfig 调用新的网关配置**
 
+
 ```javascript
+
 msg = {
         type:"setGatewayConfig" 
         checkPerformed: "The Watchdog node changed the gateway configuration."
@@ -111,12 +119,15 @@ msg = {
         description: "New Config issued to the gateway. IP:224.0.23.12 Port:3671 PhysicalAddress:15.15.1 BindLocalInterface:Auto"
         completeError:""
     }
+
 ```
 <br/>
 
 **强制连接/断开**
 
+
 ```javascript
+
 msg = {
         type:"connectGateway" 
         checkPerformed: "The Watchdog issued a connection/disconnection to the gateway."
@@ -125,6 +136,7 @@ msg = {
         description: "Connection"
         completeError:""
     } 
+
 ```
 <br/>
 
@@ -139,15 +151,21 @@ msg = {
 要启动和停止看门狗，您可以将其作为消息传递给节点<br/>
 
 **启用开门狗节点** <br/>
+
 ```javascript
+
 msg.start = true;
 return msg;
+
 ```
 
 **停止开门勾结点** <br/>
+
 ```javascript
+
 msg.start = false;
 return msg;
+
 ```
 
 
@@ -159,7 +177,9 @@ return msg;
 所有的参数都是可选项 <br/>
  <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog" target="_blank">参考案例</a>.
 
+
 ```javascript
+
 // IP: KNX路由器或者KNX接口的IP地址
 // Port: KNX路由器或者KNX接口的端口号
 // PhysicalAddress: KNX路由器或者KNX接口的IP物理地址 (这不是组地址，这是指示 KNX 中的安装物理设备的物理地址)
@@ -168,31 +188,41 @@ return msg;
 // 所有的参数都是可选项
 msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindToEthernetInterface:"Auto", Protocol:"Multicast"};
 return msg;
+
 ```
 
 所有属性都是可选的。比如，只改变IP:
 
+
 ```javascript
+
 // IP: 填写你的KNX路由器或者KNX接口的IP地址
 msg.setGatewayConfig={IP:"224.0.23.12"};
 return msg;
+
 ```
 
 
 **强制网关断开连接并禁用自动重新连接尝试** <br/>
 
+
 ```javascript
+
 
 msg.connectGateway = false;
 return msg;
+
 ```
 
 **强制网关连接并启用自动重新连接尝试** <br/>
 
+
 ```javascript
+
 
 msg.connectGateway = true;
 return msg;
+
 ```
 
 

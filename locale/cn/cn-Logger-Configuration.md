@@ -64,11 +64,14 @@
 
 您可以使用文件节点将这些信息保存到文件系统，或者也可以将其发送到例如 FTP 服务器。
 
+
 ```javascript
+
 msg = {
         topic:"MyLogger" 
         payload: "CommunicationLog xmlns=http://knx.org/xml/telegrams/01 Telegram Timestamp=2020-03-27T07:32:39.470Z Service=L_Data.ind...." (A String containing the XML file)
     } 
+
 ```
 <br/>
 
@@ -76,13 +79,16 @@ msg = {
 
 每次计数，节点都会发出这样的电报:
 
+
 ```javascript
+
 msg = {
         topic:"",
         payload:10,
         countIntervalInSeconds:5,
         currentTime:"25/10/2021, 11:11:44"
     } 
+
 ```
 <br/>
 
@@ -97,22 +103,31 @@ msg = {
 ## ETS XML 兼容总线监控文件
 
 **启动定时器** <br/>
+
 ```javascript
+
 msg.etsstarttimer = true;
 return msg;
+
 ```
 
 **停止定时器** <br/>
+
 ```javascript
+
 msg.etsstarttimer = false;
 return msg;
+
 ```
 
 **立即把记录的数据发送到文件** <br/>
+
 ```javascript
+
 // 输出记录的数据。 也重新启动计时器（如果计时器处于活动状态）
 msg.etsoutputnow = true;
 return msg;
+
 ```
 
 
@@ -120,24 +135,33 @@ return msg;
 ## KNX 电报计数
 
 **开始计时器** <br/>
+
 ```javascript
+
 // 启动计时器
 msg.telegramcounterstarttimer = true;
 return msg;
+
 ```
 
 **停止计时器** <br/>
+
 ```javascript
+
 // 定制计时器
 msg.telegramcounterstarttimer = false;
 return msg;
+
 ```
 
 **立即输出电报计数消息** <br/>
+
 ```javascript
+
 // Output payload. 
 msg.telegramcounteroutputnow = true;
 return msg;
+
 ```
 
 

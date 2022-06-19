@@ -12,11 +12,17 @@
 
 - **组地址.**
 
-  > 组地址。 示例 0/0/1，要读/写的 KNX 组地址。也可以通过传递输入 msg 来覆盖它 ```javascriptmsg.destination```.
+  > 组地址。 示例 0/0/1，要读/写的 KNX 组地址。也可以通过传递输入 msg 来覆盖它 
+```javascript
+msg.destination
+```.
 
 - **数据类型**
 
-  > KNX 定义的数据类型 (DPT). 可以通过使用 ```javascriptmsg.dpt``` 自定义组地址.</dd>
+  > KNX 定义的数据类型 (DPT). 可以通过使用 
+```javascript
+msg.dpt
+``` 自定义组地址.</dd>
 
 - **通用模式（监听所有组地址）**
 
@@ -36,24 +42,54 @@
 
 - **输入直通**
 
-  > * ```javascriptNO```: 输入的信息不会直通到输出<br/>
-  > * ```javascriptYes```: 输入的信息会直通到输出<br/>
-  > * ```javascriptYes, 但将输入消息放入输出消息的 msg.inputmessage 属性中```: 输入消息将与输出消息合并，但会合并到单独的 msg.inputmessage 属性中。 如果输入消息的属性名称与 knx-ultimte 输出消息属性冲突，这将非常有用。
+  > * 
+```javascript
+NO
+```: 输入的信息不会直通到输出<br/>
+  > * 
+```javascript
+Yes
+```: 输入的信息会直通到输出<br/>
+  > * 
+```javascript
+Yes, 但将输入消息放入输出消息的 msg.inputmessage 属性中
+```: 输入消息将与输出消息合并，但会合并到单独的 msg.inputmessage 属性中。 如果输入消息的属性名称与 knx-ultimte 输出消息属性冲突，这将非常有用。
 
 
 ### 输出（发送 KNX 数据报至总线）
 
 - **输出类型**
 
-  > * ```javascript写入```:<br/> 节点会将```javascriptmsg.payload```作为“写入”消息（标准）发送到 KNX 总线。 <br/>
-  > * ```javascript响应```:<br/> 节点会将 ```javascriptmsg.payload``` 作为“响应”消息发送到 KNX 总线（如果您希望创建自己的“响应”，以响应读取请求）。<br/>
-  > * ```javascript读取```:<br/> 节点将向 KNX 总线发送“读取”请求（然后您将期望来自被查询设备的“响应”类型的电报）。<br/>
-  > * ```javascript没有输出. 仅更新（更新值而不向 KNX 总线发送任何电报）```：<br/>不会向 KNX 总线发送任何内容。 只有属于同一组地址的所有节点的数据才会被更新。 这在虚拟设备中很有用。 请参阅 wiki 中的示例。<br/>
+  > * 
+```javascript
+写入
+```:<br/> 节点会将
+```javascript
+msg.payload
+```作为“写入”消息（标准）发送到 KNX 总线。 <br/>
+  > * 
+```javascript
+响应
+```:<br/> 节点会将 
+```javascript
+msg.payload
+``` 作为“响应”消息发送到 KNX 总线（如果您希望创建自己的“响应”，以响应读取请求）。<br/>
+  > * 
+```javascript
+读取
+```:<br/> 节点将向 KNX 总线发送“读取”请求（然后您将期望来自被查询设备的“响应”类型的电报）。<br/>
+  > * 
+```javascript
+没有输出. 仅更新（更新值而不向 KNX 总线发送任何电报）
+```：<br/>不会向 KNX 总线发送任何内容。 只有属于同一组地址的所有节点的数据才会被更新。 这在虚拟设备中很有用。 请参阅 wiki 中的示例。<br/>
   
 
 - **仅在更改时才将数据发送到 KNX 总线（RBE 过滤器）**
 
-  > RBE (异常报告) 过滤器，仅当数据发生变化时才传递数据。 仅当接收到的```javascriptmsg.payload```与当前值不同时，设备节点才会写入到 KNX 总线。 例如，如果厨房灯亮起 (true) 并且您再次向节点发送 msg.payload=true ，则该值将不会再次写入总线。 这对于避免发生数据循环很有用。
+  > RBE (异常报告) 过滤器，仅当数据发生变化时才传递数据。 仅当接收到的
+```javascript
+msg.payload
+```与当前值不同时，设备节点才会写入到 KNX 总线。 例如，如果厨房灯亮起 (true) 并且您再次向节点发送 msg.payload=true ，则该值将不会再次写入总线。 这对于避免发生数据循环很有用。
 
 
 ### 输入 (监听来自 KNX 总线的数据报)
@@ -110,7 +146,9 @@
 
 假设已经给节点填好了组地址和数据类型，下面是节点接收消息的模板
 
+
 ```javascript
+
 msg = {
     topic: "0/1/2" // (节点的主题，如果没有设置则为组地址)
     payload: false 
@@ -128,7 +166,8 @@ msg = {
             0: 0x0 // (这是未解析的数据)
     }},
     emulate : true // 如果网关地址填写的是emulate，则这里是true
- ```
+ 
+```
 <br/>
 
 ## 从设备节点接收消息 "通用模式 (监听所有组地址)"
@@ -136,7 +175,9 @@ msg = {
  <b>强烈建议</b>导入群组文件。 如果导入文件以后，节点会自动解析设备的名称和数据类型，看起来更加直观<br/>
 如果没有导入，节点不会解析数据，只显示输出结果，这样就很混乱，不知道这个数据代表什么意义<br/>
 
+
 ```javascript
+
 msg = {
     topic: "0/1/2" // (Contains the Group Address of the incoming telegram)
     payload: false // (Automatically decoded telegram. If you've <b>not imported the ETS file</b>, the node will try to decode the telegram <b>but you can obtain an erroneus value</b>)
@@ -153,14 +194,17 @@ msg = {
             0: 0x0 // (This is the RAW undecoded value)
     }},
     emulate : true // If the gateway is in simulation mode (see the gateway documentation), otherwise this property is not present.
- ```
+ 
+```
 <br/>
 
 ## 输出信息到虚拟设备
 
 这是一个案例 [Virtual Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Virtual-Device)
 
+
 ```javascript
+
  {
    topic: '5/0/1',
    payload: true,
@@ -169,7 +213,8 @@ msg = {
    eventdesc: "The value has been updated from another node and hasn't been received from KNX BUS",
    previouspayload: true
  }
- ```
+ 
+```
 
 
 ---
@@ -191,7 +236,9 @@ msg = {
 "GroupValue_Response": 发送一个响应数据到总线<br/>
 "Update_NoWrite": 不发送消息到总线上，只更新节点的消息<br/>
 注意: 如果使用 *msg.event = "Update_NoWrite"* 具有相同组地址的节点都会写流程发送出这样的消息:
+
 ```javascript
+
 {
   topic: '5/0/1',
   payload: true,
@@ -200,6 +247,7 @@ msg = {
   eventdesc: "The value has been updated from another node and hasn't been received from KNX BUS",
   previouspayload: true
 }
+
 ```
 如果你想发送“读取”的消息，请使用“读取状态”（见下文）。<br/>
 
@@ -230,28 +278,40 @@ msg = {
 [这里有更多得案例](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 **开灯** <br/>
+
 ```javascript
+
 msg.payload = true; 
 return msg;
+
 ```
 
 **绝对调光** <br/>
+
 ```javascript
+
 msg.payload = 30; 
 return msg;
+
 ```
 
 **发送文本消息到显示界面** <br/>
+
 ```javascript
+
 msg.payload = "Output Tem. 35°C"; 
 return msg;
+
 ```
 
 **读取状态** <br/>
+
 ```javascript
+
 // 你需要勾选 **反馈响应事件** 的选项，这样才会从总线上收到响应的消息.
 msg.readstatus = true;
 return msg;
+
 ```
 
 **向总线发送原始值（RAW DATA）** <br/>
@@ -259,7 +319,9 @@ return msg;
 如果要发送原始数据到总线上, 在发送的消息内需要使用 ***writeraw*** 和 ***bitlenght*** 属性。<br/>
 在这个案例中, 在属性窗口中设置的 *数据类型* 将被忽略<br/>
 在knx-ultimate前面放置一个函数节点，粘贴下面的代码:
+
 ```javascript
+
 // 对于 bitlenght 不等于缓冲区 bytelenght * 8 的数据点类型，bitlenght 是必需的。 dpt 1（bitlength 1）、2（bitlenght 2）和 3（bitlenght 4）。
 // 将原始缓冲区写入位长为 1 的 dpt 为 1 的组地址（例如开灯 = true = Buffer<01>）
 msg.event = "GroupValue_Write";
@@ -273,38 +335,51 @@ msg.event = "GroupValue_Write";
 // msg.writeraw = Buffer.from('0730', 'hex');
 // msg.bitlenght = 1;
 // return msg;
+
 ```
 
 **只更新节点的数据不发送到总线上** <br/>
+
 ```javascript
+
 msg.event = "Update_NoWrite";
 msg.payload = true;
 return msg;
+
 ```
 
 ## 将节点设置为“通用模式”控制 KNX 设备（监听所有组地址）
 有两种案例，一种是导入ETS CSV文件的，另一种是没有导入. <br/>
 
 **在导入ETS CSV文件关灯的案例** <br/>
+
 ```javascript
+
 msg.destination = "0/0/1"; 
 msg.payload = false; 
 return msg;
+
 ```
 
 **在没导入ETS CSV文件关灯的案例** <br/>
+
 ```javascript
+
 msg.destination = "0/0/1"; 
 msg.dpt = "1.001"; 
 msg.payload = false; 
 return msg;
+
 ```
 
 **在导入ETS CSV文件读取所有设备节点的案例** <br/>
 如果不导入 ETS CSV文件，则无法向所有组发出读取请求，因为节点无法知道要向哪个设备发送读取请求。
+
 ```javascript
+
 msg.readstatus = true; 
 return msg;
+
 ```
 
 

@@ -10,7 +10,9 @@
 
 > 根据您的设置调整节点并设置**文件节点的路径**
 
+
 ```javascript
+
 [
     {
         "id": "b8e9e444.0af1f",
@@ -66,5 +68,6 @@
         "localEchoInTunneling": true
     }
 ]
+
 ```
 </details>

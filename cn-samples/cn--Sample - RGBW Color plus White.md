@@ -7,9 +7,12 @@
 创建一个函数节点并且将下面的内容粘贴到节点里。<br/>
 
 **设置 RGBW, DPT 251.600**
+
 ```javascript
+
 // 每一种颜色的数据范围都是0-255, the latest 4 bits in range 0 to 1
 // red:0-255, green:0-255, blue:0-255, white:0-255, mR:0-1, mG:0-1, mB:0-1, mW:0-1
 msg.payload={red:90, green:200, blue:30, white:120, mR:1, mG:1, mB:1, mW:1};
 return msg;
+
 ```

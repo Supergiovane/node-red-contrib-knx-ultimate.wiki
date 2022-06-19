@@ -60,7 +60,9 @@
 输出3: 该节点发出一条仅包含最后一个警报设备的消息。<br/>
 
 **输出1**
+
 ```javascript
+
 msg = {
     "topic":"0/1/12",
     "count":3, // 总共报警的设备
@@ -68,10 +70,13 @@ msg = {
     "longdevicename":"Bedroom main window",
     "payload":true
 }
+
 ```
 
 **输出2**
+
 ```javascript
+
 msg = {
     "topic":"door, 0/0/11, 0/1/2, 0/0/9",
     "devicename":"Main Door, Applique soggiorno, Applique taverna, Luce studio",
@@ -79,10 +84,13 @@ msg = {
     "count":4,
     "payload":true
     }
+
 ```
 
 **输出3**
+
 ```javascript
+
 msg = {
     "topic":"0/1/12",
     "count":3, // 总共报警的设备
@@ -90,12 +98,15 @@ msg = {
     "longdevicename":"Bedroom main window",
     "payload":true
 }
+
 ```
 
 所有设备都处于未报警状态时的传出消息
 
 **输出1, 输出2, 输出3**
+
 ```javascript
+
 msg = {
     "topic":"",
     "count":0,
@@ -103,6 +114,7 @@ msg = {
     "longdevicename":"",
     "payload":false
 }
+
 ```
 
 <br/>
@@ -110,11 +122,17 @@ msg = {
 
 ## 向节点发送消息
 
-```javascriptmsg.readstatus = true```
+
+```javascript
+msg.readstatus = true
+```
 
 读取属于列表的每个设备的值。
 
-```javascriptmsg.start = true```
+
+```javascript
+msg.start = true
+```
 
 所有收到警报的设备的发送周期开始。 循环以最后一个发出警报的设备结束。 要重复循环，请再次发送此入站消息。
 
@@ -124,11 +142,14 @@ msg = {
 
 要更新自定义设备的 true/false 值，您可以发送此入站消息
 
+
 ```javascript
+
 msg = {
     "topic":"door",
     "payload":true // false是重置报警设备
 }
+
 ```
 
 <br/>

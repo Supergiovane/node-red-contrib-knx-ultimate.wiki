@@ -9,23 +9,29 @@
 然后添加一个函数节点，并粘贴这段代码<br/>
 
 **增加亮度**
+
 ```javascript
+
 // 参数“data”表示调光命令的相对量（调光多少）
 // 参数“data”的取值是0-7
 // 参数 decr_incr:1 增加亮度
 // 参数 decr_incr:0 减少亮度
 msg.payload={decr_incr: 1, data: 5};
 return msg;
+
 ```
 
 **减少亮度**
+
 ```javascript
+
 // 参数“data”表示调光命令的相对量（调光多少）
 // 参数“data”的取值是0-7
 // 参数 decr_incr:1 增加亮度
 // 参数 decr_incr:0 减少亮度
 msg.payload={decr_incr: 0, data: 5};
 return msg;
+
 ```
 
 ## 绝对调光
@@ -34,8 +40,11 @@ return msg;
 然后在此节点前面增加一个函数节点，并且把以下内容粘贴到函数节点里<br/>
 
 **设置灯光的绝对亮度值**
+
 ```javascript
+
 msg.payload=50; // 可以输入0-100之间的整数
 return msg;
+
 ```
 

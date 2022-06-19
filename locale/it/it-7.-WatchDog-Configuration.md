@@ -66,7 +66,9 @@ Il nodo WatchDog emette un messaggio ogni volta che riceve un errore da uno dei 
 
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-7.-WatchDog-Configuration" target="_blank">Guarda qui.</a>
 
+
 ```javascript
+
 msg = {
         type:"BUSError" 
         checkPerformed: "Ethernet" per il controllo base, o "Eth+KNX" per il controllo completo. 
@@ -74,12 +76,15 @@ msg = {
         payload: true
         description: // (descrizione dell'errore)
     }
+
 ```
 <br/>
 
 **In caso di errore di uno dei nodi KNX-Ultimate**
 
+
 ```javascript
+
 msg = {
         type:"NodeError" 
         checkPerformed: "Self KNX-Ultimate node reporting a red color status"
@@ -94,12 +99,15 @@ msg = {
 
         }
     } 
+
 ```
 <br/>
 
 **In caso di nuova impostazione del gateway, usanto il messaggio msg.setGatewayConfig**
 
+
 ```javascript
+
 msg = {
         type:"setGatewayConfig" 
         checkPerformed: "The Watchdog node changed the gateway configuration."
@@ -108,12 +116,15 @@ msg = {
         description: "New Config issued to the gateway. IP:224.0.23.12 Port:3671 PhysicalAddress:15.15.1 BindLocalInterface:Auto"
         completeError:""
     } 
+
 ```
 <br/>
 
 **In caso di fozatura connessione/disconnessione del gateway**
 
+
 ```javascript
+
 msg = {
         type:"connectGateway" 
         checkPerformed: "The Watchdog issued a connection/disconnection to the gateway."
@@ -122,6 +133,7 @@ msg = {
         description: "Connection"
         completeError:""
     } 
+
 ```
 <br/>
 
@@ -136,17 +148,23 @@ Il nodo WatchDog accetta msg di input ed emette msg di output. Di seguito, una s
 Per avviare ed arrestare il watchdog, devi utilizzare:<br/>
 
 **AVVIO WATCHDOG** <br/>
+
 ```javascript
+
 // Avvio del WatchDog
 msg.start = true;
 return msg;
+
 ```
 
 **ARRESTO WATCHDOG** <br/>
+
 ```javascript
+
 // Arresto del WatchDog
 msg.start = false;
 return msg;
+
 ```
 
 
@@ -158,7 +176,9 @@ Fai attenzione: se riavvii node-red, le nuove impostazioni vengono ripristinate 
 TUTTI i parametri sono OPZIONALI <br/>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog" target="_blank"> vedi qui per altri esempi. </a>
 
+
 ```javascript
+
 
 // IP: IP of your KNX/IP Router or Interface
 // Port: Port of your KNX/IP Router or Interface
@@ -169,31 +189,41 @@ TUTTI i parametri sono OPZIONALI <br/>
 
 msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindToEthernetInterface:"Auto", Protocol:"Multicast"};
 return msg;
+
 ```
 
 Tutte le proprietà sono opzionali. Se vuoi, per esempio, solamente modificare l'indirizzo IP:
 
+
 ```javascript
+
 
 // IP: IP of your KNX/IP Router or Interface
 msg.setGatewayConfig={IP:"224.0.23.12"};
 return msg;
+
 ```
 
 **FORZARE LA DISCONNESSIONE DEL GATEWAY E DISABILITARNE L'AUTORICONNESSIONE** <br/>
 
+
 ```javascript
+
 // Force the gateway's disconnection from the BUS and stop the reconnection's attempts.
 msg.connectGateway = false;
 return msg;
+
 ```
 
 **FORZARE LA CONNESSIONE DEL GATEWAY ED ABILITARNE L'AUTORICONNESSIONE** <br/>
 
+
 ```javascript
+
 // Force the gateway's connection to the BUS and activate the reconnection's attempts.
 msg.connectGateway = true;
 return msg;
+
 ```
 
 

@@ -3,41 +3,59 @@
 假设您从 **函数节点** 向设置了组地址和数据类型的 knx-ultimate 节点发送消息。<br/>
 
 **开关灯**
+
 ```javascript
+
 return {payload:true}
+
 ```
+
 ```javascript
+
 return {payload:false}
+
 ```
 
 **读取灯光状态**
+
 ```javascript
+
 return ({readstatus: true});
+
 ```
 > 你会收到一条从总线上发来的响应消息, 你可以使用knx-ultimate节点接收响应信息 [Please see the node config wiki](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/2.-Node-Configuration)
 
 假设在 **函数节点** 里向选中 **监听所有组地址** 和导入过 ETS csv 文件的 knx-ultimate 节点发送消息。
 
 **开关灯**
+
 ```javascript
+
 return ({
       payload: true,
       destination: "0/0/1"
     });
+
 ```
+
 ```javascript
+
 return ({
       payload: false,
       destination: "0/0/1"
     });
+
 ```
 
 **读取灯光状态**
+
 ```javascript
+
 return ({
       readstatus: true,
       destination: "0/0/1"
     });
+
 ```
 
 
@@ -48,7 +66,9 @@ return ({
 
 > 自行调整配置内容
 
+
 ```javascript
+
 "Group name"	"Address"	"Central"	"Unfiltered"	"Description"	"DatapointType"	"Security"
 "Attuatori luci"	"0/-/-"	""	""	"Attuatori luci"	""	"Auto"
 "Luci primo piano"	"0/0/-"	""	""	"Luci primo piano"	""	"Auto"
@@ -75,6 +95,7 @@ return ({
 "Scala LED cambiacolori RGB"	"0/0/21"	""	""	""	"DPST-1-1"	"Auto"
 "Bagno grande specchio brightness value"	"0/0/22"	""	""	""	"DPST-5-1"	"Auto"
 "Soggiorno luce (dim)"	"0/0/23"	""	""	"Soggiorno luce dim"	"DPST-3-7"	"Auto"
+
 ```
 
 </details>

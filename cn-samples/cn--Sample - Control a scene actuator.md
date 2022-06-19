@@ -14,7 +14,9 @@
 
 > 自行调整配置内容
 
+
 ```javascript
+
 [
     {
         "id": "35d7d4f5.61a1e4",
@@ -132,6 +134,7 @@
         "localEchoInTunneling": true
     }
 ]
+
 ```
 </details>
 
@@ -140,10 +143,13 @@
 <br/>
 
 **使用函数节点调用和保存场景的示例**
+
 ```javascript
+
 // 调用或保存场景，请使用这种消息模板 payload:{save_recall:0, scenenumber:2}
 // save_recall = 0 调用场景
 // save_recall = 1 保存场景
 // scenenumber 是你要调用的场景号
 return {payload:{save_recall:0, scenenumber:2}};
+
 ```
