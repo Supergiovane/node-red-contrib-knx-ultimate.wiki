@@ -36,10 +36,10 @@
 - **设备字段**
 
   > 第一个字段是组地址，第二个是数据类型，第三个是场景中此设备的默认值（这可以被 *scene save* 函数覆盖）。 下面是设备名称。<br/>如果想要实现延时功能，请在第一个字段中输入**wait**，在最后一个字段中输入数字，表示延时的时间（以毫秒为单位），例如 **2000** <br/>
-  > The **wait** command accept also values indicating seconds, minutes or hours.<br/>
-  > To set a value in seconds, add **s** after the numeric value, for example (**12s**)<br/>
-  > To set a value in minutes, add **m** after the numeric value, for example (**5m**)<br/>
-  > To set a value in hours, add **h** after the numeric value, for example (**1h**)<br/>
+  > **wait** 延时功能也支持秒，分钟，小时等单位，比如.<br/>
+  > 设置“秒”, 在数值后面添加**s** , 例如(**12s**)<br/>
+  > 设置“分钟”, 在数值后面添加**m** , 例如 (**5m**)<br/>
+  > 设置“小时”, 在数值后面添加**h** , 例如 (**1h**)<br/>
 
 - **删除按钮**
 
