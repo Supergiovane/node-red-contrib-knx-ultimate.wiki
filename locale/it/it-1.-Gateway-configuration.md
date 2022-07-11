@@ -11,7 +11,7 @@ Se usi un Router KNX/IP, lascia pure i valori predefiniti.
 
 * **Connessione KNX semplice**
 > Il nodo si connette ad un KNX Gateway di rete in modalità non sicura (questa è la connessione più semplice e più facile da configurare, ma non offre la crittografia dei telegrammi IP dal nodo Node-Red al Gateway KNX/IP). <br/>
-> * **IP**: Indirizzo IP unicast dell'interfaccia KNX/IP, oppure indirizzo multicast del router, il nodo rileverà automaticamente se l'indirizzo è unicast o multicast. **Sì ma in pratica, cosa devo inserire?** Se hai un'interfaccia KNX/IP, inserisci l'indirizzo fisico dell'interfaccia, ad esempio 192.168.1.22, altrimenti, se hai un router KNX/IP, digita l'indirizzo multicast di default 224.0.23.12.<br/> Digita **EMULATE** al posto dell'indirizzo, per simulare un gateway (in questo caso il nodo non comunicherà con il BUS KNX). Questa opzione è utile per fare simulazioni. <br/>
+> * **IP/Hostname**: Indirizzo IP unicast dell'interfaccia KNX/IP, oppure indirizzo multicast del router (puoi anche inserire un nome host al posto dell'IP), il nodo rileverà automaticamente se l'indirizzo è unicast o multicast. **Sì ma in pratica, cosa devo inserire?** Se hai un'interfaccia KNX/IP, inserisci l'indirizzo fisico dell'interfaccia, ad esempio 192.168.1.22, altrimenti, se hai un router KNX/IP, digita l'indirizzo multicast di default 224.0.23.12.<br/> Digita **EMULATE** al posto dell'indirizzo, per simulare un gateway (in questo caso il nodo non comunicherà con il BUS KNX). Questa opzione è utile per fare simulazioni. <br/>
 > * **Port**: Porta dell'interfaccia/router KNX/IP; default 3671.<br/>
 
 * **Connessione KNX sicura (FUNZIONE ATTIVA DA DICEMBRE 2021)**
