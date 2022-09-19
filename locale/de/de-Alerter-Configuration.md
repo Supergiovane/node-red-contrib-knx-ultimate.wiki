@@ -1,5 +1,5 @@
 <!-- <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/simple2.png" width="40%"><br/> -->
-## ALERTER KNOT KONFIGURATION
+## ALERTER KNOTEN KONFIGURATION
 
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
 <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Alerter-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
@@ -18,7 +18,7 @@ Auf der Beispielseite wird die Verwendung des Knotens erläutert. <br/>
 
 - **Name**
 
-> Knot Name.
+> Name des Knoten.
 
 - **Starttyp des Alarmierungszyklus**
 
@@ -33,11 +33,11 @@ Auf der Beispielseite wird die Verwendung des Knotens erläutert. <br/>
 Hier können Sie Geräte zur Überwachung hinzufügen. <br/>
 Geben Sie den Gerätenamen oder die Gruppenadresse ein. <br/>
 
-- **Bei Verbindung/Wiederverbindung je Gerat-Wert lesen**
+- **Bei Verbindung/Wiederverbindung je Gerät-Wert lesen**
 
-> Bei Verbindung/Wiederverbindung, alle Geräte der Liste werden gelesen und der Wert je Gerat wird aktualisiert.
+> Bei Verbindung/Wiederverbindung, alle Geräte der Liste werden gelesen und der Wert je Gerät wird aktualisiert.
 
-- **ADD button**
+- **ADD Button**
 
 > Fügen Sie der Liste eine Zeile hinzu.
 
@@ -45,7 +45,7 @@ Geben Sie den Gerätenamen oder die Gruppenadresse ein. <br/>
 
 > Das erste Feld ist die Gruppenadresse (Sie können aber auch einen beliebigen Text eingeben, den Sie für eingehende Nachrichten verwenden können, siehe Beispielseite), das zweite ist der Gerätename **(MAX 14 BUCHSTABE)**, das dritte ist der lange Gerätename.
 
-- **Entfern button**
+- **Entferne Button**
 
 > Entfernt ein Gerät aus der Liste.
 
@@ -56,9 +56,9 @@ Geben Sie den Gerätenamen oder die Gruppenadresse ein. <br/>
 
 ## MSG AUS DEM NODE
 
-PIN1: Der Knot sendet in auswählbaren Intervallen eine MSG für jedes alarmierte Gerät.<br/>
-PIN2: Der Knot gibt eine eindeutige MSG aus, die alle alarmierten Geräte enthält.<br/>
-PIN3: Der Knot sendet nur das letzte alarmierte Gerät.<br/>
+PIN1: Der Knoten sendet in auswählbaren Intervallen eine MSG für jedes alarmierte Gerät.<br/>
+PIN2: Der Knoten gibt eine eindeutige MSG aus, die alle alarmierten Geräte enthält.<br/>
+PIN3: Der Knoten sendet nur das letzte alarmierte Gerät.<br/>
 
 **PIN1**
 
@@ -67,9 +67,9 @@ PIN3: Der Knot sendet nur das letzte alarmierte Gerät.<br/>
 
 msg = {
     "topic":"0/1/12",
-    "count":3, // GESAMT Anzahl der alarmierten Geräte
-    "devicename":"bath Fenster",
-    "longdevicename":"Bath Nord Fenster",
+    "count":3, // Die Anzahl der alarmierten Geräte
+    "devicename":"Badezimmer Fenster",
+    "longdevicename":"Badezimmer Nordseite Fenster",
     "payload":true
 }
 
@@ -97,7 +97,7 @@ msg = {
 
 msg = {
     "topic":"0/1/12",
-    "count":3, // GESAMT Anzahl der alarmierten Geräte
+    "count":3, // Die Anzahl der alarmierten Geräte
     "devicename":"bath Fenster",
     "longdevicename":"Bath Nord Fenster",
     "payload":true
