@@ -185,7 +185,7 @@ return msg;
 // PhysicalAddress: KNX路由器或者KNX接口的IP物理地址 (这不是组地址，这是指示 KNX 中的安装物理设备的物理地址)
 // BindToEthernetInterface: "Auto" (for 自动探测) 或者为网络接口名, 例如 "en0".
 // Protocol: "TunnelUDP" or "TunnelTCP" or "Multicast"
-// importCSV: the ETS exported CSV or ESF
+// importCSV: the ETS exported CSV or ESF. Please see the text format in the Gateway Config Wiki Page and in the youtube video.. Please see the text format in the Gateway Config Wiki Page and in the youtube video.
 // All these parameters are optional
 
 msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindToEthernetInterface:"Auto", Protocol:"Multicast", importCSV:`"Group name"	"Address"	"Central"	"Unfiltered"	"Description"	"DatapointType"	"Security"
