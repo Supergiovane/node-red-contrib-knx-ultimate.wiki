@@ -185,9 +185,13 @@ TUTTI i parametri sono OPZIONALI <br/>
 // PhysicalAddress: Physical address your KNX/IP Router or Interface (this is not a Group Address, this is a physical address indicating the physical device in your KNX installation)
 // BindToEthernetInterface: "Auto" (for automatic detection) or the ethernet interface name, for example "en0".
 // Protocol: "TunnelUDP" o "TunnelTCP" o "Multicast"
+// importCSV: the ETS exported CSV or ESF
 // All these parameters are optional
 
-msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindToEthernetInterface:"Auto", Protocol:"Multicast"};
+msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindToEthernetInterface:"Auto", Protocol:"Multicast", importCSV:`"Group name"	"Address"	"Central"	"Unfiltered"	"Description"	"DatapointType"	"Security"
+"Attuatori luci"	"0/-/-"	""	""	""	""	"Auto"
+"Luci primo piano"	"0/0/-"	""	""	""	""	"Auto"
+"Luce camera da letto"	"0/0/1"	""	""	""	"DPST-1-1"	"Auto"};`
 return msg;
 
 ```
