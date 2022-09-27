@@ -13,7 +13,7 @@ To be able to interact with the KNX bus, you need to configure the Node's gatewa
 > * **IP/Hostname**: ETH/KNX Router multicast address or Interface unicast IP address, with type auto discovery. **Yes but what must i put in there?** If you have an KNX/IP interface, use the interface's IP address, for example 1982.168.1.22, otherwise, if you have a KNX/IP router, put the multicast address 224.0.23.12. You can also type an Hostname instead of an IP.<br/> Type **EMULATE** instead of the IP address, to simulate a gateway (in this case, the node will not communicate with the KNX BUS). This option is useful for doing simulations. <br/>
 > * **Port**: ETH/KNX Router/Interface port.<br/>
 
-* **Sicher KNX Verbindung (VERFUEGBAR AB DEZEMBER 2021**
+* **Sicher KNX Verbindung (VERFUEGBAR AB DEZEMBER 2023**
 > The node connects to a KNX Gateway network in secure and encrypted mode. It is necessary to export the "keyring" file from ETS, which contains all the details for the encrypted connection and import it into the *Keyring file* field. Here you can see how to export the Keyring file from ETS: https://youtu.be/OpR7ZQTlMRU <br/>
 > * **Keyring file**: Paste here the XML of the Keyring file exported from ETS. Here you can see how to export the Keyring file from ETS: https://youtu.be/OpR7ZQTlMRU . The KNX-Ultimate will use the hashes of the encrypted keys of this file, in order to communicate using the KNX Secure protocol.<br/>
 > * **Password**: Enter the password you used when exporting the ETS Keyring file.<br/>
@@ -73,7 +73,7 @@ Instead of create a knx-ultimate node for each Group Address to control, you can
 Thanks to that, the knx-ultimate node where you selected **Universal mode (listen to all Group Addresses)**, becomes an universal input/output node, aware of all Datapoints, Group Addresses and Device's name (ex: Living Room Lamp). Just send the payload to the knx-ultimate node, and it'll encode it with the right datapoint and send it to the bus. Likewise, when the knx-ultimate node receives a telegram from the bus, it outputs a right decoded payload using the datapoint specified in the ETS CSV or ESF file.
 Starting from **Version 1.1.11**, you can use **Universal mode (listen to all Group Addresses)** option without the need of an imported ETS CSV or ESF File. You need to pass a message to the node, containing datapoint type and a value. As soon as the node receives a telegram from KNX Bus, it will output a RAW value and beside that, it will try to decode the value without knowing the datapoint type.<br />
 **Note**: *ETS CSV Group address exported file* is way the best option, because it contain a precise datapoints with subtype. *ETS ESF exported file* is simpler and it doesn't have the subtype.<br />
-If you can use both, please prefer the **ETS CSV Group address exported file**, because the ESF can lead to a false output values. Please manually check and eventually adjust the datapoints each time you import the **ESF** file.
+If you can use both, please prefer the **ETS CSV Group address exported file**, because the ESF can lead to a false output values. Please manually check and eventually adjust the datapoints each time you import the **ESF** file.<br /> Ab Version 1.4.1 können Sie Gruppenadressen auch zur Laufzeit per msg, über den WatchDog-Knot importieren. <br />
 
 > You can work with a mix of knx-ultimate nodes, some with **Universal mode (listen to all Group Addresses)** checked and some not. You are absolutely free!
 

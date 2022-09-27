@@ -14,7 +14,7 @@ Se usi un Router KNX/IP, lascia pure i valori predefiniti.
 > * **IP/Hostname**: Indirizzo IP unicast dell'interfaccia KNX/IP, oppure indirizzo multicast del router (puoi anche inserire un nome host al posto dell'IP), il nodo rileverà automaticamente se l'indirizzo è unicast o multicast. **Sì ma in pratica, cosa devo inserire?** Se hai un'interfaccia KNX/IP, inserisci l'indirizzo fisico dell'interfaccia, ad esempio 192.168.1.22, altrimenti, se hai un router KNX/IP, digita l'indirizzo multicast di default 224.0.23.12.<br/> Digita **EMULATE** al posto dell'indirizzo, per simulare un gateway (in questo caso il nodo non comunicherà con il BUS KNX). Questa opzione è utile per fare simulazioni. <br/>
 > * **Port**: Porta dell'interfaccia/router KNX/IP; default 3671.<br/>
 
-* **Connessione KNX sicura (FUNZIONE ATTIVA DA DICEMBRE 2021)**
+* **Connessione KNX sicura (FUNZIONE ATTIVA DA DICEMBRE 2023)**
 > Il nodo si connette ad un KNX Gateway di rete in modalità sicura e crittografata. E' necessario esportare il file "keyring" da ETS, che contiene tutti i dettagli per la connessione crittografata ed importarlo nel campo *Keyring file*. Qui puoi vedere come esportare il file Keyring da ETS: https://youtu.be/OpR7ZQTlMRU<br/>
 > * **Keyring file**: Incolla qui l'XML del file Keyring esportato da ETS. Qui puoi vedere come esportare il file Keyring da ETS: https://youtu.be/OpR7ZQTlMRU . Il KNX-Ultimate utilizzerà gli hash delle chiavi cifrate di questo file, per poter comunicare utilizzando il protocollo KNX Secure.<br/>
 > * **Password**: Inserisci la password che hai usato durante l'esportazione del file Keyring di ETS.<br/>
@@ -70,7 +70,7 @@ Invece di creare un nodo knx-ultimate per ogni indirizzo di gruppo da controllar
 Il nodo knx-ultimate in cui hai selezionato **Modalità universale**, diventa un nodo di input/output universale, che conosce tutti i datapoints, gli indirizzi di gruppo e i nomi dei dispositivi (es: lampada soggiorno). Basta inviare il payload al nodo knx-ultimate che lo codificherà con il datapoint corretto e lo invierà al bus. Allo stesso modo, quando il nodo knx-ultimate riceve un telegramma dal bus, genera un payload decodificato usando il datapoint specificato nel file CSV o ESF ETS.
 A partire da **Versione 1.1.11**, è possibile utilizzare l'opzione **Modalità universale** senza la necessità di un file ETS CSV o ESF. È sufficiente passare un messaggio al nodo, contenente il tipo di datapoint e un valore. Inoltre, non appena il nodo riceve un telegramma dal bus KNX, proverà a decodificare il valore senza conoscere il tipo di datapoint. <br />
 **Nota**: * Il file esportato dell'indirizzo del gruppo CSV ETS *è l'opzione migliore, poiché contiene datapoints precisi che comprendono anche il sottotipo.* Il file esportato ESF, invece *è più semplice e non ha il sottotipo.*<br />
-Se puoi sceglieree entrambi, preferisci il **file CSV**, poiché l'ESF può portare a valori di output falsi. Controlla manualmente ed eventualmente modifica i datapoints ogni volta che importi il file **ESF**.
+Se puoi sceglieree entrambi, preferisci il **file CSV**, poiché l'ESF può portare a valori di output falsi. Controlla manualmente ed eventualmente modifica i datapoints ogni volta che importi il file **ESF**.<br />Dalla versione 1.4.1 puoi importare gli indirizzi di gruppo anche in fase di runtime, via msg, utilizzando il nodo WatchDog.<br />
 
 > Puoi lavorare con un mix di nodi knx-ultimate, alcuni con **Modalità universale** e altri no. Sei assolutamente libero!
 
