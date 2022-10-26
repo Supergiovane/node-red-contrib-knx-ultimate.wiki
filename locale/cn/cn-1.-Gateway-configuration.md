@@ -80,6 +80,8 @@
 
 * **ETS CSV 组地址列表导入**
 
+  ***ATTENTION: THERE MUST NOT BE TABULATION CHARACTERS IN THE NAME OF THE GROUP ADDRESS***
+
 **如果组地址没有数据类型**
 > 如果组地址没有在 ETS 中设置数据点，您可以选择**停止并中止导入**，**跳过受影响的组地址**，或**添加带有假数据类型的受影响组地址并继续导入**。<br/ >
 

@@ -84,6 +84,8 @@ If you can use both, please prefer the **ETS CSV Group address exported file**, 
 
 * **Import der ETS-Gruppenadressliste in CSV Format**
 
+  ***ACHTUNG: IM NAMEN DER GRUPPENADRESSE DÜRFEN KEINE TABULIERUNGSZEICHEN SEIN***
+
 **Wenn die Gruppenadresse keinen Datenpunkt hat**
 > If a Group address has no Datapoint set in the ETS, you can select to stop and abort the entire import process, to skip the affected group address, or to add the the affected Group Address with a fake datapoint and continue import.<br/>
 

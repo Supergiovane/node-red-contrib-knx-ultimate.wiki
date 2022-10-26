@@ -81,6 +81,8 @@ Se puoi sceglieree entrambi, preferisci il **file CSV**, poiché l'ESF può port
 
 * **Importa indirizzi di gruppo ETS**
 
+  ***ATTENZIONE: NEL NOME DELL'INDIRIZZO DI GRUPPO NON DEVONO ESSERCI CARATTERI DI TABULAZIONE***
+
 **Se l'indirizzo di gruppo non ha datapoint**
 > Se un indirizzo di gruppo che stai importando non ha Datapoint, è possibile decidere se interrompere ed annullare l'intero processo di importazione, se saltare l'indirizzo di gruppo, oppure se aggiungere l'indirizzo di gruppo con un datapoint booleano e continuare l'importazione.<br/>
 
