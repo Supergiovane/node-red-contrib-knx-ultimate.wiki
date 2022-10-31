@@ -12,11 +12,11 @@
 
 - **Indir. Gruppo**
 
-  > Indirizzo di gruppo. Per esempio 0/0/1, del node KNX-Ultimate. Può essere cambiato direttamente inviando un messaggio al nodo, specificando <code>msg.destination</code>
+  > Indirizzo di gruppo. Per esempio 0/0/1, del node KNX-Ultimate. Con il nodo impostato in *Modalità Universale* (vedi sotto), può essere cambiato direttamente inviando un messaggio al nodo, specificando <code>msg.destination</code>
 
 - **Datapoint**
 
-  > Datapoint (DPT). Può essere cambiato direttamente inviando un messaggio al nodo, specificando <code>msg.dpt</code></dd>
+  > Datapoint (DPT). Con il nodo impostato in *Modalità Universale* (vedi sotto), può essere cambiato direttamente inviando un messaggio al nodo, specificando <code>msg.dpt</code></dd>
 
 - **Modalità Universale (Ascolta tutti gli indirizzi di gruppo)**
 

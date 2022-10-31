@@ -12,11 +12,11 @@
 
 * **Gruppenadresse**
 
-  > Group Address. Example 0/0/1, KNX Group address to read/write to. It can be overridden by passing an input msg with <code>msg.destination</code>
+  > Group Address. Example 0/0/1, KNX Group address to read/write to. With the node set as *Universalmodus* (see below), it can be overridden by passing an input msg with <code>msg.destination</code>
 
 * **Datenpunkt**
 
-  > KNX datapoint type (DPT). It can be overridden by <code>msg.dpt</code></dd>
+  > KNX datapoint type (DPT). With the node set as *Universalmodus* (see below), it can be overridden by <code>msg.dpt</code></dd>
 
 * **Universalmodus (alle Gruppenadressen lesen)**
 
