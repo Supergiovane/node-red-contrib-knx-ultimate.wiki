@@ -39,3 +39,8 @@
   * [CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer)
   * *SAMPLE*
     * [Samples](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer)
+* **HUE NODES**
+  * [ALL NODES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/en-hue-configuration)
+  
+**YOUTUBE SAMPLES**
+* [Youtube samples](https://www.youtube.com/playlist?list=PL9Yh1bjbLAYpfy1Auz6CKDfXUusgMwOQr)
