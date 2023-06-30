@@ -141,8 +141,7 @@ msg = {
         destination: "0/1/2" // (组地址)
         rawValue: buffer[1]raw // (如果为 "GroupValue_Read"则为null)
             0: 0x0 // (这是未解析的数据)
-    }},
-    emulate : true // 如果网关地址填写的是emulate，则这里是true
+    }}
  
 ```
 <br/>
@@ -169,8 +168,7 @@ msg = {
         destination: "0/1/2" // (Contains the Group Address of the incoming telegram, same as topic)
         rawValue: buffer[1]raw // (or null, if "GroupValue_Read")
             0: 0x0 // (This is the RAW undecoded value)
-    }},
-    emulate : true // If the gateway is in simulation mode (see the gateway documentation), otherwise this property is not present.
+    }}
  
 ```
 <br/>

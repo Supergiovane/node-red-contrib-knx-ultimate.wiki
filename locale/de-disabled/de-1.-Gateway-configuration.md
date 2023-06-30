@@ -10,7 +10,7 @@ To be able to interact with the KNX bus, you need to configure the Node's gatewa
 
 * **Unsicher KNX Verbindung**
 > The node connects to a network KNX Gateway in unsecured mode (this is the simplest and easiest connection to configure, but it does not offer encryption of IP telegrams from the Node-Red node to the KNX / IP Gateway). <br/>
-> * **IP/Hostname**: ETH/KNX Router multicast address or Interface unicast IP address, with type auto discovery. **Yes but what must i put in there?** If you have an KNX/IP interface, use the interface's IP address, for example 1982.168.1.22, otherwise, if you have a KNX/IP router, put the multicast address 224.0.23.12. You can also type an Hostname instead of an IP.<br/> Type **EMULATE** instead of the IP address, to simulate a gateway (in this case, the node will not communicate with the KNX BUS). This option is useful for doing simulations. <br/>
+> * **IP/Hostname**: ETH/KNX Router multicast address or Interface unicast IP address, with type auto discovery. **Yes but what must i put in there?** If you have an KNX/IP interface, use the interface's IP address, for example 1982.168.1.22, otherwise, if you have a KNX/IP router, put the multicast address 224.0.23.12. You can also type an Hostname instead of an IP.<br/> 
 > * **Port**: ETH/KNX Router/Interface port.<br/>
 
 * **Sicher KNX Verbindung (VERFUEGBAR AB DEZEMBER 2023**
@@ -20,7 +20,7 @@ To be able to interact with the KNX bus, you need to configure the Node's gatewa
 > * **Login**: Press this button to decrypt the Keyring file and verify that the password is correct. <br/>
 
 * **Gateway IP**
-> ETH/KNX Router multicast address or Interface unicast IP address, with type auto discovery. **Yes but what must i put in there?** If you have an KNX/IP interface, use the interface's IP address, for example 1982.168.1.22, otherwise, if you have a KNX/IP router, put the multicast address 224.0.23.12.<br/>Schreiben Sie **EMULATE** anstatt der IP-Adresse, um ein Gateway zu simulieren (in diesem Fall, kommuniziert der Knoten mit dem KNX-BUS nicht). Diese Option ist nützlich für Simulationen.
+> ETH/KNX Router multicast address or Interface unicast IP address, with type auto discovery. **Yes but what must i put in there?** If you have an KNX/IP interface, use the interface's IP address, for example 1982.168.1.22, otherwise, if you have a KNX/IP router, put the multicast address 224.0.23.12.<br/>
 
 * **Port**
 > ETH/KNX Router/Interface port.

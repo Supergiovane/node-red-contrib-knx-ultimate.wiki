@@ -28,11 +28,6 @@ Just pass a normal payload to the node (true, false, a string or any nymber) and
 The node can act as a single device (for example having Group Address 0/0/1), or can be used as universal node, catching all messages coming from KNX Bus (in this case the node will output a comprehensive msg to the flow, containing group address, device name, automatic decoded payload and other useful infos). The node can act as universal KNX sender as well (you can pass a message to the node, containing the destination group address, the datapont type and the payload).
 
 </details>
-<details><summary>Emulate real KNX device</summary>
-
-You can use the node to emulate a phisically non existent KNX device. The node will behave exactly as a normal KNX Device and will also respond to read requests coming from the KNX bus, by sending the current payload value to the KNX bus.
-
-</details>
 <details><summary>Customizable status display</summary>
 
 You can select what to see in the status (the row below the node). For example, you can select to see the current payload value and the last time changed, or the device name as well.
