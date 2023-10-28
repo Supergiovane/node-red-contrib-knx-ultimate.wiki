@@ -7,9 +7,11 @@ The example explains how to use the node. <br/>
 
 **READ EACH DEVICE VALUE**
 
-You can issue a KNX Read for each device, by sending 
+You can issue a KNX Read for each device, by sending this MSG to the node: 
+
 ```javascript
-msg.readstatus = true</code>to the node.
+msg.readstatus = true
+``` 
 
 <br/>
 <br/>
