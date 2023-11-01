@@ -116,7 +116,7 @@ Se puoi sceglieree entrambi, preferisci il **file CSV**, poiché l'ESF può port
         </tr>
         <tr>
         <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greendot.png"></img></td>
-        <td>React to event GroupValue write</td>
+        <td>React to write telegrams</td>
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greenring.png"></img></td>
@@ -124,7 +124,7 @@ Se puoi sceglieree entrambi, preferisci il **file CSV**, poiché l'ESF può port
         </tr>
         <tr>
         <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/bluedot.png"></img></td>
-        <td>React to event GroupValue response.</td>
+        <td>React to response telegrams.</td>
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/bluering.png"></img></td>
@@ -132,7 +132,7 @@ Se puoi sceglieree entrambi, preferisci il **file CSV**, poiché l'ESF può port
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greudot.png"></img></td>
-            <td>React to event GroupValue read.</td>
+            <td>React to read telegrams.</td>
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greyring.png"></img></td>

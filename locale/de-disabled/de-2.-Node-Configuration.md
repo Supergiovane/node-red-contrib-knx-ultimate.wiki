@@ -75,7 +75,7 @@
 
 * **Auf das Lesen von Gruppenadressen reagieren**
 
-  > When checked, received read requests will be notified, this can be used to create your own response with a <i>Output Type</i> set to 'Response'. Messages for received **read** requests have a <code>msg.payload</code>and
+  > When checked, received read requests will be notified, this can be used to create your own response with a <i>Telegram type</i> set to 'Response'. Messages for received **read** requests have a <code>msg.payload</code>and
   > <code>msg.knx.rawValue</code>with value <code>null</code>
 
 * **Node Werte automatisch als Antwort auf den KNX-Bus senden**
@@ -244,7 +244,7 @@ You can more samples [here](https://github.com/Supergiovane/node-red-contrib-knx
 ```javascript
 
 // Example of a function that sends a message to the KNX-Ultimate
-msg.payload = true; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
+msg.payload = true; // issues a write or response (based on the options <b>Telegram type</b> above) to the KNX bus
 return msg;
 
 ```
@@ -254,7 +254,7 @@ return msg;
 ```javascript
 
 // Example of a function that sends a message to the KNX-Ultimate
-msg.payload = 30; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
+msg.payload = 30; // issues a write or response (based on the options <b>Telegram type</b> above) to the KNX bus
 return msg;
 
 ```
@@ -264,7 +264,7 @@ return msg;
 ```javascript
 
 // Example of a function that sends a message to the KNX-Ultimate
-msg.payload = "Output Tem. 35°C"; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
+msg.payload = "Output Tem. 35°C"; // issues a write or response (based on the options <b>Telegram type</b> above) to the KNX bus
 return msg;
 
 ```
@@ -274,9 +274,9 @@ return msg;
 ```javascript
 
 // Example of a function that sends a read status message to the KNX-Ultimate
-// Issues a read request to the KNX bus. You'll expect a 'response' from the bus. You need to select the **React to event GroupValue response** option.
+// Issues a read request to the KNX bus. You'll expect a 'response' from the bus. You need to select the **React to response telegrams** option.
 // The node will react to the KNX Response telegram coming from the BUS.
-msg.readstatus = true; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
+msg.readstatus = true; // issues a write or response (based on the options <b>Telegram type</b> above) to the KNX bus
 return msg;
 
 ```
@@ -326,7 +326,7 @@ If you do not import the ETS csv, you need to pass the datapoint type to the nod
 // Example of a function that sends a message to the KNX-Ultimate
 msg.event = "GroupValue_Write";
 msg.destination = "0/0/1"; // Set the destination 
-msg.payload = false; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
+msg.payload = false; // issues a write or response (based on the options <b>Telegram type</b> above) to the KNX bus
 return msg;
 
 ```
@@ -339,7 +339,7 @@ return msg;
 msg.event = "GroupValue_Write";
 msg.destination = "0/0/1"; // Set the destination 
 msg.dpt = "1.001"; 
-msg.payload = false; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
+msg.payload = false; // issues a write or response (based on the options <b>Telegram type</b> above) to the KNX bus
 return msg;
 
 ```
@@ -350,9 +350,9 @@ You cannot issue a read request to all groups if you doesn't import your ETS fil
 ```javascript
 
 // Example of a function that sends a read status message to the KNX-Ultimate
-// Issues a read request to the KNX bus. You'll expect a 'response' from the bus. You need to select the **React to event GroupValue response** option.
+// Issues a read request to the KNX bus. You'll expect a 'response' from the bus. You need to select the **React to response telegrams** option.
 // The node will react to the KNX Response telegram coming from the BUS.
-msg.readstatus = true; // issues a write or response (based on the options <b>Output Type</b> above) to the KNX bus
+msg.readstatus = true; // issues a write or response (based on the options <b>Telegram type</b> above) to the KNX bus
 return msg;
 
 ```
@@ -372,7 +372,7 @@ return msg;
         </tr>
         <tr>
         <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greendot.png"></img></td>
-        <td>React to event GroupValue write</td>
+        <td>React to write telegrams</td>
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greenring.png"></img></td>
@@ -380,7 +380,7 @@ return msg;
         </tr>
         <tr>
         <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/bluedot.png"></img></td>
-        <td>React to event GroupValue response.</td>
+        <td>React to response telegrams.</td>
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/bluering.png"></img></td>
@@ -388,7 +388,7 @@ return msg;
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greudot.png"></img></td>
-            <td>React to event GroupValue read.</td>
+            <td>React to read telegrams.</td>
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greyring.png"></img></td>

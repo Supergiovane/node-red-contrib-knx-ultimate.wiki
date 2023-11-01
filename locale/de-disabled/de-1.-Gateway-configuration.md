@@ -29,7 +29,7 @@ To be able to interact with the KNX bus, you need to configure the Node's gatewa
 > The Node will use this local interface for communications. Leave "Auto" for automatic selection. If you have more than one lan connection, for example Ethernet and Wifi, it's strongly recommended to manually select the interface, otherwise not all UDP telegram will reach your computer, thus the Node may not work as expected.
 
 * **Beim Start automatisch mit dem KNX BUS verbinden**
-> Wählen Sie aus, ob beim Start automatisch eine Verbindung zum KNX BUS hergestellt werden soll oder nicht. Standard ist Ja. Wenn Sie „Nein“ wählen, müssen Sie sich manuell mit dem KNX-BUS verbinden, indem Sie ***msg.connectGateway = true*** an einen Wachdog Knot senden. Weitere Anweisungen zum manuellen Verbinden/Trennen und Ändern der Konfiguration im laufenden Betrieb finden Sie im Wiki (Watchdog Knot).
+> Wählen Sie aus, ob beim Start automatisch eine Verbindung zum KNX BUS hergestellt werden soll oder nicht. Standard ist Ja. Wenn Sie "Nein" wählen, müssen Sie sich manuell mit dem KNX-BUS verbinden, indem Sie ***msg.connectGateway = true*** an einen Wachdog Knot senden. Weitere Anweisungen zum manuellen Verbinden/Trennen und Ändern der Konfiguration im laufenden Betrieb finden Sie im Wiki (Watchdog Knot).
 
 ## ERWEITERTE OPTIONEN
 
@@ -119,7 +119,7 @@ If you can use both, please prefer the **ETS CSV Group address exported file**, 
         </tr>
         <tr>
         <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greendot.png"></img></td>
-        <td>React to event GroupValue write</td>
+        <td>React to write telegrams</td>
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greenring.png"></img></td>
@@ -127,7 +127,7 @@ If you can use both, please prefer the **ETS CSV Group address exported file**, 
         </tr>
         <tr>
         <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/bluedot.png"></img></td>
-        <td>React to event GroupValue response.</td>
+        <td>React to response telegrams.</td>
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/bluering.png"></img></td>
@@ -135,7 +135,7 @@ If you can use both, please prefer the **ETS CSV Group address exported file**, 
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greudot.png"></img></td>
-            <td>React to event GroupValue read.</td>
+            <td>React to read telegrams.</td>
         </tr>
         <tr>
             <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/greyring.png"></img></td>
