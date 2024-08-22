@@ -62,27 +62,11 @@
   * [Google Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Google-Assistant)
   * [Switch on/off POE port of Unifi switch](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---UnifiPOE)
   * [Set configuration by msg](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample-setConfig)
-  
-**SCENE CONTROLLER**
-  * [Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)
-
-**WATCHDOG**
-  * [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)
-
-**LOGGER NODE**
-  * [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)
-
-**GLOBAL CONTEXT NODE**
-  * [Read and Write variable](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleGlobalContextNode)
-
-**ALERTER NODE**
-  * [Samples](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleAlerter)
-
-**LOAD CONTROL NODE**
-  * [Samples](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleLoadControl)
-
-**VIEWER NODE**
-  * [Samples](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer)
-
-**YOUTUBE SAMPLES**
-* [Youtube samples](https://www.youtube.com/playlist?list=PL9Yh1bjbLAYpfy1Auz6CKDfXUusgMwOQr)
+  * [Scene Controller node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)
+  * [WatchDog node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)
+  * [Logger node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)
+  * [Global Context node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleGlobalContextNode)
+  * [Alerter node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleAlerter)
+  * [Load control node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleLoadControl)
+  * [Viewer node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) 
+  * [Youtube samples](https://www.youtube.com/playlist?list=PL9Yh1bjbLAYpfy1Auz6CKDfXUusgMwOQr)
