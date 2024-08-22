@@ -6,7 +6,6 @@ Control your KNX intallation via Node-Red! A bunch of KNX nodes, with integrated
 > [!TIP]
 > I'm putting many effort, money and free time to this node, so please consider [making a little donation](https://www.paypal.me/techtoday) if you're using KNX-Ultimate. Thanks!
 
-<br/>
 
 ### WORKING WITH THE ETS CSV FILE
 Instead of create a knx device node for each Group Address to control, you can import your ETS csv group addresses file. 
