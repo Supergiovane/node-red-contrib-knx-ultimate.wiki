@@ -3,24 +3,18 @@
   * [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md)
   * [FAQ + Troubleshoot](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/5.-FAQ-Troubleshoot)
   * [Security best practices](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY)
-* **DEVICE NODE**
+* **KNX DEVICE NODE (THE MOST USED)**
   * [Gateway configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration)
   * [Device configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/2.-Node-Configuration)
   * [Node Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Protections)
-* **SCENE CONTROLLER**
-  * [Scene node CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration)
-* **WATCHDOG**
-  * [Watchdog CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/7.-WatchDog-Configuration)
-* **LOGGER**
-  * [Logger CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration)
-* **GLOBAL CONTEXT NODE**
-  * [CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable)
-* **ALERTER NODE**
-  * [CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration)
-* **LOAD CONTROL**
-  * [CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration)
-* **VIEWER**
-  * [CONFIG](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer)
+* **OTHER KNX NODES**
+  * [SCENE CONTROLLER NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration)
+  * [WATCHDOG NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/7.-WatchDog-Configuration)
+  * [LOGGER NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration)
+  * [GLOBAL CONTEXT NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable)
+  * [ALERTER NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration)
+  * [LOAD CONTROL NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration)
+  * [VIEWER NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer)
 * **HUE NODES**
   * [ALL NODES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/en-hue-configuration)
   
