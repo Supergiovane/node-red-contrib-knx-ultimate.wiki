@@ -1,11 +1,6 @@
 <!-- <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/simple2.png" width="40%"><br/> -->
 # Logger
 
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Logger-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-Logger-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/cn.png"/></a>
-
 **What does it do?**
 
 The Logger node records all telegrams and outputs it in an ETS bus monitor XML compatible file. <br/>
@@ -27,30 +22,28 @@ The node can also count telegrams per second (or any interval you want).
 > Node's name.
 
 ## ETS compatible BUS Diagnostic File
-***
 
-* **Timer für automatischen Start**
+
+* **Auto start timer**
 > Starts the timer automatically on deploy or on node-red start.
 
-* **Schreibe eine XML Datei jede (in Minuten)**
+* **Output new XML every (in minutes)**
 > The time, in minutes, which the Logger will output the ETS XML bus monitor compatible file.
 
-* **Maximale Anzahl von Zeilen im XML (0 = keine Begrenzung)**
+* **Max number of rows in XML (0 = no limit)**
 > This represents the maximum number of line, that the XML file can contain in the interval specified above. Put 0 not to limit the number of rows in the file.
 
 <br/>
 <br/>
 
-## KNX Telegrammzähler
+## KNX Telegram Counter
 ***
 
-* **Timer für automatischen Start**
+* **Auto start timer**
 > Starts the timer automatically on deploy or on node-red start.
 
-* **Zählintervall (in Sekunden)**
+* **Count interval (in seconds)**
 > How often emit a msg to the flow, containing the KNX telegrams count. In Seconds.
-
-
 
 <br/>
 <br/>
@@ -74,7 +67,7 @@ msg = {
     } 
 
 ```
-<br/>
+<br/><br/>
 
 
 **PIN 2: KNX Telegram Counter**
@@ -133,8 +126,6 @@ return msg;
 
 ```
 
-
-
 ## KNX TELEGRAM COUNTER
 
 **START TIMER** <br/>
@@ -173,6 +164,6 @@ return msg;
 
 
 
-## SIEHE AUCH
-* *BEISPIEL*
+## SEE ALSO
+* *SAMPLES*
     * [Sample Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)

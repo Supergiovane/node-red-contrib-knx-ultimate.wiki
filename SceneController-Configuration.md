@@ -1,32 +1,28 @@
 <!-- <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/simple2.png" width="40%"><br/> -->
 ## SCENE CONTROLLER NODE SETTINGS
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-SceneController-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SceneController-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-SceneController-Configuration"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/cn.png"/></a>
 
 - **Gateway**
 
   > Selected KNX gateway.
 
-- **Szenenrückruf**, **Datenpunkt** and **Trigger**
+- **Scene Recall**, **Datapoint** and **Trigger Value**
 
   > Group Address for scene recall. Example 0/0/1. The scene controller will react to telegrams coming from this group address, to recall the scene. The datapoint is the datapoint type (DPT) of the *scene recall* group address. The Trigger Value is the value that must be reveived, to trigger the scene recall. **Remember**: to trigger a scene or save a scene via a DIM command, put in the scene recall or scene save **trigger value**, the correct object for dimming ({decr_incr:1,data:5} for dim increase, {decr_incr:0,data:5} for dim decrease)
 
 
-- **Szene speichern**, **Datenpunkt** and **Trigger**
+- **Scene Save**, **Datapoint** and **Trigger Value**
 
   > Group Address for saving a scene. Example 0/0/2. The scene controller will react to telegrams coming from this group address, by saving all the current values of all devices in the scene, that can be recalled later. Every time you press, or long press a real knx pushbutton in your building, the scene controller will read the values of all devices in the scene and save it in a non volatile storage. The datapoint is the datapoint type (DPT) of the *scene save* group address. The Trigger Value is the value that must be reveived, to trigger the scene saving. **Remember**: to trigger a scene or save a scene via a DIM command, put in the scene recall or scene save **trigger value**, the correct object for dimming ({decr_incr:1,data:5} for dim increase, {decr_incr:0,data:5} for dim decrease)
 
 
-- **Name**
+- **Node name**
 
   > Node name, in the format "Recall: device name used to recall the scene / Save: device name for saving the scene". But you can set whatever name you want.
 
 - **Topic**
   > Node's topic.
 
-## Szenenkonfiguration
+## SCENE CONFIGURATION
 
 You need to add devices to the scene, like a standard real scene controller knx device. This is a list, each row represents a device.<br/>
 ***The scene node automatically saves the updated values of all actuators belonging to the scene, whenever it receives a new value from the BUS.***
@@ -35,13 +31,13 @@ You need to add devices to the scene, like a standard real scene controller knx 
 
   > Add a row to the list.
 
-- **Szene Feldern**
+- **Row's field**
 
-  > First field is the group address, second is the datapoint, third is the default value for this device in the scene (this can be overridden by the *scene save* function). Below, is the device name.<br/> Um eine *Pause* einzufügen, geben Sie **wait** in das erste Feld und eine Zahl in das letzte Feld ein, die die Zeit (in Millisekunden) der Pause angibt, zum Beispiel **2000** <br/>
-  > Der **wait**-Befehl akzeptiert auch Sekunden-, Minuten- oder Stundenwerte.<br/>
-  > Um einen Wert in Sekunden festzulegen, fügen Sie **s** nach dem numerischen Wert hinzu, zum Beispiel (**12s**)<br/>
-  > Um einen Wert in Minuten einzustellen, fügen Sie **m** nach dem numerischen Wert hinzu, zum Beispiel (**5m**)<br/>
-  > Um einen Wert in Stunden einzustellen, fügen Sie **h** nach dem numerischen Wert hinzu, zum Beispiel (**1h**)<br/>
+  > First field is the group address, second is the datapoint, third is the default value for this device in the scene (this can be overridden by the *scene save* function). Below, is the device name.<br/> To insert a *pause*, type **wait** in the first field and a number in the last field, that represents the time (in milliseconds) of the pause, for example **2000** <br/>
+  > The **wait** command accept also values indicating seconds, minutes or hours.<br/>
+  > To set a value in seconds, add **s** after the numeric value, for example (**12s**)<br/>
+  > To set a value in minutes, add **m** after the numeric value, for example (**5m**)<br/>
+  > To set a value in hours, add **h** after the numeric value, for example (**1h**)<br/>
 
 - **Remove button**
 
@@ -49,7 +45,6 @@ You need to add devices to the scene, like a standard real scene controller knx 
 
 <br/>
 <br/>
-
 
 ---
 
@@ -60,10 +55,10 @@ You need to add devices to the scene, like a standard real scene controller knx 
 
 msg = {
     topic: "Scene Controller" <i>(Contains the node's topic, for example "MyTopic").</i>
-    recallscene: true <i>(<b>true</b> if a scene has been recalled, otherwise <b>false</b>).</i> 
-    savescene: false <i>(<b>true</b> if a scene has been saved, otherwise <b>false</b>).</i> 
-    savevalue: <i>(<b>true</b> if a group address value belonging to an actuator in the scene, has been manually saved by a msg input, otherwise <b>false</b>).</i>
-    disabled: <i>(<b>true</b> if the scene controller has been disabled via input message msg.disabled = true, otherwise <b>false</b>).</i>  
+    recallscene: <i>(<b>true</b> if a scene has been recalled, otherwise <b>false</b>).</i> 
+    savescene: <i>(<b>true</b> if a scene has been saved, otherwise <b>false</b>).</i> 
+    savevalue: <i>(<b>true</b> if a group address value belonging to an actuator in the scene, has been manually saved by a msg input, otherwise <b>false</b>).</i> 
+    disabled: <i>(<b>true</b> if the scene controller has been disabled via input message msg.disabled = true, otherwise <b>false</b>).</i> 
 }
 
 ```
@@ -74,7 +69,7 @@ msg = {
 # INPUT FLOW MESSAGE
 
 The Scene Controller node reacts primarly to KNX telegrams and rely to that to recall and save scenes.<br/>
-You can, however, recall and save scenes by sending a msg to the node.
+You can, however, recall and save scenes by sending a msg to the node. The scene controller can be disabled to inhibite the commands coming from the KNX Bus.
 
 **RECALL A SCENE** <br/>
 
@@ -108,7 +103,7 @@ With this status group address, you can update the command group addresses of th
 
 ```javascript
 
-// Example of a function that saves the status of a blind actuator belonging to the scene.
+// Example of a function that saves the status of a blind actuator, belongind to the scene.
 msg.savevalue = true; 
 msg.topic = "0/1/1";
 msg.payload = 70;
@@ -127,9 +122,6 @@ return msg;
 
 ```
 
-
-
-
-## SIEHE AUCH
-* *BEISPIEL*
+## SEE ALSO
+* *SAMPLES*
   * [Sample Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)

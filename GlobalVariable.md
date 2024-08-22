@@ -1,35 +1,30 @@
 <!-- <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/simple2.png" width="40%"><br/> -->
 ## KNX GLOBAL VARIABLE SETTING
 
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-GlobalVariable"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-GlobalVariable"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-GlobalVariable"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/cn.png"/></a>
+This node exposes the group address received from the bus, to a **global variable**<br/>
+You can write to the KNX BUS by simply update the global variable!<br/>
 
-Dieser Knoten stellt die vom Bus empfangene Gruppenadresse einer **globalen Variablen**<br/> zur Verfügung
-Sie können auf den KNX BUS schreiben, indem Sie einfach die globale Variable aktualisieren!<br/>
-
-## Überblick
-Fügen Sie einen globalen Kontextknoten in den Ablauf ein und geben Sie ihm einen Namen.<br/>
-Der Name, den Sie dem Knoten geben, wird zum Namen der globalen Kontextvariablen.<br/>
-Das ist alles. Bitte **ändern Sie aus Sicherheitsgründen den standardmäßigen Knotennamen**<br/>
-Sie können auf die globale Variable zugreifen, indem Sie dem Namen des Knotens das Suffix _READ hinzufügen.<br/>
-Sie können die globale Kontextvariable aktivieren/deaktivieren oder im Konfigurationsfenster READONLY oder READ/WRITE aktivieren.<br/>
-Sie können einen KNX-BUS-Schreibbefehl erteilen, indem Sie einfach den globalen Variablennamen mit dem Suffix _WRITE ändern. ***Nachdem die Befehle ausgeführt wurden, wird die globale Variable mit dem Suffix _WRITE automatisch geleert, um die Befehle nicht endlos zu wiederholen.*** <br/>
+## Overview
+Put a Global Context Node into the flow, then give it a name.<br/>
+The name you give to the node, will become the global context variable's name.<br/>
+That's all. For security reasons, please **change the default node name**<br/>
+You can access the global variable by adding the suffix _READ to the node's name.<br/>
+You can enable/disable the global context variable, or enable READONLY or READ/WRITE in the configuration window.<br/>
+You can issue a KNX BUS write command, by simply modify the global variable name with suffix _WRITE. ***After the commands have been executed, the global variable with suffix _WRITE is automatically emptied, not to infinitely repeat the commands.*** <br/>
 
 
 - **Gateway**
 
 > Gateway KNX.
 
-- **Variablenname**
+- **Variable Name**
 
-> Name der globalen Variablen. Es werden 2 Variablen mit diesem Namen erstellt, eine mit dem Suffix _READ (zum Lesen von Gruppenadressen) und die andere mit dem Suffix _WRITE (zum Schreiben von Gruppenadressen). Wenn der Variablenname beispielsweise "KNXGlobalContext" lautet, werden die beiden Variablen KNXGlobalContext_READ und KNXGlobalContext_WRITE erstellt. Da die globale Variable von allen Knoten aus sichtbar ist (auch von Nicht-KNX-Ultimate-Knoten), legen Sie aus Sicherheitsgründen einen anderen Namen als den Standardnamen fest. Klicken Sie unten auf der Seite auf den Beispiellink.
+> Name of the global context. 2 variables with this name will be created, one with _READ suffix (for reading group addresses) and the other with _WRITE suffix (for writing group addresses). For example, if the variable name is "KNXGlobalContext", the 2 variables KNXGlobalContext_READ and KNXGlobalContext_WRITE are created. Since the global variable is visible from all nodes (even non-KNX-Ultimate ones), for security reasons, set a name other than the default one. Click the sample link at the bottom of the page.
 
 
 ```javascript
 
-// Eigenschaften der Variablen, sowohl beim Lesen als auch beim Schreiben
+// Properties of the variable, both in reading and in writing
 {
     address : "0/0/1",
     dpt: "1.001", 
@@ -41,20 +36,20 @@ Sie können einen KNX-BUS-Schreibbefehl erteilen, indem Sie einfach den globalen
 ```
 
 
-- **Als globale Variable verfügbar machen**
+- **Expose as Global variable**
 
-> Wählen Sie aus, ob und wie Sie die globale Variable verfügbar machen möchten. Wenn Sie aus Sicherheitsgründen nicht auf den KNX-BUS schreiben möchten, lassen Sie "Nur Lesen".
+> Choose if and how you want to expose the global variable. If you do not intend to write on the KNX BUS, for safety, leave "read only".
 
-- **BUS-Schreibintervall**
+- **BUS write interval**
 
-> Der Knoten überprüft die Variable in regelmäßigen Abständen mit dem Suffix _WRITE, um auf den KNX-Bus zu schreiben. Wählen Sie das gewünschte Intervall.
+> The node checks the variable with _WRITE suffix at regular intervals to write on the KNX bus. Choose the interval you prefer.
 
 <br/>
 <br/>
 <br/>
 
 
-# BEISPIEL
+# SAMPLE
 # Global Context Node Sample
 
 This node exposes the group address received from the bus, to a **global variable**<br/>
