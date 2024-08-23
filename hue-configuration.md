@@ -11,11 +11,13 @@ In this page, you can learn how to link the things toghether.
 First of all, you need to have a Bridge V2 (square bridge). Then you can add it to the HUE node.
 
 The process is very straightforward.
+
 Just set the Bridge's IP and click **CONNECT** button.
+
 
 | Property | Description                                     |
 | -------- | ----------------------------------------------- |
 | IP       | Put here the bridge's IP (the IP must be fixed) |
 | Name     | The bridge's name                               |
 
-![image.png](../img/hude-config.png)
+![image.png](/img/hude-config.png)
