@@ -16,7 +16,7 @@
   * [LOAD CONTROL NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration)
   * [VIEWER NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer)
 * **HUE NODES**
-  * [Gateway configuration]('https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE Bridge+configuration')
+  * [Gateway configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE Bridge+configuration)
   
 * **SAMPLES**
   * [Switch Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Switch-light)
