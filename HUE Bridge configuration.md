@@ -1,5 +1,4 @@
 <H1><p align='center'>PHILIPS HUE NODES</p></H1>
-
 <br/>
 <p align='center'> <img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/huehub.jpg' width='40%'></p>
 
@@ -18,4 +17,4 @@ Just set the Bridge's IP and click **CONNECT** button.
 | IP       | Put here the bridge's IP (the IP must be fixed) |
 | Name     | The bridge's name                               |
 
-![image.png](/img/hude-config.png)
+![image.png](../img/hude-config.png)
