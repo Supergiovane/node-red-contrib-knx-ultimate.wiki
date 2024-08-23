@@ -20,4 +20,4 @@ Just set the Bridge's IP and click **CONNECT** button.
 | IP       | Put here the bridge's IP (the IP must be fixed) |
 | Name     | The bridge's name                               |
 
-![image.png](/img/hude-config.png)
+![image.png](../img/hude-config.png)
