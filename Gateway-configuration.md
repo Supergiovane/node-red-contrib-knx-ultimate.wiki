@@ -1,79 +1,58 @@
+# KNX Gateway Configuration
+
+This node connects to your KNX/IP Gateway.  
 To be able to interact with the KNX bus, you need to configure the Node's gateway. It stores the default ETH/KNX Router's multicast address as well as the default port. It should work with the default values.
 
-- **Name**
 
-> Node name.
+**General**
+|Property|Description|
+|--|--|
+| Name | Node name. |
+| IP/Hostname | ETH/KNX Router multicast address or Interface unicast IP address. If you have an KNX/IP interface, use the interface's IP address, for example 1982.168.1.22, otherwise, if you have a KNX/IP router, put the multicast address 224.0.23.12. You can also type an **Hostname** instead of an IP. |
 
-- **Simple KNX connection**
+<br/>
 
-> The node connects to a network KNX Gateway in unsecured mode (this is the simplest and easiest connection to configure, but it does not offer encryption of IP telegrams from the Node-Red node to the KNX / IP Gateway). <br/>
->
-> - **IP/Hostname**: ETH/KNX Router multicast address or Interface unicast IP address. **Yes but what must i put in there?** If you have an KNX/IP interface, use the interface's IP address, for example 1982.168.1.22, otherwise, if you have a KNX/IP router, put the multicast address 224.0.23.12. You can also type an Hostname instead of an IP.<br/> Type 
-> - **Port**: ETH/KNX Router/Interface port.<br/>
+**Configuration**
+|Property|Description|
+|--|--|
+| IP Port | The port. |
+| IP Protocol | *Tunnel UDP* is for KNX/IP interfaces, *Multicast UDP* is for KNX/IP Routers. Leave **Auto** for auto detect. |
+| Bind to local interface | The Node will use this local interface for communications. Leave "Auto" for automatic selection. If you have more than one lan connection, for example Ethernet and Wifi, it's strongly recommended to manually select the interface, otherwise not all UDP telegram will reach your computer, thus the Node may not work as expected. |
+| Automatically connect to KNX BUS at start | Auto connect to the bus at start. You want to leave it enabled. |
+| KNX Physical Address | The physical KNX address, example 1.1.200 |
 
-- **Secure KNX connection (not yet ready, work in progress...)**
+<br/>
 
-> The node connects to a KNX Gateway network in secure and encrypted mode. It is necessary to export the "keyring" file from ETS, which contains all the details for the encrypted connection and import it into the *Keyring file* field. Here you can see how to export the Keyring file from ETS: https://youtu.be/OpR7ZQTlMRU <br/>
->
-> - **Keyring file**: Paste here the XML of the Keyring file exported from ETS. Here you can see how to export the Keyring file from ETS: https://youtu.be/OpR7ZQTlMRU . The KNX-Ultimate will use the hashes of the encrypted keys of this file, in order to communicate using the KNX Secure protocol.<br/>
-> - **Password**: Enter the password you used when exporting the ETS Keyring file.<br/>
-> - **Login**: Press this button to decrypt the Keyring file and verify that the password is correct. <br/>
+**Advanced**
+|Property|Description|
+|--|--|
+| Suppress repeated (R-Flag) telegrams fom BUS | Ignore repeated KNX telegrams coming from the bus. |
+| Suppress ACK request in tunneling mode | Enable it if you have a very old KNX/IP gateway. You want to leave it disabled. |
+| Delay between each telegram (in milliseconds) | Leave it 50ms, unless you're connecting to a remote KNX Gateway via a slow internet connection. |
+| and further multiply delay only between -read- telegrams | Multiply the delay for read requests to the KNX bus. Again, for slow KNX Gateways. |
+| Loglevel | Log level, in case you need to debug something with the dev. |
 
-- **Bind to local interface**
+<br/>
 
-> The Node will use this local interface for communications. Leave "Auto" for automatic selection. If you have more than one lan connection, for example Ethernet and Wifi, it's strongly recommended to manually select the interface, otherwise not all UDP telegram will reach your computer, thus the Node may not work as expected.
+**ETS file import**
+|Property|Description|
+|--|--|
+| If Group Address has no Datapoint | If a group address doesn't have a datapoint, it allow to choose wether to stop import, import quth a fake datapoint of 1.001 or to skip import of that group address | 
+| ETS group address list | Use this section to import your ETS CSV or ESF file. You can either **paste the CSV or ESF file content** or **set the file path**, for example *./pi/homecsv.csv*. Please refer to the help links for further infos. |
 
-- **Automatically connect to KNX BUS at start**
+<br/>
 
-> Select wether to automatically connect to the KNX BUS at start, or not. Default is Yes. If you select "No", you must manually connect to the KNX BUS, by sending ***msg.connectGateway = true*** to a Wachdog node. Please seee the Wiki (Watchdog node) for further instruction on how to manually connect/disconnect and change the configuration on the fly.
+**Utility**
+|Property|Description|
+|--|--|
+| Gather debug info for troubleshoot | Please click the button and add it to the gitHub issue you want to open, it will help me a lot to helping you. |
+| Get all used GA for KNX routing filter | Press READ to retrieve a plain text list of all group address belonging to this gateway, that has been used in the flows. You can use this list to populate your KNX/IP router filter table. |
 
-## ADVANCED OPTIONS
+<br/>
 
-- **KNX Physical Address**
+# WORKING WITH THE ETS CSV OR ESF FILE
 
-> Local KNX physical addres, identifying the KNX device. Default "15.15.22". This is not a group address, this represents the unique address of a konnex device in a konnex installation.
-
-- **Echo sent message to all node with same Group Address**
-
-> When the your gateway is an **KNX/IP Interface** (not a KNX/IP Router) or a **knxd in unicast mode** and if you have more than one node on your flows, having the same *group address*, whenever you send a MSG to the node, the other nodes with same *group address* doesn't react to this sent message. Setting this option to *true* (default), the other nodes receive the telegram that has been sent. If you're using an KNX/IP Router as a gateway instead, this behaviour is already built into the gateway and **this option will be ignored**.
-
-- **Show last update day and time in status**
-
-> Display last update day and time, in the format (day, hh:mm:ss);
-
-- **Show device name in status (require "Listen all Group Address" is checked)**
-
-> Display device name in node status. This option is only taken in consideration if "Listen all Group Address" is checked. Displays the KNX device name.
-
-- **Show datapoint in status**
-
-> Display the node's KNX Datapoint. 
-
-- **Suppress repeated (R-Flag) telegrams fom BUS**
-
-> When enabled, this option suppress the telegrams marked as "repeated" (with R-Flag) coming from the bus. The gateway will not react to telegrams coming from KNX bus, marked as "Repeated". Whenever a KNX device sends a telegram to the bus to a specific group address, it waits for an acknowledge signal, confirming that the telegram has arrived. If it doesn't receive this acknowledgemet, it sends the same telegrams again (for a maximum of 3 times). This can lead to multiple msg to be output by the KNX-Ultimate nodes. You can avoid this by setting the RBE filter on standard KNX-Ultimate nodes, but for KNX-Ultimate nodes set as "Universal", RBE filter is not avaiable, so you must enable this option.  https://support.knx.org/hc/en-us/articles/115003805665-Multiple-LL-acknowledgements
-
-- **Suppress ACK request**
-
-> This option help compatibility with old Siemens SWG1 148-1AB22 IP Interface firmware and other EHT/KNX interfaces that does'nt like the ACK. Default "unchecked". Check it to help compatibility
-
-- **Delay between each telegram (in milliseconds)**
-
-> This option allows you to specify a delay between each telegram sent to the KNX BUS. Increase the delay if your KNX/IP Interface/Router has trouble receiving ethernet telegrams, or in the ETS debugger, some telegrams are missing. The default is 50. The other option **and further multiply delay only between -read- telegrams** it's useful if you want to further increase the delay **only** between *read* telegrams, having lower proirity. For example, if you set the delay to ***50ms***, and set this value to ***10x***, you'll have a delay of 500ms between *read* telegrams. The delay between other *write* and *response* telegrams, remains 50ms.
-
-- **Loglevel**
-
-> Define the log level of the underling KNX library. Useful for debugging in case of problem. Normally, you don't need to change this. Normally, it's set to "Info"
-
-- **List of your nodes in all flows**
-
-> This is a list of all the knx-ultimate nodes, you inserted into your flows. This is useful, for example, to copy each group address and to paste it into a KNX Router filter table, for example. Or you can just check, if you wrongly added two knx-ultimate node with same Group Address but with different Datapoint.
-
-<br />
-<br />
 <img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/etslogo.png'>
-
-### WORKING WITH THE ETS CSV OR ESF FILE
 
 Instead of create a knx-ultimate node for each Group Address to control, you can import your ETS csv group addresses file or, starting from V 1.1.35, an ESF file as well (If, for example,  you only have ETS Inside). Supported ETS versions: ETS 4 and onwards.<br/>
 

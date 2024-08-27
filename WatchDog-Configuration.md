@@ -59,7 +59,7 @@ The WatchDog node outs a message whenever it receives an error from one of your 
 
 **In case of Watchdog self connection problem**
 
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/7.-WatchDog-Configuration" target="_blank">Please see here.</a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/WatchDog-Configuration" target="_blank">Please see here.</a>
 
 
 ```javascript

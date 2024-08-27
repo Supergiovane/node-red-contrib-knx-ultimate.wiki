@@ -1,8 +1,8 @@
 # FAQ E RISOLUZIONE DEI PROBLEMI
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/5.-FAQ-Troubleshoot"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-5.-FAQ-Troubleshoot"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-5.-FAQ-Troubleshoot"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
-<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-5.-FAQ-Troubleshoot"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/cn.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/usa-today.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-FAQ-Troubleshoot"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/germany.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-FAQ-Troubleshoot"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/italy.png"/></a>
+<a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/cn-FAQ-Troubleshoot"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/flags/cn.png"/></a>
 
 *Prima di tutto, grazie per acer scelto uno dei miei nodi! Ho lavorato molto su questo progetto e spero che apprezzerai i miei sforzi nell'offrire il mio lavoro a tutti gli utenti. <br/>
 Se sei qui, vuol dire che è probabile che tu abbia dei problemi. Mi dispiace. <br/> **Non preoccuparti e rilassati**, scopriremo qual è il tuo problema, perchè **knx-ultimate FUNZIONA**, ha  migliaia di installazioni nel mondo e l'ho installato anche per la mia casa. Quindi, per favore segui le FAQ e se hai ancora problemi, contattami.*
@@ -11,12 +11,12 @@ Se sei qui, vuol dire che è probabile che tu abbia dei problemi. Mi dispiace. <
 
 #### Segui questa checklist
 
-- Hai creato il [nodo di configurazione Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration) con l'IP e la porta che puntano al tuo KNX / Router / interfaccia IP?
+- Hai creato il [nodo di configurazione Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Gateway-configuration) con l'IP e la porta che puntano al tuo KNX / Router / interfaccia IP?
 - Se disponi di un **router KNX/IP**, devi inserire il campo **Host**, l'indirizzo IP KNX multicast **224.0.23.12** e la porta **3671**
 - Se hai un'**interfaccia KNX/IP**, devi inserire nel campo **Host**, l'indirizzo IP dell'interfaccia, ad esempio **192.168.1.22** e la porta **3671**
-- Se hai **due o più interfacce Ehternet** (come il Raspberry PI), specifica l'interfaccia Ethernet da utilizzare nel [nodo di Configurazione gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration) o disabilita totalmente l'interfaccia WIFI.
+- Se hai **due o più interfacce Ehternet** (come il Raspberry PI), specifica l'interfaccia Ethernet da utilizzare nel [nodo di Configurazione gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Gateway-configuration) o disabilita totalmente l'interfaccia WIFI.
 - Utilizzare solo router KNX/IP certificati (preferibili) o interfacce KNX/IP. Non utilizzare dispositivi "tutto in uno" o proxy o dispositivi che, oltre ad altre funzioni, facciano anche il routing KNX/IP. Una connessione stabile tra **LAN e KNX è la cosa più importante** e deve funzionare. Spendi qualcosa in più per un Router KNX/IP e non te ne pentirai.
-- Se si dispone di **un'interfaccia IP**, prova a disabilitare l'ACK selezionando *Sopprimi richieste ACK* nel [nodo di Configurazione gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration).
+- Se si dispone di **un'interfaccia IP**, prova a disabilitare l'ACK selezionando *Sopprimi richieste ACK* nel [nodo di Configurazione gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Gateway-configuration).
 - Segui il punto **POSSO RICEVERE SOLO TELEGRAMMI, MA NON INVIARLI - O VICE VERSA** 
 - Se stai eseguendo Node-Red in un container (o una VM), **ritarda l'avvio di node-red, dopo l'avvio del container**. Alcuni utenti segnalano che la scheda Ethernet è ancora inattiva all'avvio di node-red. Puoi prove arrestando manualmente node-red, disabilitando l'avvio automatico di node-red all'avvio, riavviare il contenitore, attendere 2-3 minuti e avviare manualmente node-red. Se KNX-Ultimate funziona, il problema è quello.
 
@@ -50,7 +50,7 @@ Se sei qui, vuol dire che è probabile che tu abbia dei problemi. Mi dispiace. <
 Potresti avere altri nodi KNX installati, magari perchè hai fatto qualche prova e ti sei dimenticato di disinstallarli.
 
 - Rimuovi tutte le altre palette KNX da node-red. Lascia solo knx-ultimate. Ricordati di rimuovere i nodi di configurazione, che sono nascosti.
-- Se si dispone di **un'interfaccia IP**, prova a disabilitare l'ACK selezionando *Sopprimi richieste ACK* nel [nodo di Configurazione gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration).
+- Se si dispone di **un'interfaccia IP**, prova a disabilitare l'ACK selezionando *Sopprimi richieste ACK* nel [nodo di Configurazione gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Gateway-configuration).
 
 </details>
 
@@ -100,7 +100,7 @@ Secure IP Router/Interfaces non funzionano se impostate su "sicure". Funzionano,
 
 La protezione da Flood Protection evita che l'interfaccia utente node-red smetta di rispondere, a causa di una quantità troppo elevata di messaggi inviati al pin di input del nodo, in un intervallo di tempo specificato di 1 secondo.<br/>
 Il numero massimo di msg che è possibile inviare a un nodo è 120 al secondo. <br/>
-[Vedi qui](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Protections)
+[Vedi qui](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/itProtections)
 
 - Correggi il tuo flow. Invia meno messaggi al nodo o usa un nodo **delay**.
 - Utilizza il filtro RBE per eliminare i messaggi con un payload uguale al payload corrente.
@@ -127,7 +127,7 @@ Vedrai che TUTTI i dispositivi, i software di controllo, i sistemi di visualizza
 
 La protezione ai riferimenti circolari evita che l'interfaccia utente node-red non risponda e che l'installazione di KNX venga inondata di telegrammi, disabilitando due nodi aventi lo stesso indirizzo di gruppo, che sono uniti insieme.<br/>
 Ad esempio, se si collega il pin **output** di un nodo con indirizzo di gruppo 0/1/1, al ping **input** di un altro nodo con lo stesso indirizzo di gruppo 0/1/1, la protezione verrà attivata. <br/>
-[Vedi qui](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Protections)
+[Vedi qui](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/itProtections)
 
 - Rivedi il tuo flow. Scollega i due nodi identici.
 - Utilizza il filtro RBE per scartare i messaggi con un payload uguale al payload corrente.

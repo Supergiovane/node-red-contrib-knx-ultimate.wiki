@@ -1,15 +1,15 @@
 
 * **OVERVIEW**
   * [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md)
-  * [FAQ + Troubleshoot](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/5.-FAQ-Troubleshoot)
+  * [FAQ + Troubleshoot](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot)
   * [Security best practices](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY)
 * **KNX DEVICE NODE (THE MOST USED)**
-  * [Gateway configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/1.-Gateway-configuration)
-  * [Device configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/2.-Node-Configuration)
-  * [Node Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Protections)
+  * [Gateway configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration)
+  * [Device configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX-Node-Configuration)
+  * [Node Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 * **OTHER KNX NODES**
   * [SCENE CONTROLLER NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration)
-  * [WATCHDOG NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/7.-WatchDog-Configuration)
+  * [WATCHDOG NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/WatchDog-Configuration)
   * [LOGGER NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration)
   * [GLOBAL CONTEXT NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable)
   * [ALERTER NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration)

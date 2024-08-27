@@ -3,12 +3,12 @@
 * [Video Youtube](https://www.youtube.com/playlist?list=PL9Yh1bjbLAYpfy1Auz6CKDfXUusgMwOQr)
 * [Presentazione](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Overview)
 * [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md)
-* [FAQ e risoluzione problemi](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-5.-FAQ-Troubleshoot)
+* [FAQ e risoluzione problemi](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-FAQ-Troubleshoot)
 * [Sicurezza domotica](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SECURITY)
 * **NODO DEVICE**
-  * [Configurazione Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-1.-Gateway-configuration)
-  * [Configuraazione Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-2.-Node-Configuration)
-  * [Protezioni del nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Protections)
+  * [Configurazione Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Gateway-configuration)
+  * [Configuraazione Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-KNX-Node-Configuration)
+  * [Protezioni del nodo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/itProtections)
   * *ESEMPI*
     * [Esempi](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 * **CONTROLLER SCENE**
@@ -16,7 +16,7 @@
   * *ESEMPI*
     * [Sample Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)
 * **WATCHDOG**
-  * [CONFIG Watchdog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-7.-WatchDog-Configuration)
+  * [CONFIG Watchdog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-WatchDog-Configuration)
   * *ESEMPI*
     * [Esempi WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)
 * **LOGGER**
