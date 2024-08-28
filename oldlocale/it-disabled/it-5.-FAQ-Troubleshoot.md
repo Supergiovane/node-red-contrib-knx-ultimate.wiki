@@ -142,4 +142,4 @@ Ad esempio, se si collega il pin **output** di un nodo con indirizzo di gruppo 0
 
 </details>
 
-Ora che il problema è stato risolto, puoi [![Donare tramite PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg?style=flat-square)](https://www.paypal.com/donate/?hosted_button_id=S8SKPUBSPK758) 
+Ora che il problema è stato risolto, puoi [![Donare tramite PayPal](https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/CodiceQR.png)](https://www.paypal.com/donate/?hosted_button_id=S8SKPUBSPK758) 
