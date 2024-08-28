@@ -6,7 +6,7 @@ Control your KNX intallation via Node-Red! A bunch of KNX nodes, with integrated
 <br/>
 
 > [!TIP]
-> I'm putting many effort, money and free time to this node, so please consider [MAKING A LITTLE DONATION](https://www.paypal.me/techtoday) if you're using KNX-Ultimate. Thanks!
+> I'm putting many effort, money and free time to this node, so please consider [MAKING A LITTLE DONATION](https://www.paypal.com/donate/?hosted_button_id=S8SKPUBSPK758) if you're using KNX-Ultimate. Thanks!
 
 <br/>
 <br/>
