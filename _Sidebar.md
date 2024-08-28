@@ -15,6 +15,8 @@
   * [ALERTER NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration)
   * [LOAD CONTROL NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration)
   * [VIEWER NODE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer)
+  * [AUTO RESPONDE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNXAutoResponder)
+  * [HOME ASSISTANT TRANSLATOR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HATranslator)
 * **HUE NODES**
   * [Gateway configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Bridge+configuration)  
   * [Light node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light) 
