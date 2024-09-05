@@ -2,19 +2,18 @@
 <br/>
 <p align='center'> <img src='https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/huehub.jpg' width='40%'></p>
 
-The HUE nodeset has been integrated to allow anyone to link KNX and HUE in a simpler manner as possible.
+This node registers to the Hue Bridge.
 
-The HUE nodeset is using the V2 clip API version.
+Just set the Bridge's IP and click **CONNECT**.  
+You can also manually set the credentials.
 
-In this page, you can learn how to link the things toghether.
-First of all, you need to have a Bridge V2 (square bridge). Then you can add it to the HUE node.
-The process is very straightforward.
 
-Just set the Bridge's IP and click **CONNECT** button.
-
-| Property | Description                                     |
-| -------- | ----------------------------------------------- |
-| IP       | Put here the bridge's IP (the IP must be fixed) |
-| Name     | The bridge's name                               |
+**General**
+|Property|Description|
+|--|--|
+| IP | Put here the bridge's IP (the IP must be fixed) |
+| CONNECT | This button will start the registering process with HUE Bridge. The bridge ID field is automatically read from the bridge after pressing **CONNECT**. You can then choose to register new credentials, or to **SET CREDENTIALS MANUALLY**. If you choose to set credentials manually, just fill in the fields. |
+| Name | The bridge's name |
+| Reveal | Reveals the secret key pair Username and Client Key, so you can copy and use it wherever you want. |
 
 ![image.png](../img/hude-config.png)
