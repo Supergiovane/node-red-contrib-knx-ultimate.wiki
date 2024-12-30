@@ -2,6 +2,7 @@
 
 *First of all, thank you to use one of my node-red nodes! I worked a lot on this node and i hope you'll enjoy my efforts in offering my work to all users.<br/> 
 If you're here, you may have some issues. I'm sorry about that.<br/>**Don't worry and relax**, we'll find what your problem is, because the **knx-ultimate node WORKS**, it has about thousand installations around the world and i have it installed as well for my home. So please follow the FAQ and if you "i'm still having problem", contact me.*
+Be aware that the minimum **nodejs version is 16** or above.
 
 ## THE NODE DOESN'T WORK
 
