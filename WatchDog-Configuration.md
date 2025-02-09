@@ -25,7 +25,7 @@ You can send an Email to the KNX installer responsible to your Building, or you 
 | Property                      | Description                                                                                         |
 | ----------------------------- | --------------------------------------------------------------------------------------------------- |
 | Gateway                       | Selected KNX gateway.                                                                               |
-| Group Address to monitor      | The node will send a telegram to this address and monitors the message flowing through the KNX BUS. |
+| Group Address to monitor      | The node will send a telegram to this address and monitors the message flowing through the KNX BUS. The Datapoint must be DPT 1.x (boolean).|
 | Name                          | Node Name                                                                                           |
 | Auto start the watchdog timer | The watchdog timer starts automatically on deploy or on node-red start.                             |
 | Check level                   | See below                                                                                           |
