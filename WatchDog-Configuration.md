@@ -177,11 +177,8 @@ The Config-Node will change the settings and reconnect with new parameters.<br /
 
 Be careful, if you restart node-red, the new settings are reverted to the settings specified in the Config-Node.<br />
 
-ALL parameters are OPTIONAL <br />
+**ALL parameters are OPTIONAL** <br />
 
-Please <a href="https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog"
-
-    target="_blank">see here for other examples.</a>.
 
 ```javascript
 
@@ -198,7 +195,8 @@ msg.setGatewayConfig={IP:"224.0.23.12",Port:3671,PhysicalAddress:"15.15.1",BindT
 Protocol:"Multicast", importCSV:`"Group name" "Address" "Central" "Unfiltered" "Description" "DatapointType" "Security"
 "Attuatori luci" "0/-/-" "" "" "" "" "Auto"
 "Luci primo piano" "0/0/-" "" "" "" "" "Auto"
-"Luce camera da letto" "0/0/1" "" "" "" "DPST-1-1" "Auto"};`
+"Luce camera da letto" "0/0/1" "" "" "" "DPST-1-1" "Auto"};`}
+
 return msg;
 
 ```
@@ -236,3 +234,4 @@ return msg;
 ## SEE ALSO
 
 [Sample WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)
+
