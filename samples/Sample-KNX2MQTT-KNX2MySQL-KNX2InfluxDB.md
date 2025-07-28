@@ -1,6 +1,6 @@
 ## MYSQL, MQTT, INFLUXDB Sample
 
-<img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/MQQT-INFLUXDB.png" width="90%"><br/>
+<img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/MQQT-INFLUXDB.jpg" width="90%"><br/>
 
 In this example, you can learn how to save KNX Data to InfluxDB, MYSQL, and send it to MQTT.<br/>
 This example has been kindly by [frankvandenhurk](https://github.com/frankvandenhurk).  
