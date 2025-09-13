@@ -1,4 +1,4 @@
-🌐 Language: [EN](Gateway-configuration) | [IT](it-Gateway-configuration) | [DE](de-Gateway-configuration) | [简体中文](zh-CN-Gateway-configuration)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Gateway-configuration) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Gateway-configuration) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-Gateway-configuration)
 ---
 
 # Configurazione del KNX Gateway

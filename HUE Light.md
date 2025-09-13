@@ -1,4 +1,4 @@
-🌐 Language: [EN](HUE Light) | [IT](it-HUE Light) | [DE](de-HUE Light) | [简体中文](zh-CN-HUE Light)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Light) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Light) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Light)
 ---
 
 <p>This node controls Philips HUE lights (single or grouped) and maps their commands/states to KNX.</p>

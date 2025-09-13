@@ -1,4 +1,4 @@
-🌐 Language: [EN](HUE Light sensor) | [IT](it-HUE Light sensor) | [DE](de-HUE Light sensor) | [简体中文](zh-CN-HUE Light sensor)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light+sensor) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Light+sensor) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Light+sensor) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Light+sensor)
 ---
 
 <p>This node reads lux events from a HUE Light Sensor and maps them to KNX.</p>

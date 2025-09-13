@@ -1,4 +1,4 @@
-🌐 Language: [EN](HUE Motion) | [IT](it-HUE Motion) | [DE](de-HUE Motion) | [简体中文](zh-CN-HUE Motion)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Motion) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Motion) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Motion) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Motion)
 ---
 
 <p>该节点从 HUE 运动传感器读取运动事件并发布到 KNX。</p>

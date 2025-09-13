@@ -1,4 +1,4 @@
-🌐 Language: [EN](knxUltimateViewer) | [IT](it-knxUltimateViewer) | [DE](de-knxUltimateViewer) | [简体中文](zh-CN-knxUltimateViewer)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-knxUltimateViewer) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-knxUltimateViewer) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-knxUltimateViewer)
 ---
 
 <p>该节点与 Node‑RED 仪表板的 <b>ui_template</b> 节点配合使用。<br/>

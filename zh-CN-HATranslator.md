@@ -1,4 +1,4 @@
-🌐 Language: [EN](HATranslator) | [IT](it-HATranslator) | [DE](de-HATranslator) | [简体中文](zh-CN-HATranslator)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HATranslator) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HATranslator) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HATranslator) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HATranslator)
 ---
 
 <p>此节点将输入msg转换为有效的true/false值。<p>

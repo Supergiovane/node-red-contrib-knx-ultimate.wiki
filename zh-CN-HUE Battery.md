@@ -1,4 +1,4 @@
-🌐 Language: [EN](HUE Battery) | [IT](it-HUE Battery) | [DE](de-HUE Battery) | [简体中文](zh-CN-HUE Battery)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Battery) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Battery) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Battery) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Battery)
 ---
 
 <p>该节点将 HUE 设备的电池电量映射到 KNX，并在电量变化时发出事件。</p>

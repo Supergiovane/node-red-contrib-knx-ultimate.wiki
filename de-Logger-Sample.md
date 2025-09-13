@@ -1,4 +1,4 @@
-🌐 Language: [EN](Logger-Sample) | [IT](it-Logger-Sample) | [DE](de-Logger-Sample) | [简体中文](zh-CN-Logger-Sample)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Logger-Sample) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Sample) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-Logger-Sample)
 ---
 
 # Logger -Samples

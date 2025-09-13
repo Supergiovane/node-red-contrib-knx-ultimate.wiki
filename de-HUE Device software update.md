@@ -1,4 +1,4 @@
-🌐 Language: [EN](HUE Device software update) | [IT](it-HUE Device software update) | [DE](de-HUE Device software update) | [简体中文](zh-CN-HUE Device software update)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Device+software+update) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Device+software+update) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Device+software+update) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Device+software+update)
 ---
 
 <p>Dieser Node überwacht, ob ein HUE‑Gerät ein Software‑Update hat, und spiegelt den Status nach KNX.</p>

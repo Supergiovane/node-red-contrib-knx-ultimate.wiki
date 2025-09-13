@@ -1,4 +1,4 @@
-🌐 Language: [EN](HUE Light sensor) | [IT](it-HUE Light sensor) | [DE](de-HUE Light sensor) | [简体中文](zh-CN-HUE Light sensor)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light+sensor) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Light+sensor) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Light+sensor) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Light+sensor)
 ---
 
 <p>该节点从 HUE 光照传感器读取 Lux 事件并发布到 KNX。</p>

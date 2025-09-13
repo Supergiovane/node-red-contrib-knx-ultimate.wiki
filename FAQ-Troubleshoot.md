@@ -1,4 +1,4 @@
-🌐 Language: [EN](FAQ-Troubleshoot) | [IT](it-FAQ-Troubleshoot) | [DE](de-FAQ-Troubleshoot) | [简体中文](zh-CN-FAQ-Troubleshoot)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-FAQ-Troubleshoot) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-FAQ-Troubleshoot) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-FAQ-Troubleshoot)
 ---
 
 # FAQ AND TROUBLESHOOT

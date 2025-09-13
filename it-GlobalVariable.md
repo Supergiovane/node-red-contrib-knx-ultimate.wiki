@@ -1,4 +1,4 @@
-🌐 Language: [EN](GlobalVariable) | [IT](it-GlobalVariable) | [DE](de-GlobalVariable) | [简体中文](zh-CN-GlobalVariable)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-GlobalVariable) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-GlobalVariable) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-GlobalVariable)
 ---
 
 <!-- <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/simple2.png" width="40%"><br/> -->

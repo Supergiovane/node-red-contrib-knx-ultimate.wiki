@@ -1,4 +1,4 @@
-🌐 Language: [EN](SECURITY) | [IT](it-SECURITY) | [DE](de-SECURITY) | [简体中文](zh-CN-SECURITY)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SECURITY) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-SECURITY) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-SECURITY)
 ---
 
 # Security Policy

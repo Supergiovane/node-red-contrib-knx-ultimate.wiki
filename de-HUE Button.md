@@ -1,4 +1,4 @@
-🌐 Language: [EN](HUE Button) | [IT](it-HUE Button) | [DE](de-HUE Button) | [简体中文](zh-CN-HUE Button)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Button) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Button) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Button) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Button)
 ---
 
 <p>Dieser Node leitet Ereignisse eines HUE‑Buttons weiter und ordnet sie KNX‑Gruppenadressen zu.</p>

@@ -1,4 +1,4 @@
-🌐 Language: [EN](LoadControl-Configuration) | [IT](it-LoadControl-Configuration) | [DE](de-LoadControl-Configuration) | [简体中文](zh-CN-LoadControl-Configuration)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-LoadControl-Configuration) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-LoadControl-Configuration) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-LoadControl-Configuration)
 ---
 
 # KNX负载控制节点

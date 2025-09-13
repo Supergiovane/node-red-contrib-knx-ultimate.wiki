@@ -1,4 +1,4 @@
-🌐 Language: [EN](SceneController-Configuration) | [IT](it-SceneController-Configuration) | [DE](de-SceneController-Configuration) | [简体中文](zh-CN-SceneController-Configuration)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SceneController-Configuration) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-SceneController-Configuration) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-SceneController-Configuration)
 ---
 
 # Scene Controller（场景控制器）

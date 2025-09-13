@@ -1,4 +1,4 @@
-🌐 Language: [EN](Protections) | [IT](it-Protections) | [DE](de-Protections) | [简体中文](zh-CN-Protections)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Protections) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Protections) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-Protections)
 ---
 
 # Node self protection

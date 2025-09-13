@@ -1,4 +1,4 @@
-🌐 Language: [EN](WatchDog-Configuration) | [IT](it-WatchDog-Configuration) | [DE](de-WatchDog-Configuration) | [简体中文](zh-CN-WatchDog-Configuration)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/WatchDog-Configuration) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-WatchDog-Configuration) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-WatchDog-Configuration) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-WatchDog-Configuration)
 ---
 
 # WatchDog

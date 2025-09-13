@@ -1,4 +1,4 @@
-🌐 Language: [EN](Home) | [IT](it-Home) | [DE](de-Home) | [简体中文](zh-CN-Home)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Home) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Home) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Home) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-Home)
 ---
 
 ![Logo](https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/logo-big.png)

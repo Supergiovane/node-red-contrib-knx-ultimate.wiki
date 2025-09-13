@@ -1,4 +1,4 @@
-🌐 Language: [EN](HUE Scene) | [IT](it-HUE Scene) | [DE](de-HUE Scene) | [简体中文](zh-CN-HUE Scene)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Scene) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Scene) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Scene) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Scene)
 ---
 
 <p>This node recalls HUE scenes via KNX and maps KNX inputs to HUE scene actions.</p>

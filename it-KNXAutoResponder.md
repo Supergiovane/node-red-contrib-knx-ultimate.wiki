@@ -1,4 +1,4 @@
-🌐 Language: [EN](KNXAutoResponder) | [IT](it-KNXAutoResponder) | [DE](de-KNXAutoResponder) | [简体中文](zh-CN-KNXAutoResponder)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNXAutoResponder) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-KNXAutoResponder) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-KNXAutoResponder) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-KNXAutoResponder)
 ---
 
 <p> Questo nodo risponderà alle richieste di lettura del bus KNX.

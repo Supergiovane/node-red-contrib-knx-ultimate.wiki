@@ -1,4 +1,4 @@
-🌐 Language: [EN](HUE Battery) | [IT](it-HUE Battery) | [DE](de-HUE Battery) | [简体中文](zh-CN-HUE Battery)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Battery) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Battery) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Battery) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Battery)
 ---
 
 <p>Dieser Node spiegelt den Batteriestand eines HUE‑Geräts nach KNX und sendet Ereignisse bei Änderungen.</p>

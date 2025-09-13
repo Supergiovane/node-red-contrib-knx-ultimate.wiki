@@ -1,4 +1,4 @@
-🌐 Language: [EN](HUE Zigbee connectivity) | [IT](it-HUE Zigbee connectivity) | [DE](de-HUE Zigbee connectivity) | [简体中文](zh-CN-HUE Zigbee connectivity)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Zigbee+connectivity) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Zigbee+connectivity) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Zigbee+connectivity) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Zigbee+connectivity)
 ---
 
 <p>该节点从 HUE 设备读取 Zigbee 连接状态，并发布到 KNX。</p>

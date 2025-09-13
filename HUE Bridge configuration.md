@@ -1,4 +1,4 @@
-🌐 Language: [EN](HUE Bridge configuration) | [IT](it-HUE Bridge configuration) | [DE](de-HUE Bridge configuration) | [简体中文](zh-CN-HUE Bridge configuration)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Bridge+configuration) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Bridge+configuration) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Bridge+configuration) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Bridge+configuration)
 ---
 
 <H1><p align='center'>PHILIPS HUE NODES</p></H1>
