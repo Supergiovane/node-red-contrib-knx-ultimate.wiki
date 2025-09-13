@@ -1,4 +1,4 @@
-<p>This node lets you get the events from your HUE contact sensor.</p>
+<p>This node forwards events from a HUE contact sensor and maps them to KNX group addresses.</p>
 
 Start typing in the GA field, the name or group address of your KNX device, the avaiable devices start showing up while you're typing.
 
@@ -7,11 +7,11 @@ Start typing in the GA field, the name or group address of your KNX device, the 
 |--|--|
 | KNX GW | Select the KNX gateway to be used |
 | HUE Bridge | Select the HUE Bridge to be used |
-| Hue Sensor | HUE contact sensor to be used. The avaiable contact sensors start showing up while you're typing.|
+| HUE Sensor | HUE contact sensor to be used (autocomplete while typing).|
 
-| Property | Description                                                                                                                    |
-| -------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| Contact  | As soon as a contact sensor is being open/closed, a _true_ KNX value is sent to this group address, otherwise _false_ is sent. |
+| Property | Description |
+|--|--|
+| Contact | When the contact opens/closes, send KNX value: _true_ on active/open, otherwise _false_. |
 
 ### Outputs
 
@@ -20,5 +20,4 @@ Start typing in the GA field, the name or group address of your KNX device, the 
 
 ### Details
 
-`msg.payload` is used as the payload of the published message.
-It contains the detailed event sent by your Hue device so you can use it for whatever you want.
+`msg.payload` carries the raw HUE event (boolean/object). Use it for custom logic if needed.

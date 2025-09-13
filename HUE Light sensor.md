@@ -1,26 +1,25 @@
-<p>This node lets you get the events from your HUE motion device.</p>
+<p>This node reads lux events from a HUE Light Sensor and maps them to KNX.</p>
 
-Here you can get the HUE Light Sensors light events, that represents a lux value, evetytime the ambient light changes.<br/>
-Start typing in the GA field, the name or group address of your KNX device, the avaiable devices start showing up while you're typing.
+It emits the ambient illuminance (lux) each time it changes. Start typing in the GA field (name or Group Address) to link the KNX GA; devices appear while you type.
 
 **General**
 |Property|Description|
 |--|--|
 | KNX GW | Select the KNX gateway to be used |
 | HUE Bridge | Select the HUE Bridge to be used |
-| Hue Sensor | HUE sensor to be used. The avaiable buttons start showing up while you're typing.|
+| HUE Sensor | HUE Light Sensor to use (autocomplete while typing).|
 | Read status at startup | Read the status at startup and emit the event to the KNX bus at startup/reconnection. (Default "no")|
 
-| Property | Description                                   |
-| -------- | --------------------------------------------- |
-| Lux      | Lux value will be sent to this group address. |
+**Mapping**
+| Property | Description |
+|--|--|
+| Lux | KNX GA that receives the lux value. |
 
 ### Outputs
 
 1. Standard output
-   : payload (integer) : the standard output of the command.
+: payload (number): current lux value.
 
 ### Details
 
-`msg.payload` is used as the payload of the published message.  
-It contains the detailed event sent by your Hue devicem so you can use it for whatever you want.
+`msg.payload` carries the numeric lux value. Use it for custom logic if needed.

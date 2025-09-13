@@ -1,8 +1,8 @@
-<p>his node lets you get the events from your HUE button.</p>
+<p>This node forwards events from a HUE button and maps them to KNX group addresses.</p>
 
 Link the Group Adresses you want, to the respective events.  
 All fields are optional.  
-The **toggle values** option is enabled by default. This option toggles the value of each KNX group address (_true/false, increase/decrease dim_)  
+The <b>Toggle values</b> option is enabled by default. It toggles the mapped KNX values (true/false, increase/decrease dim).  
 Start typing in the GA field, the name or group address of your KNX device, the avaiable devices start showing up while you're typing.
 The Status fields need to be filled only if you set the _Toggle values_ option.  
 This allows the internal logic to be aware of external devices, like wall switches.
@@ -16,14 +16,14 @@ This allows the internal logic to be aware of external devices, like wall switch
 
 <br/>
 
-| Property      | Description                                                                                                                                                                                                                                                              |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Switch        | As soon as you quickly press and release your HUE button, this event fires                                                                                                                                                                                               |
-| Switch Status | To allow internal logic to take care of the external KNX devices, for example an external wall switch, you should set this group address                                                                                                                                 |
-| Dim           | This event is used either to send DIM (increase/decrease) or true/false commands to the KNX group address                                                                                                                                                                |
-| Toggle values | Enable or disable toggling values. If enabled, all values toggles, otherwise, all values are sent as _true_ or _increase dim_, to the selected KNX group address. If unchecked, you'll able to select the payload to be sent to KNX bus every time you press the button. |
-| Switch send   | Only visible when _Toggle values_ is _false_. Set the value to be sent when pushing the button.                                                                                                                                                                          |
-| Dim send      | Only visible when _Toggle values_ is _false_. Set the dimming direction to be sent when dimming.                                                                                                                                                                         |
+| Property      | Description |
+| ------------- | ----------- |
+| Switch        | Fires on a quick press/release of the HUE button; maps to a KNX GA. |
+| Switch Status | Optional GA when Toggle values is enabled; keeps in sync with external devices (e.g., wall switch). |
+| Dim           | Event for dimming: increase/decrease, or send true/false to the KNX GA. |
+| Toggle values | If enabled, KNX values toggle; otherwise values are sent as constant _true_ or _increase dim_. If disabled, you can select explicit payloads to send. |
+| Switch send   | Visible only if Toggle values is disabled. Value sent on press. |
+| Dim send      | Visible only if Toggle values is disabled. Dimming direction sent. |
 
 ### Outputs
 
@@ -32,6 +32,4 @@ This allows the internal logic to be aware of external devices, like wall switch
 
 ### Details
 
-`msg.payload` is used as the payload of the published message.
-If it contains an Object it will be converted to a JSON string before being sent.  
-It contains the detailed event sent by your Hue devicem so you can use it for whatever you want.
+`msg.payload` carries the raw HUE event (object or string). Objects are stringified before sending. Use it for custom logic if needed.

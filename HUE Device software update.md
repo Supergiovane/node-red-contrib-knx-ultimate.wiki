@@ -1,4 +1,4 @@
-<p>This node monitors wether the selected device has a software update avaiable.</p>
+<p>This node monitors whether a selected HUE device has a software update available and publishes the status to KNX.</p>
     
 Start typing the name or group address of your KNX device in the GA field, the avaiable devices start showing up while
 you're typing.
@@ -8,15 +8,16 @@ you're typing.
 |--|--|
 | KNX GW | Select the KNX gateway to be used |
 | HUE Bridge | Select the HUE Bridge to be used |
-| Hue Device | HUE Device to be monitored for software update. The avaiable devices start showing up while you're typing.|
+| HUE Device | HUE device to monitor for software updates (autocomplete while typing).|
 
-| Property               | Description                                                                                                                                                                                                                                     |
-| ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Status                 | The software update status KNX group address. The payload of this KNX group address will change to _true_ if a device has a software update avaiable or is installing the update, or if the update is ready to be installed, otherwise _false_. |
-| Read status at startup | Read the status at startup and emit the event to the KNX bus at startup/reconnection. (Default "yes")                                                                                                                                           |
+**Mapping**
+| Property | Description |
+|--|--|
+| Status | KNX GA reflecting update status. _true_ if an update is available/ready/being installed, otherwise _false_. |
+| Read status at startup | Read current status at startup/reconnection and emit to KNX (default “yes”). |
 
 ### Outputs
 
 1. Standard output
-   : payload (boolean) : the standard output of the command.
-   : status (string) : the text representing the status. It can be: **no_update, update_pending, ready_to_install, installing**.
+: payload (boolean): update flag.
+: status (string): one of **no_update, update_pending, ready_to_install, installing**.

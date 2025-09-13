@@ -1,17 +1,16 @@
-<p>This node lets you get the battery level from your HUE device. Here you can get the HUE battery level events, that represents a percentage 0-100% value, evetytime the
-battery level changes.</p>
-    
-Start typing in the GA field, the name or group address of your KNX device, the avaiable devices start showing up while
-you're typing.
+<p>This node exposes the battery level of a HUE device to KNX and emits events when it changes.</p>
+
+Start typing in the GA field the KNX device name or Group Address to map; devices appear while you type.
 
 **General**
 |Property|Description|
 |--|--|
-| KNX GW | Select the KNX gateway to be used |
-| HUE Bridge | Select the HUE Bridge to be used |
-| Hue Sensor | HUE sensor to be used. The avaiable devices start showing up while you're typing.|
-| Read status at startup | Read the status at startup and emit the event to the KNX bus at startup/reconnection. (Default "no")|
+| KNX GW | KNX gateway used to publish the battery level. |
+| HUE Bridge | Target HUE Bridge. |
+| HUE Sensor | HUE device/sensor providing the battery level (autocomplete). |
+| Read status at startup | Read current level at startup/reconnection and emit to KNX. Default: “no”. |
 
-| Property | Description                                                                            |
-| -------- | -------------------------------------------------------------------------------------- |
-| Level    | The battery level group address. The group address must be a percentage 0-100% (5.001) |
+**Mapping**
+| Property | Description |
+|--|--|
+| Level | KNX GA for battery percentage (0–100%) — use DPT 5.001. |
