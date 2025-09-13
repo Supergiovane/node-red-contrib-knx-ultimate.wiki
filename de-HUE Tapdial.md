@@ -1,30 +1,28 @@
-<p> Mit diesem Knoten können Sie die Ereignisse von Ihrem Farbton -Rotationsgerät abrufen, z. B. das Tap -Zifferblatt. </p>
+<p>Dieser Node liest Dreh‑Ereignisse des HUE Tap Dial und spiegelt sie nach KNX.</p>
 
-Das Tap -Dial -Gerät verfügt über 4 Tasten und 1 Drehknopf.
-Sie finden die 4 Tasten im Knoten ** Hue -Taste **, nicht hier!
-Der Rotary -Service des Tap -Diales kann einen DIM (DataPoint 3.007), absolute Helligkeit (DataPoint 5.001) an den KNX -Bus senden, senden.
-oder eine zufällige Farbe (DataPoint 232.600) zur ausgewählten Gruppenadresse.
+Das Tap Dial hat 4 Tasten und 1 Drehknopf.  
+Die Tasten werden im Node <b>HUE Button</b> behandelt – dieser Node verarbeitet nur die Drehfunktion.  
+Die Drehung kann auf folgende KNX‑Datapoints gemappt werden: <b>DPT 3.007</b> (relatives Dimmen hoch/runter), <b>DPT 5.001</b> (absolute Helligkeit 0–100 %), oder <b>232.600</b> (vendor‑Farbauswahl).
 
 **Allgemein**
 | Eigenschaft | Beschreibung |
-|-|-|
-|KNX GW |Wählen Sie das zu verwendende KNX -Gateway |
-|Hue Bridge |Wählen Sie die zu verwendende Farbtonbrücke aus |
-|Farbtaste |Hue -Taste, die verwendet werden soll.Die bloßbaren Schaltflächen werden beim Tippen angezeigt
+|--|--|
+| KNX GW | Zu verwendendes KNX‑Gateway |
+| HUE Bridge | Zu verwendende HUE Bridge |
+| HUE Button | Tap‑Dial‑Gerät (Autocomplete während der Eingabe) |
 
 <br/>
 
-|Eigenschaft |Beschreibung |
-|-------- |--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-|Drehen |Dieser Befehl wird entweder zum Senden von DIM (erhöht/verringert), abendeiler Helligkeit oder zufälliger Farbe verwendet, abhängig vom ausgewählten Datenpunkt.Wenn die zufällige Farbe (DataPoint 232.600) ausgewählt ist, ** im Uhrzeigersinn ändert ** Änderungen zufällige Farben und ** gegen den Uhrzeigersinn ** das Licht auf ** weiß ** |
+**Mapping**
+| Eigenschaft | Beschreibung |
+|--|--|
+| Drehen | DPT 3.007 = Dimmen hoch/runter; DPT 5.001 = absolute Helligkeit (0–100 %); 232.600 = Farbe: Uhrzeigersinn → Zufallsfarben, Gegenuhrzeigersinn → Weiß |
 
 ### Ausgänge
 
-1. Standardausgabe
-: Payload (Zeichenfolge | Objekt): Die Standardausgabe des Befehls.
+1. Standardausgang
+: `msg.payload` (string|object): rohes HUE‑Ereignis (Objekte werden serialisiert)
 
 ### Details
 
-`msg.payload` wird als Nutzlast der veröffentlichten Nachricht verwendet.
-Wenn es ein Objekt enthält, wird es vor dem Versenden in eine JSON -Zeichenfolge konvertiert.
-Es enthält das detaillierte Ereignis, das Ihr Hue Devicem gesendet hat, damit Sie es für alles verwenden können, was Sie wollen.
+`msg.payload` kann für eigene Logik verwendet werden.

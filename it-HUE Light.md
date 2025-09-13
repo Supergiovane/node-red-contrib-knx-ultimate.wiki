@@ -1,4 +1,4 @@
-<p> Questo nodo ti consente di controllare la luce della tua tonalità di Philips e le luci raggruppate e ottiene anche gli stati di queste luci, da inviare al bus KNX. </p>
+<p>Questo nodo controlla le luci HUE (singole o raggruppate) e mappa comandi/stati su KNX.</p>
 
 **Generale**
 | Proprietà | Descrizione |
@@ -9,7 +9,7 @@
 
 <br/>
 
-** Opzioni **
+**Opzioni**
 
 Qui puoi scegliere gli indirizzi KNX per essere collegati ai comandi/stati della luce Avable Hue. <br/>
 Inizia a digitare nel campo GA, il nome o l'indirizzo di gruppo del dispositivo KNX, i dispositivi disponibili iniziano a mostrare mentre si digita.
@@ -22,43 +22,43 @@ Inizia a digitare nel campo GA, il nome o l'indirizzo di gruppo del dispositivo 
 
 <br/>
 
-** Dim **
+**Dim**
 | Proprietà | Descrizione |
 |-|-|
-|Control Dim |Relativo dimetti la luce della tonalità.È possibile impostare la velocità di attenuazione nella scheda ** _ comportamento _ **.|
+|Control Dim | Dim relativo della luce HUE. La velocità si imposta nella scheda **Behaviour**.|
 |Controllo % |Cambia la luminosità della luce della tonalità assoluta (0-100%) |
 |Stato % |Collegalo all'indirizzo del gruppo KNX di luminosità della luce |
-|Dim Speed ​​(MS) |La velocità di oscuramento, in millisecondi.Questo vale per la ** luce ** e anche per i ** datapoint dignite bianche ** in sintonizzazione.È "calcolato dallo 0% al 100%.|
+|Dim Speed (ms) | Velocità di dimming in millisecondi. Vale per la luce e per il “tunable white”. Calcolata sul range 0%→100%.|
 |Min Dim Luminosità |La luminosità minima che la lampada può raggiungere.Ad esempio, se si sta dimmulando la luce, la luce smetterà di attenuare la luminosità specificata.|
 |Max Dim Brightness |La massima luminosità che la lampada può raggiungere.Ad esempio, se si sta dimmulando la luce, la luce smetterà di attenuare la luminosità specificata.|
 
 <br/>
 
-** bianco sintonizzabile **
+**Tunable White**
 | Proprietà | Descrizione |
 |-|-|
-|Control Dim |Cambia la temperatura bianca della luce della tonalità, usando DPT 3.007 Dimming.È possibile impostare la velocità di attenuazione nella scheda ** _ _ ** |
-|Controllo % |Cambia la temperatura bianca della luce della tonalità, usando il DPT 5.001.Un valore di 0 è completamente caldo, un valore di 100 è pieno di freddo
-|Stato %|L'indirizzo del gruppo di stato della temperatura leggera.DataPoint è 5.001 valore assoluto.0 è completamente caldo, 100 ha freddo. |
-|Controllo Kelvin |** DPT 7.600: ** Imposta la temperatura della luce della tonalità in gradi Kelvin, usando la gamma KNX da 2000 a 6535. Questo intervallo verrà quindi trasformato in Mirek. <br/> ** DPT 9.002: ** Imposta la temperatura usando Philips Hue Range: 2000k - 6535k (Ambiace Range inizia a 2200k).Si prega di essere consapevoli, la conversione può produrre leggermente cambiamenti nel valore dei gradi Kelvin, a causa di KNX RGB o Kelvin gradi alla conversione dei gradi Mirek.
-|Stato Kelvin |** DPT 7.600: ** Ottieni la temperatura della luce della tonalità in gradi Kelvin, usando la gamma KNX da 2000 a 6535. Questa gamma verrà quindi trasformata in gradi di Kelvin. <br/> ** DPT 9.002: ** Ottieni la temperatura usando la gamma di Hue Philips: 2000k - 6535k (Ambiace Range a 2200k).Si prega di essere consapevoli, la conversione può produrre leggermente cambiamenti nel valore dei gradi di Kelvin, a causa di KNX RGB o Kelvin gradi alla conversione dei gradi Mirek.|
+|Control Dim | Cambia la temperatura del bianco con DPT 3.007 (velocità in **Behaviour**). |
+|Controllo % | Cambia la temperatura del bianco con DPT 5.001. 0 = caldo, 100 = freddo |
+|Stato %| GA di stato temperatura (DPT 5.001). 0 = caldo, 100 = freddo |
+|Controllo Kelvin | **DPT 7.600:** imposta in Kelvin con range KNX 2000–6535 (convertito in mirek).<br/>**DPT 9.002:** imposta in Kelvin con range HUE 2000–6535 (Ambiance da 2200). Possibili piccole variazioni per conversioni. |
+|Stato Kelvin | **DPT 7.600:** leggi in Kelvin via range KNX 2000–6535 (convertito).<br/>**DPT 9.002:** leggi in Kelvin via range HUE 2000–6535 (Ambiance da 2200). Possibili piccole variazioni per conversioni. |
 |Inverti Dim Direction |Inverte la direzione fioca.|
 <br/>
 
-** RGB/HSV **
+**RGB/HSV**
 | Proprietà | Descrizione |
 |-|-|
-|** sezione RGB ** ||
-|Controllo RGB |Questo comando viene utilizzato per cambiare il colore della luce della tonalità.DataPoint accettato è RGB Triplet (R, G, B).Il nodo gestisce la correzione del colore di gamma.Non appena si invia un KNX TELEGRAN COLORE, la luce si accende e imposta il colore e la luminosità, derivata dalla percezione umana della luminosità.Non appena si invia un telegramma KNX con R, G, B impostato a zero, la luce si spegne |
+|**Sezione RGB** ||
+|Controllo RGB | Cambia colore con tripla RGB (r,g,b); gestione gamut inclusa. L’invio colore accende la luce impostando colore/luminosità; con r,g,b=0 la luce si spegne |
 |Stato RGB |L'indirizzo del gruppo di stato del colore della luce.DataPoint accettato è RGB Triplet (R, G, B) |
-|** Sezione HSV ** ||
-|Color H Dim |Cagliare attraverso il cerchio cromatico HSV (HUE), usando DPT 3.007 Dimming.È possibile impostare la velocità di attenuazione nella scheda ** _ _ ** |
+|**Sezione HSV** ||
+|Color H Dim | Scorri la tonalità (HSV) con DPT 3.007; velocità in **Behaviour** |
 |Stato H %|Stato del circolo cromatico HSV. |
-|Control S Dim |Cambia la saturazione del colore della luce, usando DPT 3.007 Dimming.È possibile impostare la velocità di attenuazione nella scheda ** _ _ ** |
+|Control S Dim | Cambia saturazione con DPT 3.007; velocità in **Behaviour** |
 |Stato S %|L'indirizzo del gruppo di stato di saturazione del colore chiaro. |
 |Dim Speed ​​(MS) |La velocità di oscuramento, in millisecondi, dal basso alla scala superiore.|
                                                               
-Per controllare la "V" (luminosità) dell'HSV, utilizzare i controlli standard della scheda ** Dim **.
+Per controllare la “V” (luminosità) dell’HSV, usa i controlli standard nella scheda **Dim**.
 
 
 <br/>

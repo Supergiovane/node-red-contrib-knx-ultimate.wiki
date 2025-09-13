@@ -1,30 +1,28 @@
-<p> Questo nodo ti consente di ottenere gli eventi dal tuo dispositivo rotante Hue, ad esempio il quadrante del tap. </p>
+<p>Questo nodo legge gli eventi di rotazione del dispositivo HUE Tap Dial e li mappa su KNX.</p>
 
-Il dispositivo quadrante TAP ha 4 pulsanti e 1 manopola rotante.
-Puoi trovare i 4 pulsanti nel nodo del pulsante ** Hue **, non qui!
-Il servizio rotante del quadrante del tap, può inviare un Dim (dataPoint 3.007), luminosità assoluta (datapoint 5.001) al bus KNX,
-o un colore casuale (datapoint 232.600) all'indirizzo del gruppo selezionato.
+Il Tap Dial ha 4 pulsanti e 1 manopola.  
+I pulsanti sono gestiti dal nodo <b>HUE Button</b>; qui è gestita solo la rotazione.  
+La rotazione può essere mappata a: <b>DPT 3.007</b> (dim relativo su/giù), <b>DPT 5.001</b> (luminosità assoluta 0–100%) oppure <b>232.600</b> (controllo colore vendor).
 
 **Generale**
 | Proprietà | Descrizione |
-|-|-|
-|KNX GW |Seleziona il gateway KNX da utilizzare |
-|Bridge Hue |Seleziona il ponte Hue da utilizzare |
-|Button Hue |Pulsante Hue da utilizzare.I pulsanti disponibili iniziano a mostrare mentre digiti
+|--|--|
+| KNX GW | Seleziona il gateway KNX da utilizzare |
+| Bridge HUE | Seleziona la HUE Bridge da utilizzare |
+| HUE Button | Dispositivo Tap Dial (autocompletamento durante la digitazione) |
 
 <br/>
 
-|Proprietà |Descrizione |
-|-------- |--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|Ruotare |Questo comando viene utilizzato per inviare Dim (aumento/diminuzione), luminosità abosluta o un colore casuale, a seconda del punto dati selezionato.Se viene selezionato il colore casuale (datapoint 232.600), ** rotazione in senso orario ** cambia colori casuali e ** rotazione in senso antiorario ** Imposta la luce su ** bianco ** |
+**Mappatura**
+| Proprietà | Descrizione |
+|--|--|
+| Rotate | DPT 3.007 = dim su/giù; DPT 5.001 = luminosità assoluta (0–100%); 232.600 = colore: orario → colori casuali, antiorario → bianco |
 
 ### Output
 
-1. Output standard
-: payload (stringa | oggetto): l'output standard del comando.
+1. Uscita standard
+: `msg.payload` (string|object): evento HUE grezzo (gli oggetti sono serializzati)
 
 ### Dettagli
 
-`msg.payload` viene utilizzato come payload del messaggio pubblicato.
-Se contiene un oggetto verrà convertito in una stringa JSON prima di essere inviata.
-Contiene l'evento dettagliato inviato da Hue Devicem in modo da poterlo usare per quello che vuoi.
+Usa `msg.payload` per eventuale logica personalizzata.

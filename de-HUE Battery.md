@@ -14,3 +14,4 @@ Gib im GA‑Feld den KNX‑Gerätenamen oder die Gruppenadresse ein (Autocomplet
 | Eigenschaft | Beschreibung |
 |--|--|
 | Level | KNX‑GA für den Batteriestand (0–100 %) — DPT 5.001 verwenden. |
+Language: [EN](HUE Battery) | [IT](it-HUE Battery) | [DE](de-HUE Battery) | [简体中文](zh-CN-HUE Battery)

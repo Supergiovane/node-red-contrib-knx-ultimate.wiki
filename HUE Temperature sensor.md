@@ -1,25 +1,25 @@
-<p>This node lets you get the events from your HUE temperature device. Here you can get the HUE temperature events, that represents a celsius value, evetytime the ambient temp changes. Start typing in the GA field, the name or group address of your KNX device, the avaiable devices start showing up while you're typing.</p>
+<p>This node reads temperature (°C) from a HUE temperature sensor and maps it to KNX.</p>
+
+Start typing in the GA field (name or Group Address) to link the KNX GA; devices appear while you type.
 
 **General**
 |Property|Description|
 |--|--|
 | KNX GW | Select the KNX gateway to be used |
 | HUE Bridge | Select the HUE Bridge to be used |
-| Hue Sensor | HUE sensor to be used. The avaiable buttons start showing up while you're typing.|
-| Read status at startup | Read the status at startup and emit the event to the KNX bus at startup/reconnection.
-(Default "no")|
+| HUE Sensor | HUE temperature sensor (autocomplete while typing) |
+| Read status at startup | On startup/reconnect, read current value and send it to KNX (default: no) |
 
-**KNX**
+**Mapping**
 |Property|Description|
 |--|--|
-| Temp | temperature value, in Celsius degrees |
+| Temp | KNX GA for temperature in Celsius. Recommended DPT: <b>9.001</b> |
 
 ### Outputs
 
 1. Standard output
-   : payload (integer) : the standard output of the command.
+: `msg.payload` (number): current temperature in °C
 
 ### Details
 
-`msg.payload` is used as the payload of the published message.
-It contains the detailed event sent by your Hue devicem so you can use it for whatever you want.
+`msg.payload` carries the numeric temperature value.

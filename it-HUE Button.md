@@ -32,3 +32,4 @@ I campi “Status” servono solo con Toggle attivo, per tenere conto di stati e
 ### Dettagli
 
 `msg.payload` contiene l’evento HUE (oggetto o stringa). Gli oggetti vengono serializzati in JSON prima dell’invio.
+Language: [EN](HUE Button) | [IT](it-HUE Button) | [DE](de-HUE Button) | [简体中文](zh-CN-HUE Button)

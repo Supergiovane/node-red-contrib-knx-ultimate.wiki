@@ -1,26 +1,25 @@
-<p> Mit diesem Knoten können Sie die Ereignisse aus Ihrem Farbton -Bewegungsgerät erhalten. </p>
+<p>Dieser Node liest Lux‑Ereignisse eines HUE‑Lichtsensors und spiegelt sie nach KNX.</p>
 
-Hier können Sie die Hue -Licht -Sensoren -Licht -Ereignisse erhalten, die einen Lux -Wert darstellen, evetytime Das Umgebungslicht ändert sich. <br/>
-Tippen Sie in das Feld GA, die Name oder die Gruppenadresse Ihres KNX -Geräts, die avabaren Geräte werden beim Eingeben angezeigt.
+Es wird die Umgebungshelligkeit (Lux) bei Änderungen ausgegeben. Im GA‑Feld den KNX‑Gerätenamen oder die GA eingeben (Autocomplete), um die GA zu verknüpfen.
 
 **Allgemein**
 | Eigenschaft | Beschreibung |
 |-|-|
 |KNX GW |Wählen Sie das zu verwendende KNX -Gateway |
 |Hue Bridge |Wählen Sie die zu verwendende Farbtonbrücke aus |
-|Farbtonsensor |Hue -Sensor, der verwendet werden soll.Die bloßbaren Schaltflächen werden beim Tippen angezeigt
+| HUE Sensor | Zu verwendender HUE‑Lichtsensor (Autocomplete) |
 |Status bei Startup lesen |Lesen Sie den Status beim Start und geben Sie das Ereignis bei Startup/Wiederverbindung an den KNX -Bus aus.(Standard "nein") |
 
-|Eigenschaft |Beschreibung |
-|-------- |---------------------------------------------- |
-|Lux |Der Lux -Wert wird an diese Gruppenadresse gesendet.|
+**Zuordnung**
+| Eigenschaft | Beschreibung |
+|--|--|
+| Lux | KNX‑GA, die den Lux‑Wert erhält |
 
 ### Ausgänge
 
-1. Standardausgabe
-: Nutzlast (Ganzzahl): Die Standardausgabe des Befehls.
+1. Standardausgang
+: payload (number): aktueller Lux‑Wert
 
 ### Details
 
-`msg.payload` wird als Nutzlast der veröffentlichten Nachricht verwendet.
-Es enthält das detaillierte Ereignis, das Ihr Hue Devicem gesendet hat, damit Sie es für alles verwenden können, was Sie wollen.
+`msg.payload` enthält den numerischen Lux‑Wert.

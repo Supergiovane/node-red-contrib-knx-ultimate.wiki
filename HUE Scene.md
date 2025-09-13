@@ -1,10 +1,9 @@
-<p>This node lets you recall a HUE scene, via KNX.</p>
+<p>This node recalls HUE scenes via KNX and maps KNX inputs to HUE scene actions.</p>
 
 The node has 2 operating options: Simple mode and Multi mode.  
-**Simple mode** is the simplest mode, where you can activate one HUE scene using either a boolean Datapoint or a KNX scene Datapoint.  
-**Multi mode** is the more powerful one, where for multiple KNX scene numbers, you can activate multiple HUE scenes.
-Start typing in the GA field, the name or group address of your KNX device, the avaiable devices start showing up while you're typing.  
-This works also with the HUE scene text field.
+**Simple mode** activates a single HUE scene using either a boolean DPT or a KNX scene DPT.  
+**Multi mode** maps multiple KNX scene numbers to multiple HUE scenes.  
+Start typing in the GA field (name or Group Address) to link the KNX GA; autocomplete also applies to the HUE scene field.
 
 **General**
 |Property|Description|
@@ -15,24 +14,24 @@ This works also with the HUE scene text field.
 **Single mode tab**
 |Property|Description|
 |--|--|
-| Hue Scene | HUE scene to control. The avaiable scenes start showing up while you're typing.|
-| Recall as | This sets the calling mode. |
+| Hue Scene | HUE scene to recall (autocomplete). |
+| Recall as | Select how to trigger (boolean 1.x or scene 18.001). |
 
 **KNX**
 |Property|Description|
 |--|--|
-| Recall | Choose your group address to be used for recalling the HUE scene. In case of Datapoint 1.x, send _true_ to that group address to recall the scene, _false_ to switch off all lights belonging to the scene. |
-| # | Select the KNX scene number. Visible only with datapoint 18.001. |
-| Status | It's the scene status. _True_ when the scene is active, _false_ when the scene is not active. |
+| Recall | KNX GA to recall the HUE scene. With DPT 1.x send _true_ to recall, _false_ to switch off all scene lights. |
+| # | KNX scene number (only for DPT 18.001). |
+| Status | Scene status GA: _true_ when active, _false_ otherwise. |
 
 **Multi mode tab**
 |Property|Description|
 |--|--|
-| Recall | Choose your group address and datapoint to be used for recalling the HUE scene. |
+| Recall | KNX GA and DPT to recall HUE scenes by scene number. |
 
 **Scene selector**
 
-The scene selector list, contains all scenes, ativated for each KNX Scene number.  
+The scene selector lists all HUE scenes mapped to KNX scene numbers.  
 Click the <code>+add</code> button at the bottom of the list, to add a row.  
 Click the <code>X</code> on the far right of each row, to delete the row.  
 Drag the <code>toast</code> (the icon with three lines) at the far left of a row, to reorder the item in the list.
@@ -40,4 +39,4 @@ Drag the <code>toast</code> (the icon with three lines) at the far left of a row
 **Behaviour tab**
 |Property|Description|
 |--|--|
-| Node Input/Output PINs | Hide or show the input/output PINs. Input/output PINS allow the node to accept msg input from the flow and send msg output to the flow. Input msg must follow the HUE API v.2 Standards. Please refer to the [official HUE Api page](https://developers.meethue.com/develop/hue-api-v2/api-reference/#resource_light__id__put) |
+| Node Input/Output PINs | Hide/show I/O pins. Input must follow HUE API v2. See the [official HUE API](https://developers.meethue.com/develop/hue-api-v2/api-reference/#resource_light__id__put). |

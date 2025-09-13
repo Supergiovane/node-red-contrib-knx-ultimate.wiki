@@ -1,10 +1,9 @@
-<p> Mit diesem Knoten können Sie sich an eine Hue -Szene über KNX erinnern. </p>
+<p>Dieser Node ruft HUE‑Szenen über KNX auf und ordnet KNX‑Eingänge den HUE‑Szenen zu.</p>
 
-Der Knoten verfügt über 2 Betriebsoptionen: Einfacher Modus und Multi -Modus.
-** Einfacher Modus ** ist der einfachste Modus, in dem Sie eine Hue -Szene entweder mit einem Booleschen DataPoint oder einem KNX -Szenendatenpunkt aktivieren können.
-** Multi -Modus ** ist die leistungsstärkere, wobei Sie für mehrere KNX -Szenenzahlen mehrere Hue -Szenen aktivieren können.
-Tippen Sie in das Feld GA, die Name oder die Gruppenadresse Ihres KNX -Geräts, die avabaren Geräte werden beim Eingeben angezeigt.
-Dies funktioniert auch mit dem Feld der Hue -Szene.
+Zwei Modi: **Einfach** und **Multi**.  
+Im **Einfach**‑Modus rufst du eine einzelne HUE‑Szene per Bool‑DPT oder KNX‑Szenen‑DPT auf.  
+Im **Multi**‑Modus verknüpfst du mehrere KNX‑Szenennummern mit mehreren HUE‑Szenen.  
+Im GA‑Feld Geräte‑Name oder GA eingeben (Autocomplete); gilt auch für das HUE‑Szenenfeld.
 
 **Allgemein**
 | Eigenschaft | Beschreibung |
@@ -12,32 +11,32 @@ Dies funktioniert auch mit dem Feld der Hue -Szene.
 |KNX GW |Wählen Sie das zu verwendende KNX -Gateway |
 |Hue Bridge |Wählen Sie die zu verwendende Farbtonbrücke aus |
 
-** Registerkarte "Einzelmodus" **
+**Registerkarte Einfach**
 | Eigenschaft | Beschreibung |
 |-|-|
-|Hue -Szene |Hue -Szene zu kontrollieren.Die seriablen Szenen werden beim Tippen angezeigt
-|Rückruf als |Dies legt den Anrufmodus fest.|
+| HUE Szene | Zu verwendende HUE‑Szene (Autocomplete) |
+| Recall as | Auslösemethode (Bool 1.x oder Szene 18.001) |
 
-** KNX **
+**KNX**
 | Eigenschaft | Beschreibung |
 |-|-|
-|Rückruf |Wählen Sie Ihre Gruppenadresse aus, die zum Erinnern an die Hue -Szene verwendet werden kann.Im Falle von DataPoint 1.x senden Sie _TREE_ an diese Gruppenadresse, um die Szene abzurufen.|
-|# |Wählen Sie die KNX -Szenennummer aus.Nur mit DataPoint 18.001 sichtbar.|
-|Status |Es ist der Szenenstatus._True_ Wenn die Szene aktiv ist, _false_ Wenn die Szene nicht aktiv ist.|
+| Recall | KNX‑GA zum Aufruf. Bei DPT 1.x _true_ = Szene aufrufen, _false_ = alle Szenenlichter aus |
+| # | KNX‑Szenennummer (nur mit DPT 18.001) |
+| Status | Szenenstatus‑GA: _true_ aktiv, _false_ inaktiv |
 
-** Multi -Modus -Registerkarte **
+**Registerkarte Multi**
 | Eigenschaft | Beschreibung |
 |-|-|
-|Rückruf |Wählen Sie Ihre Gruppenadresse und Ihren Datenpunkt aus, um das Abrufen der Hue -Szene zu verwenden.|
+| Recall | KNX‑GA und DPT zum Aufruf nach Szenennummer |
 
-** Szenenauswahl **
+**Szenenauswahl**
 
-Die Szene -Selektorliste enthält alle Szenen, die für jede KNX -Szenennummer ativiert sind.
+Liste aller HUE‑Szenen, die KNX‑Szenennummern zugeordnet sind.
 Klicken Sie unten in der Liste auf die Schaltfläche <code>+add </code>, um eine Zeile hinzuzufügen.
 Klicken Sie ganz rechts in jeder Zeile auf den <code> x </code>, um die Zeile zu löschen.
 Ziehen Sie den <code> Toast </code> (das Symbol mit drei Zeilen) ganz links in einer Zeile, um das Element in der Liste neu zu ordnen.
 
-** Verhalten Tab **
+**Registerkarte Behaviour**
 | Eigenschaft | Beschreibung |
 |-|-|
-|Knoteneingang/Ausgangsnadeln |Ausblenden oder anzeigen Sie die Eingangs-/Ausgangsnadeln.Die Eingangs-/Ausgangsnadeln ermöglichen es dem Knoten, den MSG -Eingang aus dem Durchfluss zu akzeptieren und die MSG -Ausgabe an den Durchfluss zu senden.Eingabe -MSG muss den Hue -API v.2 -Standards folgen.Bitte beachten Sie die Seite [offizieller Hue -API] (§url0§) |
+| Node‑I/O‑Pins | Ein-/Ausblenden der Pins. Input folgt HUE API v2 (siehe [HUE API](https://developers.meethue.com/develop/hue-api-v2/api-reference/#resource_light__id__put)) |

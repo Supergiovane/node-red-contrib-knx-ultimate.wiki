@@ -18,3 +18,4 @@
 | Reveal | 显示密钥对（Username 与 Client Key），便于复制到其他地方使用。|
 
 ![image.png](../img/hude-config.png)
+Language: [EN](HUE Bridge configuration) | [IT](it-HUE Bridge configuration) | [DE](de-HUE Bridge configuration) | [简体中文](zh-CN-HUE Bridge configuration)

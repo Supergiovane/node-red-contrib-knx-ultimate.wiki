@@ -1,18 +1,18 @@
-<p>This node lets you control your Philips HUE light and grouped lights and also gets the states of this lights, to be sent to the KNX bus.</p>
+<p>This node controls Philips HUE lights (single or grouped) and maps their commands/states to KNX.</p>
 
 **General**
 |Property|Description|
 |--|--|
 | KNX GW | Select the KNX gateway to be used |
 | HUE Bridge | Select the HUE Bridge to be used |
-| Name | HUE light or HUE grouped light to be used. The avaiable lights and groups start showing up while you're typing.|
+| Name | HUE light or grouped light to use (autocomplete while typing).|
 
 <br/>
 
 **OPTIONS**
 
-Here you can choose the KNX addresses to be linked to the avaiable HUE light commands/states.<br/>
-Start typing in the GA field, the name or group address of your KNX device, the avaiable devices start showing up while you're typing.
+Here you can link KNX Group Addresses to the available HUE commands/states.<br/>
+Start typing in the GA field (name or Group Address); suggestions appear while you type.
 
 **Switch**
 |Property|Description|
@@ -25,23 +25,23 @@ Start typing in the GA field, the name or group address of your KNX device, the 
 **Dim**
 |Property|Description|
 |--|--|
-| Control dim | Relative DIM the HUE light. You can set the dimming speed in the **_Behaviour_** tab. |
+| Control dim | Relative DIM of the HUE light. You can set the dimming speed in the **Behaviour** tab. |
 | Control % | Changes the absolute HUE light's brightness (0-100%)|
 | Status % | Link this to the light's brightness status KNX group address |
-| Dim Speed (ms)                            | The dimming speed, in Milliseconds. This applies to the **light** and also to the **tunable white** dimming datapoints. It' calculated from 0% to 100%.       |
+| Dim Speed (ms)                            | Dimming speed in milliseconds. Applies to both the light brightness and the tunable‑white datapoints. Calculated over the 0%→100% range.       |
 | Min Dim brightness                        | Tha Minimum brightness that the lamp can reach. For example, if you are dimming the light down, the light will stop dimming at the specified brightness %.    |
 | Max Dim brightness                        | Tha Maximum brightness that the lamp can reach. For example, if you are dimming the light up, the light will stop dimming at the specified brightness %.     |
 
 <br/>
 
-**Tunable white**
+**Tunable White**
 |Property|Description|
 |--|--|
-| Control dim | Changes the HUE light's white temperature, using DPT 3.007 dimming. You can set the dimming speed in the **_Behaviour_** tab.|
-| Control % | Changes the HUE light's white temperature, using the DPT 5.001. A value of 0 is full warm, a value of 100 is full cold.|
-| Status %| The light temperature status group address. Datapoint is 5.001 absolute value. 0 is full warm, 100 is full cold.|
-| Control kelvin | **DPT 7.600:** set the HUE light's temperature in Kelvin degrees, using the KNX range from 2000 to 6535. This range will be then transformed in mirek.<br/>**DPT 9.002:** set the temperature using Philips HUE range: 2000K - 6535K (Ambiance range starts at 2200K). Please be aware, conversion may produce slightly changes in Kelvin degrees value, due to KNX RGB or Kelvin degrees to HUE mirek degrees conversion.|
-| Status kelvin | **DPT 7.600:** get the HUE light's temperature in Kelvin degrees, using the KNX range from 2000 to 6535. This range will be then transformed in kelvin degrees.<br/>**DPT 9.002:** get the temperature using Philips HUE range: 2000K - 6535K (Ambiance range starts at 2200K). Please be aware, conversion may produce slightly changes in Kelvin degrees value, due to KNX RGB or Kelvin degrees to HUE mirek degrees conversion. |
+| Control dim | Change white temperature using DPT 3.007 dimming. Speed is set in the **Behaviour** tab.|
+| Control % | Change white temperature using DPT 5.001. 0 = full warm, 100 = full cold.|
+| Status %| Temperature status GA. DPT 5.001 absolute value: 0 = full warm, 100 = full cold.|
+| Control kelvin | **DPT 7.600:** set temperature in Kelvin using the KNX range 2000–6535 (converted to HUE mirek).<br/>**DPT 9.002:** set temperature using HUE range 2000–6535 K (Ambiance starts at 2200 K). Conversions may introduce small deviations.|
+| Status kelvin | **DPT 7.600:** read temperature in Kelvin using KNX range 2000–6535 (converted from HUE).<br/>**DPT 9.002:** read temperature using HUE range 2000–6535 K (Ambiance starts at 2200 K). Conversions may introduce small deviations. |
 | Invert dim direction | Inverts the DIM direction. |
 <br/>
 
@@ -49,16 +49,16 @@ Start typing in the GA field, the name or group address of your KNX device, the 
 |Property|Description|
 |--|--|
 | **RGB section** ||
-| Control rgb| This command is used to change the HUE light's color. Accepted datapoint is RGB triplet (r,g,b). The node handles the gamut color correction. As soon as you send a color KNX telegran, the light turns on and sets color and brightness, derived from the brightness human perception. As soon as you send a KNX telegram with r,g,b set to zero, the light turns off |
+| Control rgb| Change color using RGB triplet (r,g,b). Gamut correction is handled. Sending a color turns the light on and sets color/brightness (perceptual). Sending r,g,b = 0 turns the light off. |
 | Status rgb | The light's color status group address. Accepted datapoint is RGB triplet (r,g,b)|
 | **HSV section** ||
-| Color H dim | Cycle through the HSV chromatic circle (HUE), using DPT 3.007 dimming. You can set the dimming speed in the **_Behaviour_** tab.|
+| Color H dim | Cycle through HSV hue using DPT 3.007 dimming. Speed is set in the **Behaviour** tab.|
 | Status H %| Status of the HSV chromatic circle.|
 | Control S dim | Changes the light's color saturation, using DPT 3.007 dimming. You can set the dimming speed in the **_Behaviour_** tab.|
 | Status S %| The light color saturation status group address.|
 | Dim Speed (ms) | The dimming speed, in Milliseconds, from bottom to top scale. |   
                                                               
-For controlling the "V" (brightness) of the HSV, please use the standard controls of the **DIM** tab. 
+For controlling the HSV “V” (brightness), use the standard controls under the **Dim** tab. 
 
 
 <br/>

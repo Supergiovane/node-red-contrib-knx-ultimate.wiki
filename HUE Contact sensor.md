@@ -21,3 +21,4 @@ Start typing in the GA field, the name or group address of your KNX device, the 
 ### Details
 
 `msg.payload` carries the raw HUE event (boolean/object). Use it for custom logic if needed.
+Language: [EN](HUE Contact sensor) | [IT](it-HUE Contact sensor) | [DE](de-HUE Contact sensor) | [简体中文](zh-CN-HUE Contact sensor)

@@ -14,3 +14,4 @@
 |属性|说明|
 |--|--|
 | 等级 | 电池百分比的 KNX 组地址（0–100%），使用 DPT 5.001。|
+Language: [EN](HUE Battery) | [IT](it-HUE Battery) | [DE](de-HUE Battery) | [简体中文](zh-CN-HUE Battery)

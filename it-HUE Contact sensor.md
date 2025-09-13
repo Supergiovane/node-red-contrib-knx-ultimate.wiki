@@ -21,3 +21,4 @@ Inizia a digitare nel campo GA, il nome o l'indirizzo di gruppo del dispositivo 
 ### Dettagli
 
 `msg.payload` contiene l’evento HUE (boolean/oggetto) per eventuale logica personalizzata.
+Language: [EN](HUE Contact sensor) | [IT](it-HUE Contact sensor) | [DE](de-HUE Contact sensor) | [简体中文](zh-CN-HUE Contact sensor)

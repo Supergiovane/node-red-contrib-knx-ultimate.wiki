@@ -21,3 +21,4 @@ Tippen Sie in das Feld GA, die Name oder die Gruppenadresse Ihres KNX -Geräts, 
 ### Details
 
 `msg.payload` enthält das HUE‑Ereignis (Boolean/Objekt) für eigene Logik.
+Language: [EN](HUE Contact sensor) | [IT](it-HUE Contact sensor) | [DE](de-HUE Contact sensor) | [简体中文](zh-CN-HUE Contact sensor)

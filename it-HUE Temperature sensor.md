@@ -1,25 +1,25 @@
-<p> Questo nodo ti consente di ottenere gli eventi dal dispositivo di temperatura della tonalità.Qui puoi ottenere gli eventi di temperatura della tonalità, che rappresenta un valore di Celsius, cambia la temperatura ambientale.Inizia a digitare nel campo GA, il nome o l'indirizzo di gruppo del dispositivo KNX, i dispositivi disponibili iniziano a mostrare mentre si digita. </p>
+<p>Questo nodo legge la temperatura (°C) da un sensore HUE e la mappa su KNX.</p>
+
+Inizia a digitare nel campo GA (nome o indirizzo di gruppo) per collegare la GA KNX; i dispositivi compaiono durante la digitazione.
 
 **Generale**
 | Proprietà | Descrizione |
-|-|-|
-|KNX GW |Seleziona il gateway KNX da utilizzare |
-|Bridge Hue |Seleziona il ponte Hue da utilizzare |
-|Sensore Hue |Sensore Hue da utilizzare.I pulsanti disponibili iniziano a mostrare mentre digiti
-|Leggi lo stato all'avvio |Leggi lo stato all'avvio ed emetti l'evento al bus KNX all'avvio/riconnessione.
-(Predefinito "no") |
+|--|--|
+| KNX GW | Seleziona il gateway KNX da utilizzare |
+| Bridge HUE | Seleziona la HUE Bridge da utilizzare |
+| Sensore HUE | Sensore di temperatura HUE (autocompletamento) |
+| Leggi lo stato all’avvio | All’avvio/riconnessione, leggi il valore corrente e invialo su KNX (predefinito: no) |
 
-** knx **
+**Mapping**
 | Proprietà | Descrizione |
-|-|-|
-|Temp |Valore di temperatura, in gradi Celsius |
+|--|--|
+| Temp | GA KNX per la temperatura in °C. DPT consigliato: <b>9.001</b> |
 
 ### Output
 
-1. Output standard
-: payload (intero): l'output standard del comando.
+1. Uscita standard
+: `msg.payload` (number): temperatura corrente in °C
 
 ### Dettagli
 
-`msg.payload` viene utilizzato come payload del messaggio pubblicato.
-Contiene l'evento dettagliato inviato da Hue Devicem in modo da poterlo usare per quello che vuoi.
+`msg.payload` contiene il valore numerico della temperatura.

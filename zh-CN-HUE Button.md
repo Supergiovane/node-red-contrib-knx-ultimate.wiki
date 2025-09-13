@@ -33,3 +33,4 @@
 ### 细节
 
 `msg.payload` 为 HUE 原始事件（对象或字符串），对象在发送前会被序列化。
+Language: [EN](HUE Button) | [IT](it-HUE Button) | [DE](de-HUE Button) | [简体中文](zh-CN-HUE Button)

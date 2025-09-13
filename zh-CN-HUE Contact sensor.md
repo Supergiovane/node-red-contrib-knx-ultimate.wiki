@@ -21,3 +21,4 @@
 ### 细节
 
 `msg.payload` 为 HUE 事件（布尔/对象），可用于自定义逻辑。
+Language: [EN](HUE Contact sensor) | [IT](it-HUE Contact sensor) | [DE](de-HUE Contact sensor) | [简体中文](zh-CN-HUE Contact sensor)

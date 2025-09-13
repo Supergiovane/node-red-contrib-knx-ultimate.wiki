@@ -1,25 +1,24 @@
-<p> Mit diesem Knoten können Sie die Ereignisse aus Ihrem Farbton -Bewegungsgerät erhalten. </p>
+<p>Dieser Node liest Bewegungsereignisse eines HUE‑Bewegungssensors und spiegelt sie nach KNX.</p>
 
-Hier können Sie die Hue -Motion -Ereignisse erhalten.
-Tippen Sie in das Feld GA, die Name oder die Gruppenadresse Ihres KNX -Geräts, die avabaren Geräte werden beim Eingeben angezeigt.
+Im GA‑Feld KNX‑Gerätenamen oder Gruppenadresse eingeben (Autocomplete), um die GA zu verknüpfen.
 
 **Allgemein**
 | Eigenschaft | Beschreibung |
 |-|-|
 |KNX GW |Wählen Sie das zu verwendende KNX -Gateway |
 |Hue Bridge |Wählen Sie die zu verwendende Farbtonbrücke aus |
-|Farbtonsensor |Hue -Sensor, der verwendet werden soll.Die bloßbaren Schaltflächen werden beim Tippen angezeigt
+| HUE Sensor | Zu verwendender HUE‑Bewegungssensor (Autocomplete) |
 
-|Eigenschaft |Beschreibung |
-|-------- |------------------------------------------------------------------------------------------------------------------- |
-|Bewegung |Sobald sich jemand in den Bereich des Bewegungsgeräts bewegt, wird ein _true_ Knx -Wert an diese Gruppenadresse gesendet, ansonsten wird _false_ gesendet.|
+**Zuordnung**
+| Eigenschaft | Beschreibung |
+|--|--|
+| Bewegung | _true_ bei Bewegung, sonst _false_ |
 
 ### Ausgänge
 
-1. Standardausgabe
-: Nutzlast (Boolean): Die Standardausgabe des Befehls.** Richtig ** für Bewegung |** Falsch ** für Bewegungsende.
+1. Standardausgang
+: payload (boolean): **true** bei Bewegung, **false** bei Bewegungsende
 
 ### Details
 
-`msg.payload` wird als Nutzlast der veröffentlichten Nachricht verwendet.
-Es enthält das detaillierte Ereignis, das Ihr Hue Devicem gesendet hat, damit Sie es für alles verwenden können, was Sie wollen.
+`msg.payload` enthält den booleschen Bewegungszustand.

@@ -1,10 +1,9 @@
-<p> Questo nodo ti consente di ricordare una scena di tonalità, tramite knx. </p>
+<p>Questo nodo richiama scene HUE via KNX, mappando gli input KNX ad azioni HUE.</p>
 
-Il nodo ha 2 opzioni operative: modalità semplice e modalità multi.
-** Modalità semplice ** è la modalità più semplice, in cui è possibile attivare una scena di tonalità utilizzando un punto dati booleano o un punto dati della scena KNX.
-** MULTI MODE ** è la più potente, in cui per più numeri di scena KNX, è possibile attivare più scene di tonalità.
-Inizia a digitare nel campo GA, il nome o l'indirizzo di gruppo del dispositivo KNX, i dispositivi disponibili iniziano a mostrare mentre si digita.
-Funziona anche con il campo di testo della scena Hue.
+Due modalità: **Simple** e **Multi**.  
+In **Simple** richiami una singola scena HUE con DPT booleano o scena KNX.  
+In **Multi** associ più numeri scena KNX a più scene HUE.  
+Nel campo GA digita nome o indirizzo di gruppo per collegare la GA; l’autocompletamento vale anche per il campo scena HUE.
 
 **Generale**
 | Proprietà | Descrizione |
@@ -12,32 +11,32 @@ Funziona anche con il campo di testo della scena Hue.
 |KNX GW |Seleziona il gateway KNX da utilizzare |
 |Bridge Hue |Seleziona il ponte Hue da utilizzare |
 
-** Scheda in modalità singola **
+**Scheda Simple mode**
 | Proprietà | Descrizione |
 |-|-|
-|SCENA HUE |Scena della tonalità da controllare.Le scene disponibili iniziano a presentarsi mentre digita
-|Ricorda come |Questo imposta la modalità chiamata.|
+| HUE Scene | Scena HUE da richiamare (autocompletamento) |
+| Recall as | Modalità di richiamo (boolean 1.x o scena 18.001) |
 
-** knx **
+**KNX**
 | Proprietà | Descrizione |
 |-|-|
-|RICHIAMO |Scegli il tuo indirizzo di gruppo da utilizzare per ricordare la scena della tonalità.In caso di DataPoint 1.x, inviare _true_ a quell'indirizzo di gruppo per ricordare la scena, _false_ per spegnere tutte le luci appartenenti alla scena.|
-|# |Seleziona il numero della scena KNX.Visibile solo con DataPoint 18.001.|
-|Stato |È lo stato della scena._True_ quando la scena è attiva, _false_ quando la scena non è attiva.|
+| Recall | GA KNX per il richiamo. Con DPT 1.x invia _true_ per richiamare, _false_ per spegnere le luci della scena |
+| # | Numero scena KNX (solo per DPT 18.001) |
+| Status | Stato scena: _true_ attiva, _false_ non attiva |
 
-** scheda modalità multipla **
+**Scheda Multi mode**
 | Proprietà | Descrizione |
 |-|-|
-|RICHIAMO |Scegli il tuo indirizzo di gruppo e il punto dati da utilizzare per ricordare la scena della tonalità.|
+| Recall | GA e DPT per richiamare scene HUE tramite numero scena |
 
-** Selettore scene **
+**Selettore scene**
 
-L'elenco dei selettori della scena, contiene tutte le scene, ativate per ogni numero di scena KNX.
+Elenco di tutte le scene HUE mappate ai numeri scena KNX.
 Fai clic sul pulsante <code>+Aggiungi </code> nella parte inferiore dell'elenco, per aggiungere una riga.
 Fai clic sul <code> x </code> all'estrema destra di ogni riga, per eliminare la riga.
 Trascina il <code> toast </code> (l'icona con tre righe) all'estrema sinistra di una riga, per riordinare l'elemento nell'elenco.
 
-** scheda comportamento **
+**Scheda Behaviour**
 | Proprietà | Descrizione |
 |-|-|
-|Pin di input/output del nodo |Nascondi o mostra i pin di input/output.I pin di input/output consentono al nodo di accettare l'ingresso MSG dal flusso e inviare l'uscita MSG al flusso.L'MSG di input deve seguire gli standard API V.2 HUE.Fare riferimento alla [pagina API HUE ufficiale] (§url0§) |
+| Pin di I/O del nodo | Mostra/Nascondi i PIN. L’input deve seguire HUE API v2 (vedi [HUE API](https://developers.meethue.com/develop/hue-api-v2/api-reference/#resource_light__id__put)) |

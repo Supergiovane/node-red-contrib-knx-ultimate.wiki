@@ -17,3 +17,4 @@ You can also manually set the credentials.
 | Reveal | Reveals the secret key pair Username and Client Key, so you can copy and use it wherever you want. |
 
 ![image.png](../img/hude-config.png)
+Language: [EN](HUE Bridge configuration) | [IT](it-HUE Bridge configuration) | [DE](de-HUE Bridge configuration) | [简体中文](zh-CN-HUE Bridge configuration)

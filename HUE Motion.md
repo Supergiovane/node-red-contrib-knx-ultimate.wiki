@@ -1,25 +1,24 @@
-<p>This node lets you get the events from your HUE motion device.</p>
+<p>This node reads motion events from a HUE motion sensor and maps them to KNX.</p>
 
-Here you can get the HUE motion events.  
-Start typing in the GA field, the name or group address of your KNX device, the avaiable devices start showing up while you're typing.
+Start typing in the GA field (name or Group Address) to link the KNX GA; devices appear while you type.
 
 **General**
 |Property|Description|
 |--|--|
 | KNX GW | Select the KNX gateway to be used |
 | HUE Bridge | Select the HUE Bridge to be used |
-| Hue Sensor | HUE sensor to be used. The avaiable buttons start showing up while you're typing.|
+| HUE Sensor | HUE motion sensor to use (autocomplete while typing).|
 
-| Property | Description                                                                                                                         |
-| -------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Motion   | As soon as someone moves in the motion device's range, a _true_ KNX value is sent to this group address, otherwise _false_ is sent. |
+**Mapping**
+| Property | Description |
+|--|--|
+| Motion | Send _true_ when motion is detected, otherwise _false_. |
 
 ### Outputs
 
 1. Standard output
-   : payload (boolean) : the standard output of the command. **true** for motion | **false** for motion end.
+: payload (boolean): **true** on motion, **false** on motion end.
 
 ### Details
 
-`msg.payload` is used as the payload of the published message.  
-It contains the detailed event sent by your Hue devicem so you can use it for whatever you want.
+`msg.payload` carries the boolean motion state.
