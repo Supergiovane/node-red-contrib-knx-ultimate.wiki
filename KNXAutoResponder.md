@@ -1,3 +1,6 @@
+🌐 Language: [EN](KNXAutoResponder) | [IT](it-KNXAutoResponder) | [DE](de-KNXAutoResponder) | [简体中文](zh-CN-KNXAutoResponder)
+---
+
 <p>This node will respond to read requests from the KNX BUS.  
     
 The node records all telegrams transmitted to the KNX BUS and store the values in memory.  

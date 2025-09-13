@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Tapdial) | [IT](it-HUE Tapdial) | [DE](de-HUE Tapdial) | [简体中文](zh-CN-HUE Tapdial)
+---
+
 <p>此节点读取 HUE Tap Dial 的旋转事件，并将其映射到 KNX。</p>
 
 Tap Dial 具有 4 个按钮和 1 个旋钮。  

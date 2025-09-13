@@ -1,3 +1,6 @@
+🌐 Language: [EN](Protections) | [IT](it-Protections) | [DE](de-Protections) | [简体中文](zh-CN-Protections)
+---
+
 # 节点自我保护
 
 KNX-untimate有两种类型的内部保护，以保护您的KNX公共汽车免受洪水泛滥，如果您在流动中犯了一些错误，则您的节点红色的GUI免于反应迟钝。<br/> <br/>

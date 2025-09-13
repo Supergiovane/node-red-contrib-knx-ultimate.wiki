@@ -1,3 +1,6 @@
+🌐 Language: [EN](KNXAutoResponder) | [IT](it-KNXAutoResponder) | [DE](de-KNXAutoResponder) | [简体中文](zh-CN-KNXAutoResponder)
+---
+
 <p>此节点将响应KNX总线的读取请求。
     
 节点记录所有传输到KNX总线并将值存储在内存中的电报。

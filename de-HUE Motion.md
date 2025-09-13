@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Motion) | [IT](it-HUE Motion) | [DE](de-HUE Motion) | [简体中文](zh-CN-HUE Motion)
+---
+
 <p>Dieser Node liest Bewegungsereignisse eines HUE‑Bewegungssensors und spiegelt sie nach KNX.</p>
 
 Im GA‑Feld KNX‑Gerätenamen oder Gruppenadresse eingeben (Autocomplete), um die GA zu verknüpfen.

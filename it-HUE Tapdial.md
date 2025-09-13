@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Tapdial) | [IT](it-HUE Tapdial) | [DE](de-HUE Tapdial) | [简体中文](zh-CN-HUE Tapdial)
+---
+
 <p>Questo nodo legge gli eventi di rotazione del dispositivo HUE Tap Dial e li mappa su KNX.</p>
 
 Il Tap Dial ha 4 pulsanti e 1 manopola.  

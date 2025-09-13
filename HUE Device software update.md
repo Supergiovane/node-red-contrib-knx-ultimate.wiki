@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Device software update) | [IT](it-HUE Device software update) | [DE](de-HUE Device software update) | [简体中文](zh-CN-HUE Device software update)
+---
+
 <p>This node monitors whether a selected HUE device has a software update available and publishes the status to KNX.</p>
     
 Start typing the name or group address of your KNX device in the GA field, the avaiable devices start showing up while

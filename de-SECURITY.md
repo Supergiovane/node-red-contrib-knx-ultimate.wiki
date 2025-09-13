@@ -1,3 +1,6 @@
+🌐 Language: [EN](SECURITY) | [IT](it-SECURITY) | [DE](de-SECURITY) | [简体中文](zh-CN-SECURITY)
+---
+
 # Sicherheitsrichtlinie
 
 Home Automation ist kein Witz.Bitte betrachten Sie alle Gefahren, die die Verwendung dieses Repositorys zur Kontrolle Ihres Hauses oder des Gebäudes beinhalten.

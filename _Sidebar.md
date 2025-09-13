@@ -7,6 +7,7 @@
   - [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md)
   - [FAQ + Troubleshoot](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot)
   - [Security best practices](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY)
+  - [Docs: Language bar](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Docs-Language-Bar)
 - **KNX DEVICE NODE (THE MOST USED)**
   - [Gateway configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration)
   - [Device configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX-Node-Configuration)

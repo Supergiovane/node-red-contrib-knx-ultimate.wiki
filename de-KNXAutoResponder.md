@@ -1,3 +1,6 @@
+🌐 Language: [EN](KNXAutoResponder) | [IT](it-KNXAutoResponder) | [DE](de-KNXAutoResponder) | [简体中文](zh-CN-KNXAutoResponder)
+---
+
 <p> Dieser Knoten antwortet auf Leseanfragen aus dem KNX -Bus.
     
 Der Knoten zeichnet alle an den KNX -Bus übertragenen Telegramme auf und speichert die Werte im Speicher.

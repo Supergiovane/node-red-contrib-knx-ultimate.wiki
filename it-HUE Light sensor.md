@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Light sensor) | [IT](it-HUE Light sensor) | [DE](de-HUE Light sensor) | [简体中文](zh-CN-HUE Light sensor)
+---
+
 <p>Questo nodo legge gli eventi (lux) da un sensore di luce HUE e li espone su KNX.</p>
 
 Emette l’illuminamento ambientale (lux) a ogni variazione. Nel campo GA digita nome o indirizzo di gruppo per collegare la GA KNX (autocompletamento).

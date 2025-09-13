@@ -1,3 +1,6 @@
+🌐 Language: [EN](SceneController-Configuration) | [IT](it-SceneController-Configuration) | [DE](de-SceneController-Configuration) | [简体中文](zh-CN-SceneController-Configuration)
+---
+
 <p>The scene controllre node, behaves exactly as a scene controller KNX device. It's capable of saving and recalling a scene.</p>
 
 # SCENE CONTROLLER NODE SETTINGS

@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Light) | [IT](it-HUE Light) | [DE](de-HUE Light) | [简体中文](zh-CN-HUE Light)
+---
+
 <p>此节点使您可以控制飞利浦色调灯和分组的灯光，还可以将此灯的状态发送到KNX巴士。</p>
 
 **一般的**

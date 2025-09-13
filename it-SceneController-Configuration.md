@@ -1,3 +1,6 @@
+🌐 Language: [EN](SceneController-Configuration) | [IT](it-SceneController-Configuration) | [DE](de-SceneController-Configuration) | [简体中文](zh-CN-SceneController-Configuration)
+---
+
 # Scene Controller
 
 Il nodo Scene Controller si comporta come un dispositivo KNX di controllo scene: consente di salvare e richiamare una scena.

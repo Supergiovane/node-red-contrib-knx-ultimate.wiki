@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Temperature sensor) | [IT](it-HUE Temperature sensor) | [DE](de-HUE Temperature sensor) | [简体中文](zh-CN-HUE Temperature sensor)
+---
+
 <p>此节点读取 HUE 温度传感器的温度（°C），并将其映射到 KNX。</p>
 
 在 GA 字段（名称或组地址）中输入以关联 KNX GA；输入时会显示设备建议。

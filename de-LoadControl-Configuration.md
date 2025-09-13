@@ -1,3 +1,6 @@
+🌐 Language: [EN](LoadControl-Configuration) | [IT](it-LoadControl-Configuration) | [DE](de-LoadControl-Configuration) | [简体中文](zh-CN-LoadControl-Configuration)
+---
+
 # KNX Load Control Node
 
 Mit dem Load‑Control‑Node schaltest du Lasten (Waschmaschine, Ofen usw.) automatisch ab, wenn der Verbrauch einen Schwellwert überschreitet.

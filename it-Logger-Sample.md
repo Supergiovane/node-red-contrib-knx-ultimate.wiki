@@ -1,3 +1,6 @@
+🌐 Language: [EN](Logger-Sample) | [IT](it-Logger-Sample) | [DE](de-Logger-Sample) | [简体中文](zh-CN-Logger-Sample)
+---
+
 # Campioni di logger
 
 

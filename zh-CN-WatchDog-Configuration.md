@@ -1,3 +1,6 @@
+🌐 Language: [EN](WatchDog-Configuration) | [IT](it-WatchDog-Configuration) | [DE](de-WatchDog-Configuration) | [简体中文](zh-CN-WatchDog-Configuration)
+---
+
 # WatchDog（看门狗）
 
 用于检测与网关或特定 KNX 设备的连接状况，并在出现故障时执行自动化操作。

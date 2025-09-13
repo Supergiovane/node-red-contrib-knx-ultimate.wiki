@@ -1,3 +1,6 @@
+🌐 Language: [EN](FAQ-Troubleshoot) | [IT](it-FAQ-Troubleshoot) | [DE](de-FAQ-Troubleshoot) | [简体中文](zh-CN-FAQ-Troubleshoot)
+---
+
 # FAQ und Troubleshooting
 
 Vielen Dank, dass du meine Node‑RED‑Nodes verwendest! Wenn du hier bist, gibt es wahrscheinlich ein Problem – kein Stress, wir bekommen es gelöst. KNX‑Ultimate ist stabil und weit verbreitet. Folge den Punkten unten; am Ende stehen die Kontaktwege.

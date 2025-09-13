@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Zigbee connectivity) | [IT](it-HUE Zigbee connectivity) | [DE](de-HUE Zigbee connectivity) | [简体中文](zh-CN-HUE Zigbee connectivity)
+---
+
 <p>This node retrieves the Zigbee connectivity status from a HUE device and exposes it to KNX.</p>
 
 Start typing the KNX device name or Group Address in the GA field; suggestions appear while you type.

@@ -1,3 +1,6 @@
+🌐 Language: [EN](KNXAutoResponder) | [IT](it-KNXAutoResponder) | [DE](de-KNXAutoResponder) | [简体中文](zh-CN-KNXAutoResponder)
+---
+
 <p> Questo nodo risponderà alle richieste di lettura del bus KNX.
     
 Il nodo registra tutti i telegrammi trasmessi al bus KNX e memorizzano i valori in memoria.

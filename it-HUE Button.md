@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Button) | [IT](it-HUE Button) | [DE](de-HUE Button) | [简体中文](zh-CN-HUE Button)
+---
+
 <p>Questo nodo inoltra gli eventi di un pulsante HUE mappandoli su indirizzi di gruppo KNX.</p>
 
 Collega gli indirizzi di gruppo desiderati ai rispettivi eventi.  
@@ -32,4 +35,3 @@ I campi “Status” servono solo con Toggle attivo, per tenere conto di stati e
 ### Dettagli
 
 `msg.payload` contiene l’evento HUE (oggetto o stringa). Gli oggetti vengono serializzati in JSON prima dell’invio.
-Language: [EN](HUE Button) | [IT](it-HUE Button) | [DE](de-HUE Button) | [简体中文](zh-CN-HUE Button)

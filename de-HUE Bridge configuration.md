@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Bridge configuration) | [IT](it-HUE Bridge configuration) | [DE](de-HUE Bridge configuration) | [简体中文](zh-CN-HUE Bridge configuration)
+---
+
 <h1><p align='center'>PHILIPS HUE NODES</p></h1>
 <br/>
 <p align='center'>
@@ -18,4 +21,3 @@ Alternativ können die Zugangsdaten manuell hinterlegt werden.
 | Reveal | Zeigt das Schlüsselpaar (Username und Client Key) an, um es zu kopieren und anderweitig zu verwenden. |
 
 ![image.png](../img/hude-config.png)
-Language: [EN](HUE Bridge configuration) | [IT](it-HUE Bridge configuration) | [DE](de-HUE Bridge configuration) | [简体中文](zh-CN-HUE Bridge configuration)

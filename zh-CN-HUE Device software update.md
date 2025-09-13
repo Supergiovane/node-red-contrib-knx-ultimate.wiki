@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Device software update) | [IT](it-HUE Device software update) | [DE](de-HUE Device software update) | [简体中文](zh-CN-HUE Device software update)
+---
+
 <p>该节点监控 HUE 设备的软件更新状态，并发布到 KNX。</p>
     
 开始在GA字段中键入KNX设备的名称或组地址，可用的设备开始显示

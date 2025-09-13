@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Contact sensor) | [IT](it-HUE Contact sensor) | [DE](de-HUE Contact sensor) | [简体中文](zh-CN-HUE Contact sensor)
+---
+
 <p>该节点将 HUE 接触传感器事件映射到 KNX 组地址。</p>
 
 开始输入GA字段，KNX设备的名称或组地址，可用设备在输入时开始显示。
@@ -21,4 +24,3 @@
 ### 细节
 
 `msg.payload` 为 HUE 事件（布尔/对象），可用于自定义逻辑。
-Language: [EN](HUE Contact sensor) | [IT](it-HUE Contact sensor) | [DE](de-HUE Contact sensor) | [简体中文](zh-CN-HUE Contact sensor)

@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Device software update) | [IT](it-HUE Device software update) | [DE](de-HUE Device software update) | [简体中文](zh-CN-HUE Device software update)
+---
+
 <p>Dieser Node überwacht, ob ein HUE‑Gerät ein Software‑Update hat, und spiegelt den Status nach KNX.</p>
     
 Geben Sie den Namen oder die Gruppenadresse Ihres KNX -Geräts im Feld GA ein.

@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Tapdial) | [IT](it-HUE Tapdial) | [DE](de-HUE Tapdial) | [简体中文](zh-CN-HUE Tapdial)
+---
+
 <p>This node reads rotary events from a HUE Tap Dial and maps them to KNX.</p>
 
 The Tap Dial has 4 buttons and 1 rotary knob.  

@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Tapdial) | [IT](it-HUE Tapdial) | [DE](de-HUE Tapdial) | [简体中文](zh-CN-HUE Tapdial)
+---
+
 <p>Dieser Node liest Dreh‑Ereignisse des HUE Tap Dial und spiegelt sie nach KNX.</p>
 
 Das Tap Dial hat 4 Tasten und 1 Drehknopf.  

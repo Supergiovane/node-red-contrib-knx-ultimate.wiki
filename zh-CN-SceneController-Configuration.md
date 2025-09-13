@@ -1,3 +1,6 @@
+🌐 Language: [EN](SceneController-Configuration) | [IT](it-SceneController-Configuration) | [DE](de-SceneController-Configuration) | [简体中文](zh-CN-SceneController-Configuration)
+---
+
 # Scene Controller（场景控制器）
 
 该节点与 KNX 场景控制器一致：可以保存和召回场景。

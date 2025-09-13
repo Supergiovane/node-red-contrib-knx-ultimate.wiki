@@ -1,3 +1,6 @@
+🌐 Language: [EN](LoadControl-Configuration) | [IT](it-LoadControl-Configuration) | [DE](de-LoadControl-Configuration) | [简体中文](zh-CN-LoadControl-Configuration)
+---
+
 # KNX负载控制节点
 
 <p>使用负载控制节点，当电流消耗超过一定阈值时，您可以自动管理负载（洗衣机，烤箱等）的断开连接。

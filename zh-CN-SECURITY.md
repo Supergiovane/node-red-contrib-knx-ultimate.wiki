@@ -1,3 +1,6 @@
+🌐 Language: [EN](SECURITY) | [IT](it-SECURITY) | [DE](de-SECURITY) | [简体中文](zh-CN-SECURITY)
+---
+
 # 安全政策
 
 家庭自动化不是开玩笑。请考虑所有涉及使用此存储库来控制您的房屋或建筑物的危险。

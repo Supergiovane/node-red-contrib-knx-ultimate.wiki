@@ -1,3 +1,6 @@
+🌐 Language: [EN](Protections) | [IT](it-Protections) | [DE](de-Protections) | [简体中文](zh-CN-Protections)
+---
+
 # Node self protection
 
 KNX-Ultimate has two types of internal protection, to protect your KNX Bus from being flooded and your Node-RED GUI from being unresponsive, if you make some mistake in your flows.<br/>

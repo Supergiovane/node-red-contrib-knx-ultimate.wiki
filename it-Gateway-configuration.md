@@ -1,3 +1,6 @@
+🌐 Language: [EN](Gateway-configuration) | [IT](it-Gateway-configuration) | [DE](de-Gateway-configuration) | [简体中文](zh-CN-Gateway-configuration)
+---
+
 # Configurazione del KNX Gateway
 
 Questo nodo si connette al tuo KNX/IP Gateway.

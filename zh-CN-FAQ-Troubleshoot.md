@@ -1,3 +1,6 @@
+🌐 Language: [EN](FAQ-Troubleshoot) | [IT](it-FAQ-Troubleshoot) | [DE](de-FAQ-Troubleshoot) | [简体中文](zh-CN-FAQ-Troubleshoot)
+---
+
 # 常见问题与排障（FAQ & Troubleshoot）
 
 感谢使用我的 Node‑RED 节点！如果你遇到问题，别担心：按下面清单逐项检查即可。KNX‑Ultimate 已被广泛使用且稳定可靠。

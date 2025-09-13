@@ -1,3 +1,6 @@
+🌐 Language: [EN](FAQ-Troubleshoot) | [IT](it-FAQ-Troubleshoot) | [DE](de-FAQ-Troubleshoot) | [简体中文](zh-CN-FAQ-Troubleshoot)
+---
+
 # FAQ AND TROUBLESHOOT
 
 *First of all, thank you to use one of my node-red nodes! I worked a lot on this node and i hope you'll enjoy my efforts in offering my work to all users.<br/> 

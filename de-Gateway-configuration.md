@@ -1,3 +1,6 @@
+🌐 Language: [EN](Gateway-configuration) | [IT](it-Gateway-configuration) | [DE](de-Gateway-configuration) | [简体中文](zh-CN-Gateway-configuration)
+---
+
 # KNX Gateway Konfiguration
 
 Dieser Node stellt die Verbindung zu deinem KNX/IP‑Gateway her.

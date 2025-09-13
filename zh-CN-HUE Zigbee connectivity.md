@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Zigbee connectivity) | [IT](it-HUE Zigbee connectivity) | [DE](de-HUE Zigbee connectivity) | [简体中文](zh-CN-HUE Zigbee connectivity)
+---
+
 <p>该节点从 HUE 设备读取 Zigbee 连接状态，并发布到 KNX。</p>
 
 在 GA 字段输入 KNX 设备名或组地址，输入时会自动联想。

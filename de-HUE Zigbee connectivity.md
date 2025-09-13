@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Zigbee connectivity) | [IT](it-HUE Zigbee connectivity) | [DE](de-HUE Zigbee connectivity) | [简体中文](zh-CN-HUE Zigbee connectivity)
+---
+
 <p>Dieser Node liest den Zigbee‑Konnektivitätsstatus eines HUE‑Geräts und spiegelt ihn nach KNX.</p>
 
 Gib im GA‑Feld den Gerätenamen oder die Gruppenadresse ein; beim Tippen erscheinen Vorschläge.

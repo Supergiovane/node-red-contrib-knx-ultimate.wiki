@@ -1,3 +1,6 @@
+🌐 Language: [EN](LoadControl-Configuration) | [IT](it-LoadControl-Configuration) | [DE](de-LoadControl-Configuration) | [简体中文](zh-CN-LoadControl-Configuration)
+---
+
 # Nodo di controllo del carico KNX
 
 <p> Con il nodo di controllo del carico è possibile gestire automaticamente la disconnessione dei carichi (lavatrice, forno, ecc.) Quando il consumo corrente supera una determinata soglia.

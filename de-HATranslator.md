@@ -1,3 +1,6 @@
+🌐 Language: [EN](HATranslator) | [IT](it-HATranslator) | [DE](de-HATranslator) | [简体中文](zh-CN-HATranslator)
+---
+
 <p> Dieser Knoten übersetzt das Eingabe -MSG in gültige wahre/falsche Werte. <p>
 
 

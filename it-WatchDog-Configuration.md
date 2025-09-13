@@ -1,3 +1,6 @@
+🌐 Language: [EN](WatchDog-Configuration) | [IT](it-WatchDog-Configuration) | [DE](de-WatchDog-Configuration) | [简体中文](zh-CN-WatchDog-Configuration)
+---
+
 # WatchDog
 
 Controlla la connessione al Gateway o a uno specifico dispositivo KNX e consente azioni automatiche in caso di problemi.

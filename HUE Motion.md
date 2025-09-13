@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Motion) | [IT](it-HUE Motion) | [DE](de-HUE Motion) | [简体中文](zh-CN-HUE Motion)
+---
+
 <p>This node reads motion events from a HUE motion sensor and maps them to KNX.</p>
 
 Start typing in the GA field (name or Group Address) to link the KNX GA; devices appear while you type.

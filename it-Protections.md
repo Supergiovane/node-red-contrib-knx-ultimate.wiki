@@ -1,3 +1,6 @@
+🌐 Language: [EN](Protections) | [IT](it-Protections) | [DE](de-Protections) | [简体中文](zh-CN-Protections)
+---
+
 # Autoconteggero nodo
 
 KNX-Ultimate ha due tipi di protezione interna, per proteggere il tuo bus KNX da inondarsi e la tua GUI rosso nodo dall'essere non rispondente, se commetti un errore nei tuoi flussi. <br/>

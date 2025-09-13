@@ -1,3 +1,6 @@
+🌐 Language: [EN](Gateway-configuration) | [IT](it-Gateway-configuration) | [DE](de-Gateway-configuration) | [简体中文](zh-CN-Gateway-configuration)
+---
+
 # KNX Gateway 配置
 
 该节点用于连接你的 KNX/IP 网关。

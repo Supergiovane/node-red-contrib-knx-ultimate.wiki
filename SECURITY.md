@@ -1,3 +1,6 @@
+🌐 Language: [EN](SECURITY) | [IT](it-SECURITY) | [DE](de-SECURITY) | [简体中文](zh-CN-SECURITY)
+---
+
 # Security Policy
 
 Home automation is not a joke. Please consider all dangers involving the use of this repository to control your home or building.

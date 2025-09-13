@@ -1,3 +1,6 @@
+🌐 Language: [EN](HATranslator) | [IT](it-HATranslator) | [DE](de-HATranslator) | [简体中文](zh-CN-HATranslator)
+---
+
 <p> Questo nodo traduce il msg di input in valori True/False validi. <p>
 
 

@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Light sensor) | [IT](it-HUE Light sensor) | [DE](de-HUE Light sensor) | [简体中文](zh-CN-HUE Light sensor)
+---
+
 <p>Dieser Node liest Lux‑Ereignisse eines HUE‑Lichtsensors und spiegelt sie nach KNX.</p>
 
 Es wird die Umgebungshelligkeit (Lux) bei Änderungen ausgegeben. Im GA‑Feld den KNX‑Gerätenamen oder die GA eingeben (Autocomplete), um die GA zu verknüpfen.

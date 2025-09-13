@@ -1,3 +1,6 @@
+🌐 Language: [EN](KNX Node Configuration) | [IT](it-KNX Node Configuration) | [DE](de-KNX Node Configuration) | [简体中文](zh-CN-KNX Node Configuration)
+---
+
 <!-- <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/simple2.png" width="40%"><br/> -->
 
 ## KNX-ULTIMATE DEVICE NODE SETTINGS

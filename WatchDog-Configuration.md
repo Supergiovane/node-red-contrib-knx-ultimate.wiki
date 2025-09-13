@@ -1,3 +1,6 @@
+🌐 Language: [EN](WatchDog-Configuration) | [IT](it-WatchDog-Configuration) | [DE](de-WatchDog-Configuration) | [简体中文](zh-CN-WatchDog-Configuration)
+---
+
 <p>Checks the connection to the Gateway or to a specific KNX device</p>
 
 # WatchDog

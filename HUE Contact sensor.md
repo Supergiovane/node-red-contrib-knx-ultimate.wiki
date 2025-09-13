@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Contact sensor) | [IT](it-HUE Contact sensor) | [DE](de-HUE Contact sensor) | [简体中文](zh-CN-HUE Contact sensor)
+---
+
 <p>This node forwards events from a HUE contact sensor and maps them to KNX group addresses.</p>
 
 Start typing in the GA field, the name or group address of your KNX device, the avaiable devices start showing up while you're typing.
@@ -21,4 +24,3 @@ Start typing in the GA field, the name or group address of your KNX device, the 
 ### Details
 
 `msg.payload` carries the raw HUE event (boolean/object). Use it for custom logic if needed.
-Language: [EN](HUE Contact sensor) | [IT](it-HUE Contact sensor) | [DE](de-HUE Contact sensor) | [简体中文](zh-CN-HUE Contact sensor)

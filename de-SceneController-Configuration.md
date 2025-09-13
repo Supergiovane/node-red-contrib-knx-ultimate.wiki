@@ -1,3 +1,6 @@
+🌐 Language: [EN](SceneController-Configuration) | [IT](it-SceneController-Configuration) | [DE](de-SceneController-Configuration) | [简体中文](zh-CN-SceneController-Configuration)
+---
+
 # Scene Controller
 
 Der Scene‑Controller‑Node verhält sich wie ein KNX‑Szenencontroller: Szenen speichern und abrufen.

@@ -1,3 +1,6 @@
+🌐 Language: [EN](HATranslator) | [IT](it-HATranslator) | [DE](de-HATranslator) | [简体中文](zh-CN-HATranslator)
+---
+
 <p>This node translates the input msg to valid true/false values.<p>
 
 

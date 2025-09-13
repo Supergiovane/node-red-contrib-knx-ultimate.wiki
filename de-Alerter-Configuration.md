@@ -1,3 +1,6 @@
+🌐 Language: [EN](Alerter-Configuration) | [IT](it-Alerter-Configuration) | [DE](de-Alerter-Configuration) | [简体中文](zh-CN-Alerter-Configuration)
+---
+
 <!-- <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/simple2.png" width="40%"><br/> -->
 
 # Alerter – Node-Konfiguration

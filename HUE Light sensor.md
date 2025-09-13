@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Light sensor) | [IT](it-HUE Light sensor) | [DE](de-HUE Light sensor) | [简体中文](zh-CN-HUE Light sensor)
+---
+
 <p>This node reads lux events from a HUE Light Sensor and maps them to KNX.</p>
 
 It emits the ambient illuminance (lux) each time it changes. Start typing in the GA field (name or Group Address) to link the KNX GA; devices appear while you type.

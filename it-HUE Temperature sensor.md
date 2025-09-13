@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Temperature sensor) | [IT](it-HUE Temperature sensor) | [DE](de-HUE Temperature sensor) | [简体中文](zh-CN-HUE Temperature sensor)
+---
+
 <p>Questo nodo legge la temperatura (°C) da un sensore HUE e la mappa su KNX.</p>
 
 Inizia a digitare nel campo GA (nome o indirizzo di gruppo) per collegare la GA KNX; i dispositivi compaiono durante la digitazione.

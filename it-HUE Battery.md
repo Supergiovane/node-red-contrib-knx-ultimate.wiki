@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Battery) | [IT](it-HUE Battery) | [DE](de-HUE Battery) | [简体中文](zh-CN-HUE Battery)
+---
+
 <p>Questo nodo espone su KNX il livello batteria di un dispositivo HUE ed emette eventi quando cambia.</p>
 
 Inizia a digitare nel campo GA il nome o l’indirizzo di gruppo KNX da mappare; l’autocompletamento propone i dispositivi.
@@ -14,4 +17,3 @@ Inizia a digitare nel campo GA il nome o l’indirizzo di gruppo KNX da mappare;
 | Proprietà | Descrizione |
 |--|--|
 | Livello | GA KNX per la percentuale batteria (0–100%) — usare DPT 5.001. |
-Language: [EN](HUE Battery) | [IT](it-HUE Battery) | [DE](de-HUE Battery) | [简体中文](zh-CN-HUE Battery)

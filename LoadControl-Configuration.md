@@ -1,3 +1,6 @@
+🌐 Language: [EN](LoadControl-Configuration) | [IT](it-LoadControl-Configuration) | [DE](de-LoadControl-Configuration) | [简体中文](zh-CN-LoadControl-Configuration)
+---
+
 # KNX LOAD CONTROL NODE
 
 <p>With the Load Control node you can automatically manage the disconnection of loads (washing machine, oven, etc.) when the current consumption exceeds a certain threshold.  

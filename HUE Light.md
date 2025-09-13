@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Light) | [IT](it-HUE Light) | [DE](de-HUE Light) | [简体中文](zh-CN-HUE Light)
+---
+
 <p>This node controls Philips HUE lights (single or grouped) and maps their commands/states to KNX.</p>
 
 **General**

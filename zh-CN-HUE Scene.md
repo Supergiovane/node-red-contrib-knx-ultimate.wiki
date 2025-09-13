@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Scene) | [IT](it-HUE Scene) | [DE](de-HUE Scene) | [简体中文](zh-CN-HUE Scene)
+---
+
 <p>该节点通过 KNX 召回 HUE 场景，并将 KNX 输入映射到 HUE 场景操作。</p>
 
 提供两种模式：**Simple** 与 **Multi**。  

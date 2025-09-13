@@ -1,3 +1,6 @@
+🌐 Language: [EN](Protections) | [IT](it-Protections) | [DE](de-Protections) | [简体中文](zh-CN-Protections)
+---
+
 # Node Self Protection
 
 KNX-Ultimate hat zwei Arten von internem Schutz, um Ihren KNX-Bus vor Überschwemmungen und Ihre Knoten-Red-GUI vor dem Nichtreagieren zu schützen, wenn Sie einen Fehler in Ihren Strömen machen. <br/>

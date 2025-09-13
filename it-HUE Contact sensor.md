@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Contact sensor) | [IT](it-HUE Contact sensor) | [DE](de-HUE Contact sensor) | [简体中文](zh-CN-HUE Contact sensor)
+---
+
 <p>Questo nodo inoltra gli eventi di un sensore di contatto HUE mappandoli su indirizzi di gruppo KNX.</p>
 
 Inizia a digitare nel campo GA, il nome o l'indirizzo di gruppo del dispositivo KNX, i dispositivi disponibili iniziano a mostrare mentre si digita.
@@ -21,4 +24,3 @@ Inizia a digitare nel campo GA, il nome o l'indirizzo di gruppo del dispositivo 
 ### Dettagli
 
 `msg.payload` contiene l’evento HUE (boolean/oggetto) per eventuale logica personalizzata.
-Language: [EN](HUE Contact sensor) | [IT](it-HUE Contact sensor) | [DE](de-HUE Contact sensor) | [简体中文](zh-CN-HUE Contact sensor)

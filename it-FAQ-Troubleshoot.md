@@ -1,3 +1,6 @@
+🌐 Language: [EN](FAQ-Troubleshoot) | [IT](it-FAQ-Troubleshoot) | [DE](de-FAQ-Troubleshoot) | [简体中文](zh-CN-FAQ-Troubleshoot)
+---
+
 # FAQ e Troubleshoot
 
 Grazie per usare i miei nodi Node‑RED! Se sei qui probabilmente hai un problema: niente panico, lo risolviamo. KNX‑Ultimate funziona ed è ampiamente usato. Segui i punti sotto; in coda trovi come contattarmi.

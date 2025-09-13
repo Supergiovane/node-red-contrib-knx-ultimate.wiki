@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Button) | [IT](it-HUE Button) | [DE](de-HUE Button) | [简体中文](zh-CN-HUE Button)
+---
+
 <p>他的节点让您从色调按钮中获取事件。</p>
 
 将您想要的压力链接到各自的事件。
@@ -33,4 +36,3 @@
 ### 细节
 
 `msg.payload` 为 HUE 原始事件（对象或字符串），对象在发送前会被序列化。
-Language: [EN](HUE Button) | [IT](it-HUE Button) | [DE](de-HUE Button) | [简体中文](zh-CN-HUE Button)

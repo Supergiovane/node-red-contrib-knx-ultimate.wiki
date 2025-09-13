@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Button) | [IT](it-HUE Button) | [DE](de-HUE Button) | [简体中文](zh-CN-HUE Button)
+---
+
 <p>This node forwards events from a HUE button and maps them to KNX group addresses.</p>
 
 Link the Group Adresses you want, to the respective events.  
@@ -33,4 +36,3 @@ This allows the internal logic to be aware of external devices, like wall switch
 ### Details
 
 `msg.payload` carries the raw HUE event (object or string). Objects are stringified before sending. Use it for custom logic if needed.
-Language: [EN](HUE Button) | [IT](it-HUE Button) | [DE](de-HUE Button) | [简体中文](zh-CN-HUE Button)

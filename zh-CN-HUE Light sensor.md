@@ -1,3 +1,6 @@
+🌐 Language: [EN](HUE Light sensor) | [IT](it-HUE Light sensor) | [DE](de-HUE Light sensor) | [简体中文](zh-CN-HUE Light sensor)
+---
+
 <p>该节点从 HUE 光照传感器读取 Lux 事件并发布到 KNX。</p>
 
 每当环境光变化时会输出 Lux 值。在 GA 字段输入 KNX 设备名或组地址（自动补全）以进行关联。

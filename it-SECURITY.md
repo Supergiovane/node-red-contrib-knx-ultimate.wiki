@@ -1,3 +1,6 @@
+🌐 Language: [EN](SECURITY) | [IT](it-SECURITY) | [DE](de-SECURITY) | [简体中文](zh-CN-SECURITY)
+---
+
 # Politica di sicurezza
 
 L'automazione domestica non è uno scherzo.Si prega di considerare tutti i pericoli che coinvolgono l'uso di questo repository per controllare la casa o l'edificio.
