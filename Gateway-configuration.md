@@ -29,6 +29,14 @@ Samples: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/
 | KNX Physical Address | The physical KNX address, example 1.1.200. Default is "15.15.22".|
 | Bind to local interface | The Node will use this local interface for communications. Leave "Auto" for automatic selection. If you have more than one lan connection, for example Ethernet and Wifi, it's strongly recommended to manually select the interface, otherwise not all UDP telegram will reach your computer, thus the Node may not work as expected. Default is "Auto". |
 | Automatically connect to KNX BUS at start | Auto connect to the bus at start. Default is "Yes". |
+| Secure credentials source | Choose how KNX Secure data is supplied: **ETS keyring file** (Data Secure keys – and tunnelling credentials if present – come from the keyring), **Manual credentials** (only KNX IP Tunnelling Secure with a manually entered user), or **Keyring + manual tunnel password** (Data Secure keys from the keyring while the secure tunnel uses the manual user/password). Remember that KNX Data Secure telegrams always require a keyring file. |
+| Tunnel interface individual address | Visible whenever the selected mode includes manual credentials (Manual or Keyring + manual tunnel password). Optional KNX individual address for the secure tunnel interface (for example `1.1.1`); leave empty to let KNX Ultimate negotiate it automatically. |
+| Tunnel user ID | Visible when manual credentials are used. Optional KNX Secure tunnel user identifier defined in ETS. |
+| Tunnel user password | Visible when manual credentials are used. Password of the KNX Secure tunnelling user configured in ETS. |
+
+> **KNX Secure essentials**  
+> • *KNX Data Secure* protects group-address telegrams and **always** needs a keyring file containing the group keys.  
+> • *KNX IP Tunnelling Secure* protects the connection handshake with a commissioning password. Depending on the selected mode, the password can come from the keyring or be entered manually.
 
 <br/>
 
@@ -164,4 +172,3 @@ If you can use both, please prefer the **ETS CSV Group address exported file**, 
         </tr>
     </table>
 </p>
-
