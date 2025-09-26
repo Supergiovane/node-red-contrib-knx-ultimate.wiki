@@ -75,10 +75,19 @@ For controlling the HSV “V” (brightness), use the standard controls under th
 <br/>
 
 **Effects**
+
+*Non-Hue basic effects*
 |Property|Description|
 |--|--|
 | Blink | _true_ Blink the light, _false_ Stop blinking. Blinks the light on and off. Useful for signalling. Works with all HUE lights. |
 | Color Cycle | _true_ start cycle, _false_ Stop cycle. Randomly changes the HUE light's color at regular interval. Works with all HUE lights having color capabilities. The color effect will start 10 seconds after set. |
+
+*Hue native effects*
+
+Use the **Hue native effects** table to map your KNX values to the effects supported by the selected light (for example `candle`, `fireplace`, `prism`). Each row links a KNX value (boolean, numeric or textual, depending on the datapoint you pick) with a Hue effect. On the KNX side you can:
+
+- send the mapped value to activate that effect;
+- optionally provide a status Group Address: the node emits the mapped value whenever the Hue bridge reports an effect change; if no mapping exists the raw effect name is sent (requires a textual DPT such as 16.xxx).
 
 <br/>
 

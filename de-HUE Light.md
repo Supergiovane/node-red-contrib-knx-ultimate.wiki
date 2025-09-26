@@ -75,10 +75,19 @@ Hinweis: Die HSV‑Helligkeit „V“ wird über die Standard‑**Dim**‑Steuer
 <br/>
 
 **Effekte**
+
+*Nicht-Hue-Basiseffekte*
 | Eigenschaft | Beschreibung |
 |--|--|
-| Blink | _true_ = blinken, _false_ = stoppen (Signal‑Zwecke; alle HUE‑Leuchten) |
-| Color Cycle | _true_ = Start, _false_ = Stopp; zufälliger Farbwechsel in Intervallen (nur Leuchten mit Farbfähigkeit; Start nach ca. 10 s) |
+| Blink | _true_ = blinken, _false_ = stoppen. Lässt die Leuchte ein/aus blinken – ideal zum Signalisieren. Funktioniert mit allen HUE-Leuchten. |
+| Color Cycle | _true_ = Start, _false_ = Stopp. Zufälliger Farbwechsel in Intervallen (nur für farbfähige Leuchten). Der Effekt startet ca. 10 s nach dem Kommando. |
+
+*Hue-native Effekte*
+
+Die Tabelle **Hue-native Effekte** ordnet KNX-Werte den vom Bridge gemeldeten Effekten zu (z. B. `candle`, `fireplace`, `prism`). Jede Zeile verknüpft einen KNX-Wert (Boolean, Zahl oder Text – je nach Datenpunkt) mit einem Hue-Effekt. Du kannst:
+
+- den gemappten Wert senden, um den Effekt zu aktivieren;
+- optional eine Status-GA angeben: der Node liefert beim Effektwechsel den gemappten Wert zurück. Existiert keine Zuordnung, wird der reine Effektname gesendet (benötigt Text-Datenpunkte wie 16.xxx).
 
 <br/>
 
