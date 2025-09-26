@@ -48,6 +48,7 @@ HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki
 | Suppress ACK request in tunneling mode | 适用于非常老的 KNX/IP 网关：忽略 ACK 流程并接受所有报文。|
 | Delay between each telegram (ms) | KNX 规范最多 50 报文/秒。一般 25–50ms 合适；若经慢速网络远程连接，建议提高到 200–500ms。|
 | Loglevel | 日志级别（调试用）。默认 "Error"。|
+| 节点状态显示 | 选择状态徽章的显示方式：**在节点上实时显示状态** 保持当前行为，**仅显示错误** 仅更新红色、黄色和灰色的提示。|
 
 <br/>
 

@@ -48,6 +48,7 @@ Dieser Node stellt die Verbindung zu deinem KNX/IP‑Gateway her.
 | Suppress ACK request in tunneling mode | Für sehr alte KNX/IP‑Gateways: ACK ignorieren, alle Telegramme akzeptieren. |
 | Delay between each telegram (ms) | KNX erlaubt max. 50 Telegramme/s. 25–50 ms sind üblich; bei langsamen Verbindungen höher (z. B. 200–500 ms). |
 | Loglevel | Log‑Detailgrad. Standard: "Error". |
+| Statusanzeige der Nodes | Bestimmt, wie Status-Badges erscheinen: **Status in Echtzeit anzeigen** bewahrt das aktuelle Verhalten, **Nur Fehler anzeigen** beschränkt Aktualisierungen auf rote, gelbe und graue Hinweise. |
 
 <br/>
 
