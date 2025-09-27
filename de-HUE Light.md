@@ -106,11 +106,3 @@ Die Tabelle **Hue-native Effekte** ordnet KNX-Werte den vom Bridge gemeldeten Ef
 Hinweis: Start/Stop‑Dimmen im KNX‑Modus wird über die üblichen Start/Stop‑Telegramme gesteuert.
 
 <br/>
-
-**Home Assistant Export**
-
-| Eigenschaft | Beschreibung |
-|--|--|
-| YAML | Node‑Eigenschaften im Home‑Assistant‑YAML‑Format exportieren. YAML wird beim Bearbeiten generiert und kann in „knx_lights.yaml“ eingefügt werden. |
-
-<br/>
