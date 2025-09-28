@@ -9,19 +9,26 @@ Beispiele: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimat
 <!-- NAV END -->
 ---
 
-<p>Dieser Node spiegelt den Batteriestand eines HUE‑Geräts nach KNX und sendet Ereignisse bei Änderungen.</p>
+<p>Dieser Node spiegelt den Batteriestand eines Hue-Geräts nach KNX und löst Ereignisse aus, sobald sich der Wert ändert.</p>
 
-Gib im GA‑Feld den KNX‑Gerätenamen oder die Gruppenadresse ein (Autocomplete).
+Im GA-Feld den KNX-Gerätenamen oder die Gruppenadresse eingeben; beim Tippen erscheinen Vorschläge. Über das Aktualisieren-Symbol neben „Hue Sensor“ lässt sich die Geräteliste der Hue-Bridge neu laden.
 
 **Allgemein**
 | Eigenschaft | Beschreibung |
 |--|--|
-| KNX GW | KNX‑Gateway, auf das der Batteriestand publiziert wird. |
-| HUE Bridge | Ziel‑HUE Bridge. |
-| HUE Sensor | HUE‑Gerät/Sensor, das den Batteriestand liefert (Autocomplete). |
-| Status beim Start lesen | Beim Start/Wiederverbindung lesen und an KNX ausgeben. Standard: „nein“. |
+| KNX GW | KNX-Gateway, auf das der Batteriestand veröffentlicht wird (erforderlich, damit KNX-Felder angezeigt werden). |
+| Hue Bridge | Hue-Bridge, auf der das Gerät eingebunden ist. |
+| Hue Sensor | Hue-Gerät/Sensor, das den Batteriestand liefert (unterstützt Autovervollständigung und Refresh). |
 
 **Zuordnung**
 | Eigenschaft | Beschreibung |
 |--|--|
-| Level | KNX‑GA für den Batteriestand (0–100 %) — DPT 5.001 verwenden. |
+| Level | KNX-GA für den Batteriestand (0–100 %). Empfohlener DPT: <b>5.001</b>. |
+
+**Verhalten**
+| Eigenschaft | Beschreibung |
+|--|--|
+| Status beim Start lesen | Beim Deploy/Wiederverbinden aktuellen Wert lesen und an KNX senden. Standard: „ja“. |
+| Node-Ausgangspin | Node-RED-Ausgang anzeigen/ausblenden. Ohne KNX-Gateway bleibt der Ausgang aktiv, damit Hue-Ereignisse weiterhin den Flow erreichen. |
+
+> ℹ️ Die KNX-Mapping-Felder bleiben ausgeblendet, bis ein KNX-Gateway gewählt wurde – ideal, wenn der Node nur als Hue → Node-RED Ereignisquelle dient.

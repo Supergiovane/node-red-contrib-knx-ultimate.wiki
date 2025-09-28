@@ -9,45 +9,33 @@ Samples: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/
 <!-- NAV END -->
 ---
 
-<p>This node recalls HUE scenes via KNX and maps KNX inputs to HUE scene actions.</p>
+The **Hue Scene** node exposes Hue scenes to KNX and can forward the raw Hue events to a Node-RED flow. The scene field supports autocomplete; use the refresh icon after adding scenes on the bridge so the list stays up to date.
 
-The node has 2 operating options: Simple mode and Multi mode.  
-**Simple mode** activates a single HUE scene using either a boolean DPT or a KNX scene DPT.  
-**Multi mode** maps multiple KNX scene numbers to multiple HUE scenes.  
-Start typing in the GA field (name or Group Address) to link the KNX GA; autocomplete also applies to the HUE scene field.
+### Tabs at a glance
+- **Mapping** – link KNX group addresses to the selected Hue scene. DPT 1.xxx performs boolean recall, while DPT 18.xxx sends a KNX scene number.
+- **Multi scene** – build a rule list that associates KNX scene numbers with different Hue scenes and chooses whether each scene is recalled as *active*, *dynamic_palette* or *static*.
+- **Behaviour** – toggle the Node-RED output pin. When no KNX gateway is configured the pin remains enabled so bridge events still reach the flow.
 
-**General**
+### General settings
 |Property|Description|
 |--|--|
-| KNX GW | Select the KNX gateway to be used |
-| HUE Bridge | Select the HUE Bridge to be used |
+| KNX GW | KNX gateway supplying the address catalogue used for autocomplete. |
+| HUE Bridge | Hue bridge that hosts the scenes. |
+| Hue Scene | Scene to recall (autocomplete; refresh button reloads the bridge catalogue). |
 
-**Single mode tab**
+### Mapping tab
 |Property|Description|
 |--|--|
-| Hue Scene | HUE scene to recall (autocomplete). |
-| Recall as | Select how to trigger (boolean 1.x or scene 18.001). |
+| Recall GA | KNX group address that recalls the scene. Use DPT 1.xxx for boolean control or DPT 18.xxx to transmit a KNX scene number. |
+| DPT | Datapoint used with the recall GA (1.xxx or 18.001). |
+| Name | Friendly label for the recall GA. |
+| # | Appears when a KNX scene DPT is chosen; select the KNX scene number to send. |
+| Status GA | Optional boolean GA that mirrors whether the scene is currently active. |
 
-**KNX**
+### Multi scene tab
 |Property|Description|
 |--|--|
-| Recall | KNX GA to recall the HUE scene. With DPT 1.x send _true_ to recall, _false_ to switch off all scene lights. |
-| # | KNX scene number (only for DPT 18.001). |
-| Status | Scene status GA: _true_ when active, _false_ otherwise. |
+| Recall GA | KNX GA (DPT 18.001) that selects scenes by number. |
+| Scene selector | Editable list that maps KNX scene numbers to Hue scenes with the desired recall mode. Drag handles reorder entries. |
 
-**Multi mode tab**
-|Property|Description|
-|--|--|
-| Recall | KNX GA and DPT to recall HUE scenes by scene number. |
-
-**Scene selector**
-
-The scene selector lists all HUE scenes mapped to KNX scene numbers.  
-Click the <code>+add</code> button at the bottom of the list, to add a row.  
-Click the <code>X</code> on the far right of each row, to delete the row.  
-Drag the <code>toast</code> (the icon with three lines) at the far left of a row, to reorder the item in the list.
-
-**Behaviour tab**
-|Property|Description|
-|--|--|
-| Node Input/Output PINs | Hide/show I/O pins. Input must follow HUE API v2. See the [official HUE API](https://developers.meethue.com/develop/hue-api-v2/api-reference/#resource_light__id__put). |
+> ℹ️ KNX-specific widgets only appear after a KNX gateway is selected. The Mapping tabs remain hidden until both the bridge and the gateway are configured.

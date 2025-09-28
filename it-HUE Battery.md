@@ -9,19 +9,26 @@ Esempi: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/w
 <!-- NAV END -->
 ---
 
-<p>Questo nodo espone su KNX il livello batteria di un dispositivo HUE ed emette eventi quando cambia.</p>
+<p>Questo nodo espone su KNX il livello batteria di un dispositivo Hue ed emette un evento ogni volta che il valore cambia.</p>
 
-Inizia a digitare nel campo GA il nome o l’indirizzo di gruppo KNX da mappare; l’autocompletamento propone i dispositivi.
+Nel campo GA digita nome o indirizzo di gruppo KNX: i risultati compaiono durante la digitazione. Usa il pulsante di aggiornamento accanto a “Sensore Hue” per ricaricare l’elenco dal Bridge Hue dopo aver aggiunto nuovi dispositivi.
 
 **Generale**
 | Proprietà | Descrizione |
 |--|--|
-| KNX GW | Gateway KNX su cui pubblicare il livello batteria. |
-| HUE Bridge | HUE Bridge di destinazione. |
-| HUE Sensor | Dispositivo/sensore HUE che fornisce il livello batteria (autocompletamento). |
-| Leggi stato all’avvio | Leggi il livello all’avvio/riconnessione ed emetti su KNX. Default: “no”. |
+| KNX GW | Gateway KNX su cui pubblicare il livello batteria (necessario per visualizzare le opzioni KNX). |
+| Bridge Hue | Bridge Hue da utilizzare. |
+| Sensore Hue | Dispositivo/sensore Hue che fornisce il livello batteria (supporta autocompletamento e refresh). |
 
 **Mappatura**
 | Proprietà | Descrizione |
 |--|--|
-| Livello | GA KNX per la percentuale batteria (0–100%) — usare DPT 5.001. |
+| Livello | GA KNX per la percentuale batteria (0–100%). DPT consigliato: <b>5.001</b>. |
+
+**Comportamento**
+| Proprietà | Descrizione |
+|--|--|
+| Leggi stato all’avvio | All’avvio/riconnessione legge il valore corrente e lo invia su KNX. Default: “sì”. |
+| Pin di uscita del nodo | Mostra o nasconde l’uscita Node-RED. Se non selezioni alcun gateway KNX, il pin resta attivo così gli eventi Hue raggiungono comunque il flow. |
+
+> ℹ️ Le sezioni KNX vengono visualizzate solo dopo aver scelto un gateway KNX, evitando modifiche accidentali quando il nodo è usato solo verso Node-RED.

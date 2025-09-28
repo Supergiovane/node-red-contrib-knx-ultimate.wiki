@@ -9,27 +9,30 @@ Beispiele: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimat
 <!-- NAV END -->
 ---
 
-<p>Dieser Node liest Bewegungsereignisse eines HUE‑Bewegungssensors und spiegelt sie nach KNX.</p>
+<p>Dieser Node empfängt Bewegungsereignisse eines Hue-Bewegungssensors und leitet sie an KNX bzw. den Node-RED-Flow weiter.</p>
 
-Im GA‑Feld KNX‑Gerätenamen oder Gruppenadresse eingeben (Autocomplete), um die GA zu verknüpfen.
+Im GA-Feld den KNX-Gerätenamen oder die Gruppenadresse eingeben; beim Tippen erscheinen Vorschläge. Über das Aktualisieren-Symbol neben „Hue Sensor“ lässt sich die Geräteliste der Hue-Bridge neu laden.
 
 **Allgemein**
 | Eigenschaft | Beschreibung |
-|-|-|
-|KNX GW |Wählen Sie das zu verwendende KNX -Gateway |
-|Hue Bridge |Wählen Sie die zu verwendende Farbtonbrücke aus |
-| HUE Sensor | Zu verwendender HUE‑Bewegungssensor (Autocomplete) |
+|--|--|
+| KNX GW | KNX-Gateway, das die Bewegungszustände erhält (erforderlich, damit die KNX-Optionen angezeigt werden). |
+| Hue Bridge | Hue-Bridge, auf der der Sensor liegt. |
+| Hue Sensor | Hue-Bewegungssensor (unterstützt Autovervollständigung und Refresh). |
 
 **Zuordnung**
 | Eigenschaft | Beschreibung |
 |--|--|
-| Bewegung | _true_ bei Bewegung, sonst _false_ |
+| Bewegung | KNX-GA, die bei Bewegung `true` und sonst `false` erhält. Empfohlener DPT: <b>1.001</b>. |
 
-### Ausgänge
+**Verhalten**
+| Eigenschaft | Beschreibung |
+|--|--|
+| Node-Ausgangspin | Node-RED-Ausgang ein-/ausblenden. Ohne KNX-Gateway bleibt der Ausgang aktiv, damit Hue-Ereignisse weiterhin den Flow erreichen. |
 
-1. Standardausgang
-: payload (boolean): **true** bei Bewegung, **false** bei Bewegungsende
+> ℹ️ Die KNX-Felder werden erst sichtbar, nachdem ein KNX-Gateway gewählt wurde – praktisch, wenn der Node nur als Hue → Node-RED Listener dient.
 
-### Details
+### Ausgang
 
-`msg.payload` enthält den booleschen Bewegungszustand.
+1. Standardausgang — `msg.payload` (boolean)
+: `true` bei Bewegung, `false` sobald sie endet.
