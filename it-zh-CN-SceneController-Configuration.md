@@ -70,4 +70,4 @@ msg.disabled = true; // false 重新启用
 return msg;
 ```## Vedere
 
-[Esempio di controller scene](__url_0__)
+[Esempio di controller scene](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)

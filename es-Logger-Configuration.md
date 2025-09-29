@@ -127,4 +127,4 @@ return msg;
 ```## Ver también
 
 - _samples_
-- [Logger de muestra](__url_0__)
+- [Logger de muestra](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)

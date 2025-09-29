@@ -18,7 +18,7 @@ Exigences minimales: **node.js> = 16**
 
 ## Le nœud ne fonctionne pas
 
-- Le nœud de configuration de la passerelle](__URL_0__) (pointant-il vers votre routeur KNX / IP ou le port IP / Port de votre interface) est-il créé et correctement configuré?
+- Le nœud de configuration de la passerelle](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration) (pointant-il vers votre routeur KNX / IP ou le port IP / Port de votre interface) est-il créé et correctement configuré?
 - KNX / IP **ROUTER ** :**HOST** FILL EN `224.0.23.12`, port` 3671`.
 - KNX / IP **Interface ** :**hôte** Remplissez le périphérique IP (tel que `192.168.1.22`), port` 3671`.
 - Lorsque plusieurs NICS **existent (Ethernet / Wireless), spécifiez les NICS à utiliser dans la passerelle ou désactivez le Wi-Fi. Après modification, assurez-vous de ** redémarrer le nœud - rouge** .
@@ -81,7 +81,7 @@ Pour éviter la surcharge d'interface utilisateur et de bus: chaque nœud par d�
 
 - Utilisez le nœud **Delay** pour disperser les messages.
 - Filtrez des valeurs en double utilisant **rbe** .
-[Détails](__URL_1__)
+[Détails](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 
 ## Un avertissement de point de données apparaît après l'importation d'ETS
 
@@ -94,9 +94,9 @@ Lorsque deux nœuds sont connectés directement avec le même GA Out → IN, le 
 
 - Processus de réglage: divisez ces deux nœuds ou ajoutez-y des nœuds "médiation / tampon".
 - Activer **rbe** pour éviter le bouclage.
-[Détails](__URL_2__)
+[Détails](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 
 ## Vous avez encore des problèmes?
 
-- Il est recommandé de faire un problème (priorité) dans [GitHub](__URL_3__).
-- ou envoyez-moi un message privé à [knx-user-forum](__url_4__) (utilisateur: theax74; s'il vous plaît en anglais).
+- Il est recommandé de faire un problème (priorité) dans [GitHub](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/issues).
+- ou envoyez-moi un message privé à [knx-user-forum](https://knx-user-forum.de) (utilisateur: theax74; s'il vous plaît en anglais).

@@ -186,4 +186,4 @@ return msg;
 
 ```## Ver también
 
-[Muestra de vigilancia](__url_0__)
+[Muestra de vigilancia](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)

@@ -66,6 +66,6 @@ msg = {
 
 ```# Échantillon
 
-<a href = "https://github.com/supigiovane/node-red-contrib-knx-ultimate/wiki/SampleLoadControl"> Cliquez ici pour l'exemple </a>
+<a href = "https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleLoadControl"> Cliquez ici pour l'exemple </a>
 
 <br/>

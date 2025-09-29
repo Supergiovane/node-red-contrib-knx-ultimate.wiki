@@ -85,7 +85,7 @@ Si vous pouvez utiliser les deux, veuillez préférer le fichier exporté de l'a
 
 > Vous pouvez travailler avec un mélange de nœuds KNX-ultime, certains avec le mode ** Universal (écoutez toutes les adresses de groupe)** Vérifié et d'autres non. Vous êtes absolument libre!
 
-<a href = "https://youtu.be/egrbr_kwp9i"> <img src = 'https://raw.githubusercontent.com/supergiovane/node-red-contrib-kx-ultimate/masmg/yt.png'> </a>
+<a href = "https://youtu.be/egrbr_kwp9i"> <img src = 'https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/masmg/yt.png'> </a>
 
 - ** ETS CSV Group Adresses List Import ** _**Attention: il ne doit pas y avoir de caractères de tabulation au nom de l'adresse du groupe ** _**Si l'adresse du groupe n'a pas de point de données ** > Si une adresse de groupe n'a pas de point de données dans l'ETS, vous pouvez sélectionner pour arrêter et interrompre l'intégralité du processus d'importation, pour sauter l'adresse du groupe affectée ou pour ajouter l'adresse du groupe affectée avec un faux point de données et continuer l'importation. <br/>**Comment exporter les ETS -> CSV <- Liste des adresses de groupe** > Sur ETS, cliquez sur la liste des adresses de groupe, puis cliquez avec le bouton droit, puis sélectionnez «Exporter des adresses de groupe». Dans la fenêtre d'exportation, sélectionnez ces options: <br />
 >
@@ -125,35 +125,35 @@ Si vous pouvez utiliser les deux, veuillez préférer le fichier exporté de l'a
         <th Colspan = "2" style = "Font-Size: 14px"> Couleurs d'état du nœud Explication </th>
         </tr>
         <tr>
-        <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-constrib-kx-ultimate/master/img/greendot.png"> </ img> </ td>
+        <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/img/greendot.png"> </ img> </ td>
         <TD> réagir aux télégrammes d'écriture </td>
         </tr>
         <tr>
-            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-constrib-kx-ultimate/master/img/greenring.png"> </ img> </ td>
+            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/img/greenring.png"> </ img> </ td>
             <TD> Protection de référence circulaire. <a href = "https://github.com/supergiovane/node-red-contrib-knx-ultimate/wiki" target = "_ blanc"> voir cette page. </a> </ td>
         </tr>
         <tr>
-        <td> <img src = "https://raw.githubusercontent.com/supigiovane/node-red-constrib-kx-ultimate/master/img/bluedot.png"> </ img> </td>
+        <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/bluedot.png" alt="Blue status dot" /></td>
         <TD> réagir aux télégrammes de réponse. </td>
         </tr>
         <tr>
-            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-constrib-kx-ultimate/master/img/bluering.png"> </img> </td>
+            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/img/bluering.png"> </img> </td>
             <TD> Auto Envoi de la valeur du nœud comme réponse au bus. <a href = "https://github.com/supergiovane/node-red-contrib-knx-ultimate/wiki/-sample---virtual-device" cible = "_ Blank"> Voir le périphérique virtuel. </a> </ td>
         </tr>
         <tr>
-            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-constrib-kx-ultimate/master/img/greudot.png"> </ img> </ td>
+            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/img/greudot.png"> </ img> </ td>
             <TD> réagir aux télégrammes de lecture. </td>
         </tr>
         <tr>
-            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-constrib-kx-ultimate/master/img/greyring.png"> </ img> </ td>
+            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/img/greyring.png"> </ img> </ td>
             <TD> Filtre RBE: aucun télégramme n'a été envoyé. </td>
         </tr>
         <tr>
-            <td> <img src = "https://raw.githubusercontent.com/supigiovane/node-red-constrib-kx-ultimate/master/img/reddot.png"> </img> </td>
+            <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/reddot.png" alt="Red status dot" /></td>
             <td> Erreur ou déconnecté. </td>
         </tr>
         <tr>
-            <td> <img src = "https://raw.githubusercontent.com/supigiovane/node-red-constrib-kx-ultimate/master/img/redring.png"> </ img> </td>
+            <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/redring.png" alt="Red status ring" /></td>
             <TD> Node désactivé en raison d'une référence circulare. <a href = "https://github.com/supergiovane/node-red-contrib-knx-ultimate/wiki" target = "_ blanc"> voir cette page. </a> </ td>
         </tr>
     </ table>

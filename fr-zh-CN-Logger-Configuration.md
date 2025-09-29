@@ -16,7 +16,7 @@ Contribuer au wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 Le nœud d'enregistrement enregistre tous les messages et publie un fichier XML compatible avec ETS Bus Monitor.
 
 Vous pouvez l'enregistrer sur le disque avec le nœud de fichier, ou l'envoyer à FTP, etc.Ce fichier peut être utilisé dans ETS pour diagnostiquer ou lire des messages.
-Ce nœud peut également compter le nombre de messages (par seconde ou intervalle personnalisé).<br/> <a href = "https://github.com/supergiovane/node-red-contrib-kx-ultimate/wiki/Logger-sample" Target = "_ Blank"> L'exemple est ici </a>
+Ce nœud peut également compter le nombre de messages (par seconde ou intervalle personnalisé).<br/> <a href = "https://github.com/supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-sample" Target = "_ Blank"> L'exemple est ici </a>
 
 ## installation
 
@@ -84,4 +84,4 @@ msg.telegramcounterstarttimer = false; return msg;
 msg.telegramcounteroutputnow = true; return msg;
 ```## Voir
 
-- [Exemple d'enregistreur](__URL_0__)
+- [Exemple d'enregistreur](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)

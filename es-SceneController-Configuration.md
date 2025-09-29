@@ -92,4 +92,4 @@ return msg;
 
 ```## Ver también
 
-[Controlador de escena de muestra](__url_0__)
+[Controlador de escena de muestra](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)

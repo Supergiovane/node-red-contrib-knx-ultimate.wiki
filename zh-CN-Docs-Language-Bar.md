@@ -27,7 +27,7 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 片段
 
 - 将其放在每个页面的顶部，用Wiki文件名代替"页面标题”，而无需扩展：
-- `🌐语言：[en]（__url_0__）|[it]（__url_1__）|[de]（__url_2__）|[简体中文]（__url_3__）`
+- `🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Page+Title) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Page+Title) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Page+Title) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-Page+Title)`
 - `---`
 
 会议

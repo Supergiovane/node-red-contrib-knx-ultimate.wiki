@@ -127,4 +127,4 @@ msg.connectGateway = false; return msg;
 msg.connectGateway = true; return msg;
 ```## Sehen
 
-[Sample Watchdog](__url_0__)
+[Sample Watchdog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)

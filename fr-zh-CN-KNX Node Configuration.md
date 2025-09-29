@@ -15,7 +15,7 @@ Contribuer au wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 
 Ce nœud est utilisé pour contrôler l'adresse du groupe KNX et est le nœud le plus couramment utilisé.
 
-[<i class="fa fa-code"> </i> Veuillez consulter ici pour un exemple](__URL_0__)
+[<i class="fa fa-code"> </i> Veuillez consulter ici pour un exemple](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 **Configuration**
 | Propriétés |Description |
@@ -147,13 +147,13 @@ Veuillez utiliser `msg.readstatus = true` lorsque" lire ".
 
 ## Modifier la configuration via le message
 
-[Voir ici pour l'exemple de page](__URL_0__)
+[Voir ici pour l'exemple de page](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 ---
 
 # Commencez rapidement (rapide comment)
 
-Voir plus d'exemples: [Sampleshome](__URL_1__)
+Voir plus d'exemples: [Sampleshome](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 **Ouvrez la lumière** ```javascript
 msg.payload = true; return msg;

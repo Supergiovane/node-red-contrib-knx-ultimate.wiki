@@ -19,7 +19,7 @@ Sans oublier si, pour votre faute ou pour un bogue dans le référentiel KNX-ult
 La **Sécurité du bâtiment** doit être votre principale préoccupation. <br/>
 Veuillez utiliser KNX-ultimate (mais c'est généralement la même chose pour tous les référentiels) uniquement pour contrôler les actionneurs qui ont été sécurisés par d'autres moyens certifiés. <br/>
 Pour l'exemple ci-dessus, la porte de garage doit être fixée par un **système mécanique ou électronique certifié** , empêchant les dommages aux personnes, aux animaux ou aux choses.
-Le développeur du référentiel KNX-ultimate et tous les développeurs impliqués dans ce projet, ne sont en aucune façon responsables de tout dommage, comme indiqué dans la licence MIT que vous pouvez trouver [ici](__URL_0__). <br/>
+Le développeur du référentiel KNX-ultimate et tous les développeurs impliqués dans ce projet, ne sont en aucune façon responsables de tout dommage, comme indiqué dans la licence MIT que vous pouvez trouver [ici](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/LICENSE). <br/>
 
 ## Règles sur la domotique
 

@@ -19,8 +19,8 @@ Sachez que la version minimale **NodeJS est 16** ou plus.
 
 ## Le nœud ne fonctionne pas
 
-- Avez-vous créé le [Node de configuration de Gateway](https://github.com/supigiovane/node-red-constrib-kx-ultimate/wiki/gateway-configuration) avec l'IP et le port pointant vers votre KNX / Router / IP Router / Interface?
-- Si vous avez un routeur KNX / IP * ***, vous devez mettre dans le champ** hôte **, l'adresse IP KNX de multidiffusion** 224.0.23.12 **et port** 3671 **- Si vous avez une interface KNX / IP** **, vous devez mettre le champ ** hôte** , l'adresse IP de l'interface, par exemple **192.168.1.22** et port **3671** - Si vous avez **deux interfaces Ehternet ou plus** (comme Raspberry Pi), spécifiez l'interface Ethernet à utiliser dans le [Node de configuration de Gateway](https://github.com/supergiovane/node-red-constrib-kx-ultimate/wiki/gateway-infiguration), ou en désactivant totalement l'interface WIFI. N'oubliez pas de **Redémarrer Node-Red** !
+- Avez-vous créé le [Node de configuration de Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/gateway-configuration) avec l'IP et le port pointant vers votre KNX / Router / IP Router / Interface?
+- Si vous avez un routeur KNX / IP * ***, vous devez mettre dans le champ** hôte **, l'adresse IP KNX de multidiffusion** 224.0.23.12 **et port** 3671 **- Si vous avez une interface KNX / IP** **, vous devez mettre le champ ** hôte** , l'adresse IP de l'interface, par exemple **192.168.1.22** et port **3671** - Si vous avez **deux interfaces Ehternet ou plus** (comme Raspberry Pi), spécifiez l'interface Ethernet à utiliser dans le [Node de configuration de Gateway](https://github.com/supergiovane/node-red-contrib-knx-ultimate/wiki/gateway-infiguration), ou en désactivant totalement l'interface WIFI. N'oubliez pas de **Redémarrer Node-Red** !
 - Utilisez uniquement des interfaces KNX / IP pur KNX / IP certifiées (préférables) ou pures. N'utilisez pas les périphériques "all in One", les proxys, ou les appareils qui, outre d'autres fonctions, font également le routage KNX / IP. Une connexion stable entre ** LAN et KNX est la chose la plus importante** , et elle doit fonctionner. Dépensez de l'argent là-dessus et vous l'installerez et l'oublierez.
 - Si vous avez ** une interface IP** Essayez de désactiver l'ACK en sélectionnant _Suppress ACK Request_ dans le [Node de configuration de la passerelle](https://github.com/supergiovane/Node-red-Contrib-kx-ultimate/wiki/Gateway-Configuration).
 - Suivez la ** Je ne peux recevoir que des télégrammes, pas d'envoyer - ou vice versa** Liste de contrôle
@@ -106,5 +106,5 @@ Par exemple, si vous liez la broche ** sortie ** d'un nœud ayant une adresse de
 
 ### Utilisez l'un des canaux ci-dessous pour me joindre (je préfère jamais Github)
 
-- Ouvrez un problème sur [github](https://github.com/supigiovane/node-red-contrib-kx-ultimate/issues). Chaque fois que vous ouvrez un problème, je reçois un e-mail et je peux le régler immédiatement.
+- Ouvrez un problème sur [github](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/issues). Chaque fois que vous ouvrez un problème, je reçois un e-mail et je peux le régler immédiatement.
 - Envoyez-moi un PM sur [KNX-USER-FORUM](https://knx-user-forum.de). Je suis ici en tant que Theax74. Mein Deutsch ist Nicht So Gut, Daher Bitte auf Englisch Schreiben!

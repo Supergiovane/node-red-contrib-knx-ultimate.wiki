@@ -85,4 +85,4 @@ msg.telegramcounterstarttimer = false; return msg;
 msg.telegramcounteroutputnow = true; return msg;
 ```## Ver
 
-- [Logger de muestra](__url_0__)
+- [Logger de muestra](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)

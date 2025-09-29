@@ -70,4 +70,4 @@ msg.disabled = true; // false 重新启用
 return msg;
 ```## Ver
 
-[Controlador de escena de muestra](__url_0__)
+[Controlador de escena de muestra](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)

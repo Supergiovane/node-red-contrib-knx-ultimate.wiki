@@ -125,4 +125,4 @@ msg.connectGateway = false; return msg;
 msg.connectGateway = true; return msg;
 ```## Ver
 
-[Muestra de vigilancia](__url_0__)
+[Muestra de vigilancia](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)

@@ -10,23 +10,24 @@ Contribuer au wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 <!-- NAV END -->
 ---
 
-![Logo](__url_0__)
+![Logo](https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/logo-big.png)
 
 Contrôlez votre intallation KNX via Node-Red!Un tas de nœuds KNX, avec le contrôle intégré Philips Hue et l'importateur d'adresses du groupe ETS.Facile à utiliser et hautement configurable.
 
 <br/>
 
-> \ [! Astuce]
-> Je mets beaucoup d'efforts, d'argent et de temps libre à ce nœud, alors envisagez [de faire un petit don](__URL_1__) si vous utilisez KNX-ultimate.Merci!
+> Je mets beaucoup d'efforts, d'argent et de temps libre dans ce nœud. Merci d'envisager [de faire un petit don](https://www.paypal.com/donate/?hosted_button_id=S8SKPUBSPK758) si vous utilisez KNX-Ultimate. Merci !
 
 <br/>
 <br/>
 
 # Chaîne YouTube
 
-<a href = "https://www.youtube.com/playlist?list=pl9yh1bjblaypfy1auz6ckdfxuusgmwoqr" cible = "_ Blank"> <br/> <img width = "200px"src = "https://raw.githubusercontent.com/supigiovane/node-red-contrib-knx-ultimate/master/img/youtube-logo.jpeg"> </a>
+<a href="https://www.youtube.com/playlist?list=pl9yh1bjblaypfy1auz6ckdfxuusgmwoqr" target="_blank"><br/>
+<img width="200px" src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/youtube-logo.jpeg" alt="YouTube" />
+</a>
 
-Veuillez vous abonner à la [chaîne YouTube](__URL_2__) et regardez le nœud en action.
+Veuillez vous abonner à la [chaîne YouTube](https://www.youtube.com/playlist?list=PL9Yh1bjbLAYpfy1Auz6CKDfXUusgMwOQr) et regarder le nœud en action.
 
 <br/>
 <br/>
@@ -38,4 +39,4 @@ Grâce à cela, le nœud de périphérique KNX où vous avez sélectionné **Éc
 
 > Vous pouvez travailler avec un mélange de nœuds KNX-ultime, certains avec **Écoutez toutes les adresses de groupe** Vérifié et d'autres non.Vous êtes absolument libre!Voir cette vidéo YouTube,
 
-<a href = "https://youtu.be/egrbr_kwp9i"> <img src = 'https://raw.githubusercontent.com/supergiovane/node-red-ctrest-kx-ultimate/masmg/yt.png' width = '60% '> </a>
+<a href="https://youtu.be/egrbr_kwp9i" target="_blank"><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/yt.png" width="60%" alt="YouTube Video" /></a>

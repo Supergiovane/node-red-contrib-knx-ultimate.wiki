@@ -18,7 +18,7 @@ Mindestanforderungen: **node.js> = 16**
 
 ## Knoten funktioniert nicht
 
-- Ist der [Gateway -Konfigurationsknoten](__url_0__) (auf IP/Port von KNX/IP -Router oder Schnittstelle hingewiesen) erstellt und korrekt konfiguriert?
+- Ist der [Gateway -Konfigurationsknoten](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration) (auf IP/Port von KNX/IP -Router oder Schnittstelle hingewiesen) erstellt und korrekt konfiguriert?
 - KNX/IP **Router ** :**Host** Füllen Sie `224.0.23.12`, Port` 3671` aus.
 - KNX/IP **Schnittstelle ** :**Host** Füllen Sie die Geräte -IP aus (z. B. 192.168.1.22`), Port `3671`.
 - Wenn mehrere NICs **(Ethernet/Wireless) vorhanden sind, geben Sie die NICs an, die im Gateway verwendet werden sollen, oder deaktivieren Sie Wi-Fi.Achten Sie nach der Änderung unbedingt ** starten Sie die Node -Red** neu.
@@ -81,7 +81,7 @@ Um die UI- und Bus -Überladung zu vermeiden: Jeder Knoten empfängt bis zu 120 
 
 - Verwenden Sie den Knoten **Delay** , um Nachrichten zu zerstreuen.
 - Filter -Duplikatwerte mit **rbe** .
-[Details](__url_1__)
+[Details](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 
 ## DataPoint -Warnung erscheint nach dem Importieren von ETs
 
@@ -94,9 +94,9 @@ Wenn zwei Knoten direkt mit demselben GA -Out → in verbunden sind, deaktiviert
 
 - Anpassungsprozess: Teilen Sie diese beiden Knoten oder fügen Sie "Mediation/Puffer" -Knoten dazu auf.
 - Aktivieren Sie **rbe** , um Loopback zu vermeiden.
-[Details](__url_2__)
+[Details](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 
 ## haben noch Probleme?
 
-- Es wird empfohlen, ein Problem (Priorität) in [GitHub](__url_3__) zu machen.
-- oder senden Sie mir eine private Nachricht unter [kNX -Benutzer -Forum](__url_4__) (Benutzer: themaX74; bitte auf Englisch).
+- Es wird empfohlen, ein Problem (Priorität) in [GitHub](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/issues) zu machen.
+- oder senden Sie mir eine private Nachricht unter [kNX -Benutzer -Forum](https://knx-user-forum.de) (Benutzer: themaX74; bitte auf Englisch).

@@ -15,7 +15,7 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 
 Dieser Knoten wird verwendet, um die KNX -Gruppenadresse zu steuern, und ist der am häufigsten verwendete Knoten.
 
-[<i class="fa fa-code"> </i> Bitte siehe hier für ein Beispiel](__url_0__)
+[<i class="fa fa-code"> </i> Bitte siehe hier für ein Beispiel](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 **Konfiguration**
 | Eigenschaften | Beschreibung |
@@ -147,13 +147,13 @@ Bitte verwenden Sie `msg.readstatus = true`, wenn" lesen ".
 
 ## Die Konfiguration durch Nachricht ändern
 
-[Siehe hier für die Beispielseite](__url_0__)
+[Siehe hier für die Beispielseite](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 ---
 
 # Erst du schnell an (schnell wie zu)
 
-Weitere Beispiele finden Sie unter: [SampleShome](__url_1__)
+Weitere Beispiele finden Sie unter: [SampleShome](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 **das Licht öffnen** ```javascript
 msg.payload = true; return msg;

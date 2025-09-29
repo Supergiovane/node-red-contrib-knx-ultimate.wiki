@@ -127,4 +127,4 @@ msg.connectGateway = false; return msg;
 msg.connectGateway = true; return msg;
 ```## Voir
 
-[Exemple de chien de garde](__URL_0__)
+[Exemple de chien de garde](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)

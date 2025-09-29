@@ -37,7 +37,7 @@ Mettez la visionneuse dans le processus et connectez un modèle de tableau de bo
 
 <div ng-bind-html="msg.payload"></div>
 
-```Diagramme de sortie: <br/> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-constrib-kx-ultimate/master/img/wiki/Viewer1.png" width = "90%"> <br/>
+```Diagramme de sortie: <br/> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/Viewer1.png" width = "90%"> <br/>
 
 <br />
 

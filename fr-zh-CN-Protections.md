@@ -20,7 +20,7 @@ Autons **amusant** !<br/>
 La protection contre les inondations empêche votre nœud de ne pas répondre car le message est envoyé trop haut dans la plage de temps spécifiée.<br/> <br/>
 Le MSG maximum que vous pouvez envoyer au nœud est de 120 par seconde.Si vous avez besoin d'envoyer une grande quantité de MSG à un nœud, envisagez un nœud "Delay" pour retarder chaque message. <br/>
 
-\ <img src = "https://raw.githubusercontent.com/supergiovane/node-red-constrib-kx-ultimate/master/mashg/wiki/floodprotection.png" width = "90%">
+\ <img src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/mashg/wiki/floodprotection.png" width = "90%">
 
 **Copiez ce code et collez-le dans votre flux** ```javascript
 
@@ -33,7 +33,7 @@ Le MSG maximum que vous pouvez envoyer au nœud est de 120 par seconde.Si vous a
 La protection de référence de boucle empêche vos nœuds de ne pas répondre et inonde votre installation KNX en désactivant les deux nœuds en utilisant le même lien d'adresse de groupe.<br/>
 Par exemple, si vous liez la sortie **d'un nœud avec l'adresse de groupe 0/1/1 à la** entrée d'un autre nœud avec la même adresse de groupe 0/1/1, la protection sera activée. <br/>
 
-\ <img src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-kx-ultimate/master/master/img/wiki/circularreferenceprection.png" width = "90%">
+\ <img src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/master/img/wiki/circularreferenceprection.png" width = "90%">
 
 **Copiez ce code et collez-le dans votre flux** ```javascript
 

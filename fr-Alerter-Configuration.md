@@ -128,7 +128,7 @@ msg = {
 
 ## ÉCHANTILLON
 
-<a href = "https://github.com/supigiovane/node-red-contrib-knx-ultimate/wiki/Samplealerter"> Cliquez ici pour l'exemple </a>
+<a href = "https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Samplealerter"> Cliquez ici pour l'exemple </a>
 
 <br/>
 <br/>

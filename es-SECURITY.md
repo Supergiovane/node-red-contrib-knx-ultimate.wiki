@@ -19,7 +19,7 @@ Sin mencionar si, por su culpa o para un insecto en el repositorio de Uldlate KN
 La seguridad de la construcción **** debe ser su principal preocupación. <br/>
 Utilice KNX-Ulimate (pero generalmente es lo mismo para todos los repositorios) solo para controlar los actuadores que han sido asegurados por otros medios certificados. <br/>
 Para el ejemplo anterior, la puerta del garaje debe estar asegurada por un sistema mecánico o electrónico certificado****, evitando daños a las personas, animales o cosas.
-El desarrollador del repositorio de Ulx-Ulimado y todos los desarrolladores involucrados en este proyecto, no son responsables de ninguna manera por ningún daño, como se indica en la licencia del MIT que puede encontrar [aquí](__url_0__). <br/>
+El desarrollador del repositorio de Ulx-Ulimado y todos los desarrolladores involucrados en este proyecto, no son responsables de ninguna manera por ningún daño, como se indica en la licencia del MIT que puede encontrar [aquí](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/LICENSE). <br/>
 
 ## Reglas de automatización del hogar
 

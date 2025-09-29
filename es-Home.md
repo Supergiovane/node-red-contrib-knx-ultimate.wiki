@@ -10,23 +10,23 @@ Contribuir a wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-u
 <!-- NAV END -->
 ---
 
-![Logo](__url_0__)
+![Logo](https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/logo-big.png)
 
 ¡Controle su intallación KNX a través de Node-Red!Un montón de nodos KNX, con el importador integrado de Philips Hue Control y ETS Group Dirección.Fácil de usar y altamente configurable.
 
 <br/>
 
 > \ [! Tip]
-> Estoy poniendo muchos esfuerzos, dinero y tiempo libre a este nodo, así que considere [hacer una pequeña donación](__URL_1__) si está usando KNX-Ultimate.¡Gracias!
+> Estoy poniendo mucho esfuerzo, dinero y tiempo libre en este nodo. Por favor, considere [hacer una pequeña donación](https://www.paypal.com/donate/?hosted_button_id=S8SKPUBSPK758) si utiliza KNX-Ultimate. ¡Gracias!
 
 <br/>
 <br/>
 
 # Canal de YouTube
 
-<a href = "https://www.youtube.com/playlist?list=pl9yh1bjblaypfy1auz6ckdfxuusgmwoqr" target = "_ blank"> <br/> <img width = "200px"src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/img/youtube-logo.jpeg"> </a>
+<a href="https://www.youtube.com/playlist?list=PL9Yh1bjbLAYpfy1Auz6CKDfXUusgMwOQr" target="_blank"><br/><img width="200px" src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/youtube-logo.jpeg" alt="YouTube" /></a>
 
-Suscríbase al [canal de YouTube](__url_2__) y vea el nodo en acción.
+Suscríbase al [canal de YouTube](https://www.youtube.com/playlist?list=PL9Yh1bjbLAYpfy1Auz6CKDfXUusgMwOQr) y vea el nodo en acción.
 
 <br/>
 <br/>

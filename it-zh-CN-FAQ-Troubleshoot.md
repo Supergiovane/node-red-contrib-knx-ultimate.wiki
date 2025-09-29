@@ -18,7 +18,7 @@ Requisiti minimi: **node.js> = 16**
 
 ## il nodo non funziona
 
-- Il [nodo di configurazione gateway è (__url_0__) (indicando il router KNX/IP o l'IP/porta dell'interfaccia) creato e configurato correttamente?
+- Il [nodo di configurazione gateway è (https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration) (indicando il router KNX/IP o l'IP/porta dell'interfaccia) creato e configurato correttamente?
 - KNX/IP **router ** :**host** compila `224.0.23.12`, porta` 3671`.
 - Interfaccia KNX/IP * ***:** Host**compila l'IP del dispositivo (come `192.168.1.22`), porta` 3671`.
 - Quando esistono più NICS ** (Ethernet/Wireless), specificare i NICS da utilizzare nel gateway o disabilitare Wi-Fi.Dopo la modifica, assicurati di ** riavviare il nodo rosso**.
@@ -81,7 +81,7 @@ Per evitare il sovraccarico dell'interfaccia utente e del bus: ogni nodo predefi
 
 - Utilizzare il nodo ** ritardo** per disperdere i messaggi.
 - Filtra i valori duplicati usando ** rbe** .
-[Dettagli](__url_1__)
+[Dettagli](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 
 ## DataPoint Avviso viene visualizzato dopo l'importazione di ETS
 
@@ -94,9 +94,9 @@ Quando due nodi sono collegati direttamente con lo stesso GA out → In, il sist
 
 - Processo di regolazione: dividere questi due nodi o aggiungere nodi "mediazione/buffer".
 - Abilita ** rbe** per evitare loopback.
-[Dettagli](__url_2__)
+[Dettagli](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 
 ## Hai ancora problemi?
 
-- Si consiglia di fare un problema (priorità) in [GitHub](__url_3__).
-- o inviami un messaggio privato su [KNX -USER -PERUM](__url_4__) (utente: thax74; per favore in inglese).
+- Si consiglia di fare un problema (priorità) in [GitHub](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/issues).
+- o inviami un messaggio privato su [KNX -USER -PERUM](https://knx-user-forum.de) (utente: thax74; per favore in inglese).

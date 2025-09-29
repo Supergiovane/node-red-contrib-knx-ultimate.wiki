@@ -25,7 +25,7 @@ guida
 Frammento
 
 - Posizionarlo nella parte superiore di ogni pagina, sostituendo il "titolo della pagina" con il nome del file wiki senza estensione:
-- `🌐Language: [en](__url_0__) | [it](__url_1__) | [de](__url_2__) | [cinese semplificato](__url_3__)`
+- `🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Page+Title) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Page+Title) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Page+Title) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-Page+Title)`
 -`---`
 
 Incontro

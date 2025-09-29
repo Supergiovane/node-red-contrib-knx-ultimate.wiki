@@ -12,7 +12,7 @@ Contribuer au wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 
 <h1> <p align = 'Center'> NODES DE CHEUS PHILIPS </p> </h1>
 <br/>
-<p align = 'Center'> <img src = 'https://raw.githubusercontent.com/supergiovane/node-red-constrib-kx-ultimate/master/img/huehub.jpg' width = '40% '> </p>
+<p align = 'Center'> <img src = 'https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/img/huehub.jpg' width = '40% '> </p>
 
 Ce nœud s'inscrit au pont Hue.
 

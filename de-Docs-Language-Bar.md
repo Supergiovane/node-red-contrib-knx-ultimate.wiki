@@ -27,7 +27,7 @@ Richtlinien
 Snippet
 
 - Setzen Sie dies ganz oben auf jeder Seite und ersetzen Sie den Page -Titel "durch den Wiki -Dateinamen ohne Erweiterung:
-- `🌐 Sprache: [en](__url_0__) |[Es](__url_1__) |[De](__url_2__) |[简体中文](__url_3__) `
+- `🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Page+Title) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Page+Title) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Page+Title) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-Page+Title)`
   -`---`
 
 Konventionen

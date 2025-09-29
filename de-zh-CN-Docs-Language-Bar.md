@@ -25,7 +25,7 @@ Führung
 Fragment
 
 - Platzieren Sie es ganz oben auf jeder Seite und ersetzen Sie den "Seitentitel" ohne Erweiterung durch den Namen Wiki -Datei:
-- `🌐Language: [en](__url_0__) | [it](__url_1__) | [de](__url_2__) | [vereinfachtes Chinesisch](__url_3__)` `
+- `🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Page+Title) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Page+Title) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Page+Title) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-Page+Title)` `
 -`---`
 
 Treffen

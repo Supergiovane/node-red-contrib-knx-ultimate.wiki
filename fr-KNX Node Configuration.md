@@ -16,7 +16,7 @@ Contribuer au wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 
 <p> Ce nœud vous permet de contrôler une adresse de groupe KNX, c'est le nœud le plus utilisé.
 
-[<i class="fa fa-code"> </i> Ici, vous trouverez quelques échantillons](https://github.com/supergiovane/node-red-constrib-kx-ultimate/wiki/-Sampleshome)
+[<i class="fa fa-code"> </i> Ici, vous trouverez quelques échantillons](https://github.com/supergiovane/node-red-contrib-knx-ultimate/wiki/-Sampleshome)
 
 **Configuration**
 | Propriété | Description |
@@ -339,7 +339,7 @@ msg = {
 
 ## Message de sortie dans l'appareil virtuel
 
-Ici, vous trouverez un échantillon de [Virtual Device](https://github.com/supigiovane/node-red-contrib-kx-ultimate/wiki/-sample---virtual-device)
+Ici, vous trouverez un échantillon de [Virtual Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-sample---virtual-device)
 
 ```javascript
 
@@ -394,7 +394,7 @@ Par exemple "1.001". Définit le <b> datapoint </b>. (Vous pouvez l'écrire dans
 ## modifier par programme la configuration du nœud via MSG
 
 Il est possible de modifier par programme la configuration du nœud KNX-ultimate, en envoyant un objet msg.setConfig au nœud. <br/>
-[Veuillez consulter ici l'exemple de page.](Https://github.com/supergiovane/node-red-contrib-kx-ultimate/wiki/-sample-setconfig)
+[Veuillez consulter ici l'exemple de page.](Https://github.com/supergiovane/node-red-contrib-knx-ultimate/wiki/-sample-setconfig)
 
 <br/>
 <br/>
@@ -402,7 +402,7 @@ Il est possible de modifier par programme la configuration du nœud KNX-ultimate
 
 # Quick comment faire
 
-Vous pouvez plus d'échantillons [ici](https://github.com/supigiovane/node-red-constrib-kx-ultimate/wiki/-sampleshome) ** Allumez une lampe** <br/>
+Vous pouvez plus d'échantillons [ici](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-sampleshome) ** Allumez une lampe** <br/>
 
 ```javascript
 
@@ -507,7 +507,7 @@ return msg;
 
 ## Voir aussi
 
-- [Configuration de la passerelle](https://github.com/supergiovane/node-red-contrib-kx-ultimate/wiki/gateway-configuration)
+- [Configuration de la passerelle](https://github.com/supergiovane/node-red-contrib-knx-ultimate/wiki/gateway-configuration)
 - [Protection des références circulaires et protection contre les inondations](https://github.com/supergiovane/node-red-contrib-knx-ultimate/wiki/protections)
 - _Sample_
   - [Échantillons](https://github.com/supergiovane/node-red-constrib-knx-ultimate/wiki/-samplehome)
@@ -520,36 +520,36 @@ return msg;
         <th Colspan = "2" style = "Font-Size: 14px"> Couleurs d'état du nœud Explication </th>
         </tr>
         <tr>
-        <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-constrib-kx-ultimate/master/img/greendot.png"> </ img> </ td>
+        <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/img/greendot.png"> </ img> </ td>
         <TD> réagir aux télégrammes d'écriture </td>
         </tr>
         <tr>
-            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-constrib-kx-ultimate/master/img/greenring.png"> </ img> </ td>
-            <TD> Protection de référence circulaire. <a href = "https://github.com/supigiovane/node-red-contrib-knx-ultimate/wiki/Protections" Target = "_ Blank"> Voir cette page. </a> </ td>
+            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/img/greenring.png"> </ img> </ td>
+            <TD> Protection de référence circulaire. <a href = "https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections" Target = "_ Blank"> Voir cette page. </a> </ td>
         </tr>
         <tr>
-        <td> <img src = "https://raw.githubusercontent.com/supigiovane/node-red-constrib-kx-ultimate/master/img/bluedot.png"> </ img> </td>
+<td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/bluedot.png" alt="Blue status dot" /></td>
         <TD> réagir aux télégrammes de réponse. </td>
         </tr>
         <tr>
-            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-constrib-kx-ultimate/master/img/bluering.png"> </img> </td>
+            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/img/bluering.png"> </img> </td>
             <TD> Auto Envoi de la valeur du nœud comme réponse au bus. <a href = "https://github.com/supergiovane/node-red-contrib-knx-ultimate/wiki/-sample---virtual-device" cible = "_ Blank"> Voir le périphérique virtuel. </a> </ td>
         </tr>
         <tr>
-            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-constrib-kx-ultimate/master/img/greudot.png"> </ img> </ td>
+            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/img/greudot.png"> </ img> </ td>
             <TD> réagir aux télégrammes de lecture. </td>
         </tr>
         <tr>
-            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-constrib-kx-ultimate/master/img/greyring.png"> </ img> </ td>
+            <td> <img src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/img/greyring.png"> </ img> </ td>
             <TD> Filtre RBE: aucun télégramme n'a été envoyé. </td>
         </tr>
         <tr>
-            <td> <img src = "https://raw.githubusercontent.com/supigiovane/node-red-constrib-kx-ultimate/master/img/reddot.png"> </img> </td>
+            <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/reddot.png" alt="Red status dot" /></td>
             <td> Erreur ou déconnecté. </td>
         </tr>
         <tr>
-            <td> <img src = "https://raw.githubusercontent.com/supigiovane/node-red-constrib-kx-ultimate/master/img/redring.png"> </ img> </td>
-            <TD> Node désactivé en raison d'une référence circulare. <a href = "https://github.com/supigiovane/node-red-contrib-knx-ultimate/wiki/Protections" Target = "_ Blank"> Voir cette page. </a> </ td>
+            <td><img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/redring.png" alt="Red status ring" /></td>
+            <TD> Node désactivé en raison d'une référence circulare. <a href = "https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections" Target = "_ Blank"> Voir cette page. </a> </ td>
         </tr>
     </ table>
 </p>

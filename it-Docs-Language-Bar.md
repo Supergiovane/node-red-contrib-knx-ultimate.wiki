@@ -27,7 +27,7 @@ Linee guida
 Frammento
 
 - Mettilo in cima a ogni pagina, sostituendo il titolo di pagina "con il nome file wiki senza estensione:
-- `🌐 lingua: [en](__url_0__) |[It](__url_1__) |[De](__url_2__) |[简体中文](__url_3__) `
+- `🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Page+Title) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Page+Title) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Page+Title) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-Page+Title)`
   -`---`
 
 Convenzioni

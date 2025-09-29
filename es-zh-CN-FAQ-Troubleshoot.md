@@ -18,7 +18,7 @@ Requisitos mínimos: **node.js> = 16**
 
 ## El nodo no funciona
 
-- ¿El [nodo de configuración de la puerta de enlace](__url_0__) (apuntando a su enrutador KNX/IP o el IP/puerto de interfaz) creado y configurado correctamente?
+- ¿El [nodo de configuración de la puerta de enlace](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration) (apuntando a su enrutador KNX/IP o el IP/puerto de interfaz) creado y configurado correctamente?
 - KNX/IP **Router ** :**Host** Complete `224.0.23.12`, puerto` 3671`.
 - Interfaz KNX/IP * ***:** Host**Complete la IP del dispositivo (como `192.168.1.22`), puerto` 3671`.
 - Cuando existan múltiples NIC ** (Ethernet/Wireless), especifique las NIC para usar en la puerta de enlace o deshabilitar Wi-Fi.Después de la modificación, asegúrese de reiniciar el nodo -rojo** .
@@ -81,7 +81,7 @@ Para evitar la UI y la sobrecarga de bus: cada nodo predeterminado recibe hasta 
 
 - Use el nodo **Retraso** para dispersar los mensajes.
 - Filtrar valores duplicados usando **rbe** .
-[Detalles](__url_1__)
+[Detalles](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 
 ## La advertencia de DataPoint aparece después de importar ETS
 
@@ -94,9 +94,9 @@ Cuando dos nodos están conectados directamente con la misma GA → In, el siste
 
 - Proceso de ajuste: divida estos dos nodos, o agregue los nodos de "mediación/búfer".
 - Habilitar **rbe** para evitar loopback.
-[Detalles](__url_2__)
+[Detalles](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 
 ## ¿Todavía tienes problemas?
 
-- Se recomienda hacer un problema (prioridad) en [GitHub](__url_3__).
-- O envíeme un mensaje privado a [KNX -USER - FORUM](__URL_4__) (Usuario: Themax74; por favor en inglés).
+- Se recomienda hacer un problema (prioridad) en [GitHub](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/issues).
+- O envíeme un mensaje privado a [KNX -USER - FORUM](https://knx-user-forum.de) (Usuario: Themax74; por favor en inglés).

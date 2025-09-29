@@ -118,7 +118,7 @@ msg = {
 
 ## Exemple
 
-<a href = "https://github.com/supigiovane/node-red-contrib-knx-ultimate/wiki/Samplealerter"> Cliquez ici pour afficher l'exemple </a>
+<a href = "https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Samplealerter"> Cliquez ici pour afficher l'exemple </a>
 
 <br/>
 <br/>

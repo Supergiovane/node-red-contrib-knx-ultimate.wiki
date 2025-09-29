@@ -16,7 +16,7 @@ Contribuir a wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-u
 
 Este nodo se utiliza para controlar la dirección del grupo KNX y es el nodo más utilizado.
 
-[<i class="fa fa-código"> </i> Por favor, vea aquí para un ejemplo](__url_0__)
+[<i class="fa fa-código"> </i> Por favor, vea aquí para un ejemplo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 **Configuración**
 | Propiedades | Descripción |
@@ -148,13 +148,13 @@ Utilice `msg.readstatus = true` cuando" lea ".
 
 ## modificar la configuración a través del mensaje
 
-[Consulte aquí para la página de ejemplo](__url_0__)
+[Consulte aquí para la página de ejemplo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 ---
 
 # Empiece rápidamente (rápido cómo hacerlo)
 
-Ver más ejemplos: [SampleSeshome](__URL_1__)
+Ver más ejemplos: [SampleSeshome](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 **Abra la luz** ```javascript
 msg.payload = true; return msg;

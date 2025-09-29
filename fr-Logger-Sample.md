@@ -12,7 +12,7 @@ Contribuer au wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 
 # Échantillons d'enregistrement
 
-<img src = "https://raw.githubusercontent.com/supergiovane/node-red-constrib-kx-ultimate/master/img/wiki/logger.png" width = "90%"> <br/>
+<img src = "https://raw.githubusercontent.com/supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/logger.png" width = "90%"> <br/>
 
 **Copiez ce code et collez-le dans votre flux**
 

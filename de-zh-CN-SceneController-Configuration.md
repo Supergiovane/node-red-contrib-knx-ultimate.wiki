@@ -70,4 +70,4 @@ msg.disabled = true; // false 重新启用
 return msg;
 ```## Sehen
 
-[Szenen -Szenen -Controller](__url_0__)
+[Szenen -Szenen -Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)

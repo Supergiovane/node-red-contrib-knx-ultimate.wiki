@@ -25,7 +25,7 @@ guide
 Fragment
 
 - Placez-le en haut de chaque page, en remplaçant le "titre de la page" par le nom du fichier Wiki sans extension:
-- `🌐Language: [en](__url_0__) | [it](__url_1__) | [DE](__URL_2__) | [Chinois simplifié](__URL_3__)`
+- `🌐Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Page+Title) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Page+Title) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Page+Title) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-Page+Title)`
 - `---`
 
 Réunion
