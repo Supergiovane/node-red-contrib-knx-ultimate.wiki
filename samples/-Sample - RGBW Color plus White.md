@@ -1,8 +1,9 @@
 # Samples
 
-Assuming you send a message from a **function node**, to a knx-ultimate node with Group Address and Datapoint properties set.<br/>
+Assuming you send a message from a **function node** , to a knx-ultimate node with Group Address and Datapoint properties set.<br/>
 
 ## Overview
+
 To colorize a lamp with colors with full RGBW support, you can pass the colors in red, green, blue and white values, including validity bits for each.<br/>
 Create a function node and paste this code.<br/>
 

@@ -1,0 +1,46 @@
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Scene) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-zh-CN-HUE+Scene) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-zh-CN-HUE+Scene) | [FR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/fr-zh-CN-HUE+Scene) | [ES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/es-zh-CN-HUE+Scene) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-zh-CN-HUE+Scene)
+<!-- NAV START -->
+Navigation: [Startseite](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Home)
+Übersicht: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-FAQ-Troubleshoot) • [Sicherheit](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-SECURITY) • [Doku: Sprachleiste](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Docs-Language-Bar)
+KNX Geräteknoten: [Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Gateway-configuration) • [Gerät](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-KNX+Node+Configuration) • [Knotenschutz](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Protections)
+Weitere KNX‑Knoten: [Szenencontroller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-SceneController-Configuration) • [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-WatchDog-Configuration) • [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Configuration) • [Global Context](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-GlobalVariable) • [Alerter](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Alerter-Configuration) • [Laststeuerung](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-LoadControl-Configuration) • [Viewer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-knxUltimateViewer) • [Auto‑Responder](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-KNXAutoResponder) • [HA‑Übersetzer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HATranslator)
+HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Bridge+configuration) • [Licht](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Light) • [Batterie](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Battery) • [Taster](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Button) • [Kontakt](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Contact+sensor) • [Geräte‑SW‑Update](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Device+software+update) • [Lichtsensor](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Light+sensor) • [Bewegung](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Motion) • [Szene](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Tapdial) • [Temperatur](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Temperature+sensor) • [Zigbee‑Konnektivität](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Zigbee+connectivity)
+Beispiele: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Sample) • [Switch Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Switch-light) • [Dimming](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Dimming) • [RGB color](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---RGB-Color) • [RGBW color + White](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---RGBW-Color-plus-White) • [Command a scene actuator](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Control-a-scene-actuator) • [Datapoint 213.x 4x Setpoint](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DPT213) • [Datapoint 222.x 3x Setpoint](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DPT222) • [Datapoint 237.x DALI diags](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DPT237) • [Datapoint 2.x 1 bit proprity](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DPT2) • [Datapoint 22.x RCHH Status](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DPT22) • [Datetime to BUS](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DateTime-to-BUS) • [Read Status](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Read-value-from-Device) • [Virtual Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Virtual-Device) • [Subtype decoded](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Subtype) • [Alexa](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Alexa) • [Apple Homekit](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Apple-Homekit) • [Google Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Google-Assistant) • [Switch on/off POE port of Unifi switch](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---UnifiPOE) • [Set configuration by msg](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample-setConfig) • [Scene Controller node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node) • [WatchDog node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog) • [Global Context node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleGlobalContextNode) • [Alerter node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleAlerter) • [Load control node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleLoadControl) • [Viewer node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) • [MySQL, InfluxDB, MQTT Sample](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-KNX2MQTT-KNX2MySQL-KNX2InfluxDB)
+Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Manage-Wiki)
+<!-- NAV END -->
+---
+
+Die **Hue-Szene** Knoten veröffentlicht die Hue-Szene an KNX und kann die Originalereignisse von HUE an den Knoten-Red-Prozess senden. Szenenfelder unterstützen die automatische Fertigstellung;Nachdem Sie der Brücke neue Szenen hinzugefügt haben, klicken Sie bitte auf das Symbol für Aktualisierung, um die Liste zu aktualisieren.
+
+### Registerkarte Übersicht
+
+- **Mapping** - Verbinden Sie die KNX -Gruppenadresse mit der ausgewählten Hue -Szene.DPT 1.XXX wird für die Boolesche Steuerung verwendet, und DPT 18.xxx wird zum Senden von KNX -Szenennummern verwendet.
+- **Mehrere Szenarien** - Erstellen Sie eine Liste von Regeln, kartieren Sie verschiedene KNX -Szenennummern in Farbton -Szenen und wählen Sie die Anrufmethode von _active_ / _dynamic \ _palette_ / _static_.
+- **Verhalten** - steuert, ob der Knoten -rot -Ausgangspin angezeigt wird.Wenn das KNX -Gateway nicht konfiguriert ist, bleibt der PIN aktiviert, so dass das Brückenereignis weiterhin den Prozess eingeht.
+
+### Allgemeine Einstellungen
+
+| Eigenschaften | Beschreibung |
+|-|-|
+| KNX GW | Ein KNX -Gateway, das ein automatisches Verzeichnis der Abschlussadresse bietet.|
+| Hue Bridge | Hue Bridge, in der die Szene stattfindet. |
+| Hue -Szene |Szene, die aufgerufen werden soll (Autokompetenz wird unterstützt; Aktualisierungstaste wird die Liste wiedererlangen).|
+
+### Mapping -Registerkarte
+
+| Eigenschaften | Beschreibung |
+|-|-|
+| Recall Ga | Rufen Sie die KNX -Gruppenadresse der Szene an.Verwenden Sie DPT 1.XXX, um einen booleschen Wert zu senden, oder verwenden Sie DPT 18.xxx, um eine KNX -Szenennummer zu senden.|
+| DPT | Die Art des Datenpunkts, der mit einem Rückruf -GA (1.xxx oder 18.001) verwendet wird.|
+| Name | Anweisungsname für das Erinnern von Ga. |
+| # | Angezeigt, wenn die KNX -Szene DPT ausgewählt ist, wird die Sendungsnummer ausgewählt.|
+| Status ga | Optional Boolean GA, um Feedback zu erhalten, ob die Szene aktiv ist.|
+
+### Multi-Szene-Registerkarte
+
+| Eigenschaften | Beschreibung |
+|-|-|
+| Recall Ga | Verwenden Sie die GA von DPT 18.001, um eine Szene nach KNX -Szenennummer auszuwählen. |
+| Szenenliste |Bearbeitbare Liste, um der KNX -Szenennummer der Hue -Szene und des Anrufmodus zu entsprechen.Ziehen Sie Balken zum Nachbestellen. |
+
+> ℹ️ KNX-bezogene Steuerelemente werden erst nach Auswahl des KNX-Gateways angezeigt. Die Registerkarte Mapping bleibt versteckt, bis sowohl die Hue -Brücke als auch das KNX -Gateway konfiguriert sind.

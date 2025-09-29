@@ -1,8 +1,6 @@
 # Samples
 
-Assuming you send a message from a **function node**, to a knx-ultimate node with Group Address and Datapoint properties set.
-
-**Turn on/off a Lamp**
+Assuming you send a message from a **function node ** , to a knx-ultimate node with Group Address and Datapoint properties set.**Turn on/off a Lamp**
 
 ```javascript
 
@@ -23,11 +21,10 @@ return {payload:false}
 return ({readstatus: true});
 
 ```
+
 > You'll expect a "response" from the KNX bus, that you can read using a knx-ultimate node set to react to "response" messages. [Please see the node config wiki](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX-Node-Configuration)
 
-Assuming you send a message from a **function node**, to a knx-ultimate node with **Listen to all Group Addresses** and and a ETS csv file set.
-
-**Turn on/off a Lamp**
+Assuming you send a message from a **function node ** , to a knx-ultimate node with**Listen to all Group Addresses ** and and a ETS csv file set.**Turn on/off a Lamp**
 
 ```javascript
 
@@ -57,7 +54,6 @@ return ({
     });
 
 ```
-
 
 **Sample ETS csv file to paste into your config for testing pourposes**
 

@@ -1,29 +1,30 @@
-🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX+Node+Configuration) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-KNX+Node+Configuration) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-KNX+Node+Configuration) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-KNX+Node+Configuration)
+🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX+Node+Configuration) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-KNX+Node+Configuration) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-KNX+Node+Configuration) | [FR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/fr-KNX+Node+Configuration) | [ES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/es-KNX+Node+Configuration) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-KNX+Node+Configuration)
+
 <!-- NAV START -->
 Navigation: [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Home)
 Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY) • [Docs: Language bar](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Docs-Language-Bar)
 KNX Device: [Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration) • [Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX+Node+Configuration) • [Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 Other KNX Nodes: [Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration) • [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/WatchDog-Configuration) • [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration) • [Global Context](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable) • [Alerter](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration) • [Load Control](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration) • [Viewer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) • [Auto Responder](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNXAutoResponder) • [HA Translator](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HATranslator)
-HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Bridge+configuration) • [Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light) • [Battery](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Battery) • [Button](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Button) • [Contact](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Contact+sensor) • [Device SW update](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Device+software+update) • [Light sensor](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light+sensor) • [Motion](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Motion) • [Scene](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Tapdial) • [Temperature](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Temperature+sensor) • [Humidity](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Humidity+sensor) • [Camera motion](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Camera+motion) • [Zigbee connectivity](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Zigbee+connectivity)
+HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Bridge+configuration) • [Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light) • [Battery](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Battery) • [Button](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Button) • [Contact](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Contact+sensor) • [Device SW update](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Device+software+update) • [Light sensor](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light+sensor) • [Motion](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Motion) • [Scene](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Tapdial) • [Temperature](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Temperature+sensor) • [Zigbee connectivity](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Zigbee+connectivity)
 Samples: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample) • [Switch Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Switch-light) • [Dimming](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Dimming) • [RGB color](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---RGB-Color) • [RGBW color + White](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---RGBW-Color-plus-White) • [Command a scene actuator](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Control-a-scene-actuator) • [Datapoint 213.x 4x Setpoint](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DPT213) • [Datapoint 222.x 3x Setpoint](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DPT222) • [Datapoint 237.x DALI diags](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DPT237) • [Datapoint 2.x 1 bit proprity](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DPT2) • [Datapoint 22.x RCHH Status](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DPT22) • [Datetime to BUS](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DateTime-to-BUS) • [Read Status](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Read-value-from-Device) • [Virtual Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Virtual-Device) • [Subtype decoded](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Subtype) • [Alexa](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Alexa) • [Apple Homekit](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Apple-Homekit) • [Google Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Google-Assistant) • [Switch on/off POE port of Unifi switch](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---UnifiPOE) • [Set configuration by msg](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample-setConfig) • [Scene Controller node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node) • [WatchDog node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog) • [Global Context node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleGlobalContextNode) • [Alerter node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleAlerter) • [Load control node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleLoadControl) • [Viewer node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) • [MySQL, InfluxDB, MQTT Sample](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-KNX2MQTT-KNX2MySQL-KNX2InfluxDB)
+Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Manage-Wiki)
 <!-- NAV END -->
+
 ---
 
-<!-- <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/simple2.png" width="40%"><br/> -->
 
 ## KNX-ULTIMATE DEVICE NODE SETTINGS
 
 <p>This node lets you control a KNX Group Address, this is the most used node.  
-    
-[<i class="fa fa-code"></i> Here you'll find some samples](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
+[<i class="fa fa-code"></i> Here you'll find some samples](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 **Configuration**
 |Property|Description|
 |--|--|
 | Gateway | Select the KNX gateway to be used |
-| GA Type dropdown list | The group address type. **3-Levels** is the default, where you can type the *3 level group address* or the *group address name* (if you've upload the ETS file), or **Global**, for reading the GA at startup from a global variable, or **Flow** that do the same as the *Global*, but at flow level. Select **$Env variable** to read the group address from an environment variable. Select **Universal mode (listen to all Group Addresses)** to react to ALL group addresses.|
-| Group Addr. | The KNX Group Address you want to control. If you've imported the ETS group addresses file, you can just start typing in your device name. You can leave it empty if you wish set it with *msg.setConfig* input message. |
+| GA Type dropdown list | The group address type. **3-Levels ** is the default, where you can type the _3 level group address_ or the _group address name_ (if you've upload the ETS file), or**Global ** , for reading the GA at startup from a global variable, or**Flow ** that do the same as the _Global_, but at flow level. Select**$Env variable ** to read the group address from an environment variable. Select**Universal mode (listen to all Group Addresses)** to react to ALL group addresses.|
+| Group Addr. | The KNX Group Address you want to control. If you've imported the ETS group addresses file, you can just start typing in your device name. You can leave it empty if you wish set it with _msg.setConfig_ input message. |
 | Datapoint | The datapoint belonging to your node.|
 
 <br/>
@@ -33,19 +34,19 @@ Samples: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/
 
 |Property|Description|
 |--|--|
-||**General properties**|
+|| **General properties** |
 | Node name | Self explaining. |
 | Topic | The msg output topic. Leave it blank to have it set to your Group Address. |
 | Passthrough | If set, you can pass the input mgs to the output msg. |
-||**From node's INPUT PIN to KNX BUS**|
-| Telegram type | *write* to send write telegram (usually, you want that), otherwise you can choose the telegram's type to react to. |
-| RBE filter | *Report by change* filter. If set, only the msg input (from the Flow) having different values each time, will be sent to the KNX bus. If you intend to send everytime the same value, turn it off. If enabled, "rbe" indication will be added to node's name.|
-||**From KNX BUS to node's ouput PIN**|
+|| **From node's INPUT PIN to KNX BUS** |
+| Telegram type | _write_ to send write telegram (usually, you want that), otherwise you can choose the telegram's type to react to. |
+| RBE filter | _Report by change_ filter. If set, only the msg input (from the Flow) having different values each time, will be sent to the KNX bus. If you intend to send everytime the same value, turn it off. If enabled, "rbe" indication will be added to node's name.|
+|| **From KNX BUS to node's ouput PIN** |
 | Read status on start | Read group address status, every time Node-Red starts and at every reconnection to the KNX Gateway. The node stores all group address values to a file, so you can choose wether to read from file or from the KNX bus. |
-| RBE filter | *Report by change* filter. If set, only the msg output (to KNX bus) having different values each time, will be sent to the msg output's flow. If you intend to send everytime the same value, leave it off.  If enabled, "rbe" indication will be added to node's name. |
-| React to write telegrams | The node will react (will send a msg to the flow) each time it receives a *write* telegram from the KNX bus. Usually, you want that. |
-| React to response telegrams | The node will react (will send a msg to the flow) each time it receives a *response* telegram from the KNX bus. Usually, you want that for particular scenarios. |
-| React to read telegrams | The node will react (will send a msg to the flow) each time it receives a *read* telegram from the KNX bus. Usually, you want that if you're want to send a custom value to the KNX BUS. |
+| RBE filter | _Report by change_ filter. If set, only the msg output (to KNX bus) having different values each time, will be sent to the msg output's flow. If you intend to send everytime the same value, leave it off. If enabled, "rbe" indication will be added to node's name. |
+| React to write telegrams | The node will react (will send a msg to the flow) each time it receives a _write_ telegram from the KNX bus. Usually, you want that. |
+| React to response telegrams | The node will react (will send a msg to the flow) each time it receives a _response_ telegram from the KNX bus. Usually, you want that for particular scenarios. |
+| React to read telegrams | The node will react (will send a msg to the flow) each time it receives a _read_ telegram from the KNX bus. Usually, you want that if you're want to send a custom value to the KNX BUS. |
 | Multiply | Multiplies or divides the payload value. Works only if the value is a number. |
 | Decimals | Round or handle decimals in any way. Works only if the value is a number. |
 | Negatives | Handles the negative values. Works only if the value is a number. |
@@ -55,9 +56,9 @@ Samples: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/
 
 ## TAB KNX Function
 
-You can use Javascript to modify the behaviour of the input msg coming from the flow and the output telegram sent to the KNX bus.  
-The embedded code editor provides useful objects and functions to retrieve the value of all group addresses, both with the imported ETS file and without (specifying the datapoint).  
-The script is called everytime the node receives a msg from the flow or a telegram from the KNX BUS.  
+You can use Javascript to modify the behaviour of the input msg coming from the flow and the output telegram sent to the KNX bus.\
+The embedded code editor provides useful objects and functions to retrieve the value of all group addresses, both with the imported ETS file and without (specifying the datapoint).\
+The script is called everytime the node receives a msg from the flow or a telegram from the KNX BUS.\
 If enabled, "f(x)" indication will be added to node's name.
 
 |Property|Description|
@@ -70,19 +71,20 @@ If enabled, "f(x)" indication will be added to node's name.
 
 |Object or Function|Description|
 |--|--|
-| msg (object) | The current msg object received by the node. | 
-| getGAValue (string GA, optional string DPT) | Get the specified GA's value, for example **'1/0/1'**, or also **'1/0/1 Bed table light'** (All text after a blank space will be ignored by the function. This is useful if you want to add the GA name as a reminder. With the ETS file imported, you can also copy and paste the GA and GA Name directly from the **Search GA** field.). **DPT** is optional if you've imported the ETS file, otherwise you must specify it, for example '1.001'. |
-| setGAValue (string GA, any value, optional string DPT) | Set the specified GA's value. The GA con be wrote for example **'1/0/1'**, or also **'1/0/1 Bed table light'** (All text after a blank space will be ignored by the function. This is useful if you want to add the GA name as a reminder. With the ETS file imported, you can also copy and paste the GA and GA Name directly from the **Search GA** field.). The **value** is mandatory, can be a boolean or number or string, **DPT** is optional if you've imported the ETS file, otherwise you must specify it, for example '1.001'. |
-| self (any value) | Set the currend node's value and sends the value to the KNX BUS as well. For example, *self(false)*. Caution using **self** function in the *From KNX BUS to node's OUTPUT PIN* code, because the code will be executed everytime a KNX telegram is received, so you coud have recurrency loops. |
-| toggle (nothing) | Toggle the currend node's value and sends the value to the KNX BUS as well. For example, *toggle()*. Caution using **toggle** function in the *From KNX BUS to node's OUTPUT PIN* code, because the code will be executed everytime a KNX telegram is received, so you coud have recurrency loops. |
+| msg (object) | The current msg object received by the node. |
+| getGAValue (string GA, optional string DPT) | Get the specified GA's value, for example **'1/0/1' ** , or also**'1/0/1 Bed table light' ** (All text after a blank space will be ignored by the function. This is useful if you want to add the GA name as a reminder. With the ETS file imported, you can also copy and paste the GA and GA Name directly from the**Search GA ** field.).**DPT** is optional if you've imported the ETS file, otherwise you must specify it, for example '1.001'. |
+| setGAValue (string GA, any value, optional string DPT) | Set the specified GA's value. The GA con be wrote for example **'1/0/1' ** , or also**'1/0/1 Bed table light' ** (All text after a blank space will be ignored by the function. This is useful if you want to add the GA name as a reminder. With the ETS file imported, you can also copy and paste the GA and GA Name directly from the**Search GA ** field.). The**value ** is mandatory, can be a boolean or number or string,**DPT** is optional if you've imported the ETS file, otherwise you must specify it, for example '1.001'. |
+| self (any value) | Set the currend node's value and sends the value to the KNX BUS as well. For example, _self(false)_. Caution using **self** function in the _From KNX BUS to node's OUTPUT PIN_ code, because the code will be executed everytime a KNX telegram is received, so you coud have recurrency loops. |
+| toggle (nothing) | Toggle the currend node's value and sends the value to the KNX BUS as well. For example, _toggle()_. Caution using **toggle** function in the _From KNX BUS to node's OUTPUT PIN_ code, because the code will be executed everytime a KNX telegram is received, so you coud have recurrency loops. |
 | node (object) | The node object. |
 | RED (Node-Red object) | The Node-Red's RED object. |
 | return (msg) | Mandatory `return msg;`, if you want to emit the message. Otherwise, using `return;` will not emit any message. |
 
 ### From KNX BUS to node's OUTPUT PIN
 
-In this sample, we'll send the input msg to the KNX BUS only if another GA has opposite value.  
-We'll turn on the light only if it's status GA is off, and vice versa. 
+In this sample, we'll send the input msg to the KNX BUS only if another GA has opposite value.\
+We'll turn on the light only if it's status GA is off, and vice versa.
+
 ```javascript
 const statusGA = getGAValue('0/0/09','1.001');
 if (msg.payload !== statusGA){ // "!==" means "not equal"
@@ -93,7 +95,8 @@ if (msg.payload !== statusGA){ // "!==" means "not equal"
 }
 ```
 
-Here, if someone switches on the light, we turn on another light 0/1/8 and after 2 seconds we switch off the lamp connected to the node.  
+Here, if someone switches on the light, we turn on another light 0/1/8 and after 2 seconds we switch off the lamp connected to the node.
+
 ```javascript
 if (msg.payload){ 
     setGAValue('0/1/8',true)
@@ -106,15 +109,17 @@ return msg;
 
 ### From KNX BUS to node's ouput PIN
 
-In this sample, we'll emit the msg object to the flow, by appending the value of another GA to the output msg.  
-The ouput msg to the flow will have also the external temp in the property `msg.externalTemperature`  
+In this sample, we'll emit the msg object to the flow, by appending the value of another GA to the output msg.\
+The ouput msg to the flow will have also the external temp in the property `msg.externalTemperature`
+
 ```javascript
 // The current msg contains the internal temperature in the "msg.payload" property, but we want to emit the external temperature as well.
 msg.externalTemperature = getGAValue('0/0/10'); // In case the ETS file is missing, you must specify the dpt as well: getGAValue('0/0/10','9.001')
 return msg;
 ```
 
-In this other sample, we'll not emit a msg to the flow, in case msg.payload and another GA value are both false.  
+In this other sample, we'll not emit a msg to the flow, in case msg.payload and another GA value are both false.
+
 ```javascript
 if (msg.payload === false && getGAValue('0/0/11','1.001') === false){
     // Both false, don't emit the msg to the flow.
@@ -140,29 +145,21 @@ if (msg.payload === false && getGAValue('0/0/11','1.001') === false){
 
 ### Inputs
 
-<br/>**destination (string)** : the destination group address, for example 1/1/0. Only 3-level is allowed.
-<br/>**payload (any)** : the payload to be sent. Can be for example true or false, or an object.
-<br/>**event (string)** : can be *GroupValue_Write* to write the telegram to the KNX BUS, *GroupValue_Response* to send a response telegram to the KNX BUS, *Update_NoWrite*. *Update_NoWrite* sends nothings to the KNX BUS, just updates the internal value of the KNX-Ultimate node. This is useful if you wanna only store the value into the node and read it later with a read request.
-<br/>**readstatus (boolean)** : issue a read request to the KNX bus. Pass *true* everytime (msg.readstatus = true).
-<br/>**dpt (string)** : For example "1.001". Sets the Datapoint.
-<br/>**writeraw (buffer)** : is used to send a value to the KNX bus, as buffer. Use in conjunction with *bitlenght*.
-<br/>**bitlenght (int)** : specifies the lenght of the *writeraw* buffer. Use in conjunction with *writeraw*.
-<br/>**resetRBE (boolean)** : resets the internal RBE filters (*use msg.resetRBE = true*).
-<br/>**setConfig (json)** : programmatically change the KNX-Ultimate Device node Group Address and Datapoint. See details.
+<br/> **destination (string) ** : the destination group address, for example 1/1/0. Only 3-level is allowed. <br/>**payload (any) ** : the payload to be sent. Can be for example true or false, or an object. <br/>**event (string) ** : can be _GroupValue\_Write_ to write the telegram to the KNX BUS, _GroupValue\_Response_ to send a response telegram to the KNX BUS, _Update\_NoWrite_. _Update\_NoWrite_ sends nothings to the KNX BUS, just updates the internal value of the KNX-Ultimate node. This is useful if you wanna only store the value into the node and read it later with a read request. <br/>**readstatus (boolean) ** : issue a read request to the KNX bus. Pass _true_ everytime (msg.readstatus = true). <br/>**dpt (string) ** : For example "1.001". Sets the Datapoint. <br/>**writeraw (buffer) ** : is used to send a value to the KNX bus, as buffer. Use in conjunction with _bitlenght_. <br/>**bitlenght (int) ** : specifies the lenght of the _writeraw_ buffer. Use in conjunction with _writeraw_. <br/>**resetRBE (boolean) ** : resets the internal RBE filters (_use msg.resetRBE = true_). <br/>**setConfig (json)** : programmatically change the KNX-Ultimate Device node Group Address and Datapoint. See details.
 
 ### Details
 
 `msg.setConfig`: It's possible to programmatically change the KNX-Ultimate node configuration, by sending msg.setConfig object to the node.
 The new configuration will be retained until next msg.setConfig or until restart/redeploy.
-All properties (*setGroupAddress* and *setDPT*) **are mandatory**..  
-Use it like that, in a functon node:    
+All properties (_setGroupAddress_ and _setDPT_) **are mandatory** ..\
+Use it like that, in a functon node:
 
 **Set both GA and DPT**
 
 ```javascript
 // Change the node properties as follows:
 // setGroupAddress: set the new group address.
-// setDPT: set the new Datapoint, as you can see in the dropdown list (the numeric part, for example "1.001", "237.600", etc...). If set to **auto**, the datapoint will be read from the ETS file (if present).
+// setDPT: set the new Datapoint, as you can see in the dropdown list (the numeric part, for example "1.001", "237.600", etc...). If set to **auto** , the datapoint will be read from the ETS file (if present).
 var config= {
     setGroupAddress: "0/1/2",
     setDPT: "1.001"
@@ -171,7 +168,7 @@ msg.setConfig = config;
 return msg;
 ```
 
-**Set GA and read the datapoint from the ETS file** 
+**Set GA and read the datapoint from the ETS file**
 
 ```javascript
 // Change the node properties as follows:
@@ -188,15 +185,15 @@ return msg;
 ### Outputs
 
 1. Standard output
-: payload (string|number|object)** : Pin 1 is the standard output of the command.
+   : payload (string|number|object)\*\* : Pin 1 is the standard output of the command.
 
 2. Errors
-: error (object)** : Pin 2 Contains the detailed error message. 
+   : error (object)\*\* : Pin 2 Contains the detailed error message.
 
 ### Details
 
 `msg.payload` is used as the payload of the group address (the group address value).
-This is, instead, an example of the complete msg object.  
+This is, instead, an example of the complete msg object.
 
 ```json
 msg = {
@@ -205,8 +202,8 @@ msg = {
     previouspayload: true // Previous node payload value.
     payloadmeasureunit: "%" // Payload's measure unit.
     payloadsubtypevalue: "Start" // Subtype's decoded value, for exampe, On/Off, Ramp/NoRamp, Start/Stop, Alarm/NoAlarm
-    devicename: "Dinning table lamp" // If the node is in **universal mode**, it contains the full path (main, middle,name) of the group address name, otherwise, the node name.
-    gainfo: { // Contains the details about the group address name and number. This object is only present if the node is set in **universal mode** and with the **ETS file** been imported. If something wrong, it contains the string **unknown**.
+    devicename: "Dinning table lamp" // If the node is in **universal mode** , it contains the full path (main, middle,name) of the group address name, otherwise, the node name.
+    gainfo: { // Contains the details about the group address name and number. This object is only present if the node is set in **universal mode ** and with the**ETS file ** been imported. If something wrong, it contains the string**unknown** .
         maingroupname:"Light actuators"
         middlegroupname:"First flow lights"
         ganame:"Table Light"
@@ -225,11 +222,7 @@ msg = {
             0: 0x0 // (This is the RAW undecoded value)
     }
 }
-````
-
-
-
-
+```
 
 <br/>
 
@@ -247,29 +240,29 @@ msg = {
 
 ### Inputs
 
-: destination (string)** : the destination group address, for example 1/1/0. Only 3-level is allowed.  
-: payload (any)** : the payload to be sent. Can be for example true or false, or an object.
-: event (string)** : can be *GroupValue_Write* to write the telegram to the KNX BUS, *GroupValue_Response* to send a response telegram to the KNX BUS, *Update_NoWrite*. *Update_NoWrite* sends nothings to the KNX BUS, just updates the internal value of the KNX-Ultimate node. This is useful if you wanna only store the value into the node and read it later with a read request.
-: readstatus (boolean)** : issue a read request to the KNX bus. Pass *true* everytime (msg.readstatus = true).
-: dpt (string)** : For example "1.001". Sets the Datapoint.
-: writeraw (buffer): is used to send a value to the KNX bus, as buffer. Use in conjunction with *bitlenght*.
-: bitlenght (int): specifies the lenght of the *writeraw* buffer. Use in conjunction with *writeraw*.
-: resetRBE (boolean)** : resets the internal RBE filters (*use msg.resetRBE = true*).
-: setConfig (json)** : programmatically change the KNX-Ultimate Device node Group Address and Datapoint. See details.
+: destination (string)\*\* : the destination group address, for example 1/1/0. Only 3-level is allowed.\
+: payload (any)\*\* : the payload to be sent. Can be for example true or false, or an object.
+: event (string)\*\* : can be _GroupValue\_Write_ to write the telegram to the KNX BUS, _GroupValue\_Response_ to send a response telegram to the KNX BUS, _Update\_NoWrite_. _Update\_NoWrite_ sends nothings to the KNX BUS, just updates the internal value of the KNX-Ultimate node. This is useful if you wanna only store the value into the node and read it later with a read request.
+: readstatus (boolean)\*\* : issue a read request to the KNX bus. Pass _true_ everytime (msg.readstatus = true).
+: dpt (string)\*\* : For example "1.001". Sets the Datapoint.
+: writeraw (buffer): is used to send a value to the KNX bus, as buffer. Use in conjunction with _bitlenght_.
+: bitlenght (int): specifies the lenght of the _writeraw_ buffer. Use in conjunction with _writeraw_.
+: resetRBE (boolean)\*\* : resets the internal RBE filters (_use msg.resetRBE = true_).
+: setConfig (json)\*\* : programmatically change the KNX-Ultimate Device node Group Address and Datapoint. See details.
 
 ### Details
 
 `msg.setConfig`: It's possible to programmatically change the KNX-Ultimate node configuration, by sending msg.setConfig object to the node.
 The new configuration will be retained until next msg.setConfig or until restart/redeploy.
-All properties (*setGroupAddress* and *setDPT*) **are mandatory**..  
-Use it like that, in a functon node:    
+All properties (_setGroupAddress_ and _setDPT_) **are mandatory** ..\
+Use it like that, in a functon node:
 
 **Set both GA and DPT**
 
 ```javascript
 // Change the node properties as follows:
 // setGroupAddress: set the new group address.
-// setDPT: set the new Datapoint, as you can see in the dropdown list (the numeric part, for example "1.001", "237.600", etc...). If set to **auto**, the datapoint will be read from the ETS file (if present).
+// setDPT: set the new Datapoint, as you can see in the dropdown list (the numeric part, for example "1.001", "237.600", etc...). If set to **auto** , the datapoint will be read from the ETS file (if present).
 var config= {
     setGroupAddress: "0/1/2",
     setDPT: "1.001"
@@ -278,7 +271,7 @@ msg.setConfig = config;
 return msg;
 ```
 
-**Set GA and read the datapoint from the ETS file** 
+**Set GA and read the datapoint from the ETS file**
 
 ```javascript
 // Change the node properties as follows:
@@ -295,15 +288,15 @@ return msg;
 ### Outputs
 
 1. Standard output
-: payload (string|number|object)** : Pin 1 is the standard output of the command.
+   : payload (string|number|object)\*\* : Pin 1 is the standard output of the command.
 
 2. Errors
-: error (object)** : Pin 2 Contains the detailed error message. 
+   : error (object)\*\* : Pin 2 Contains the detailed error message.
 
 ### Details
 
 `msg.payload` is used as the payload of the group address (the group address value).
-This is, instead, an example of the complete msg object.  
+This is, instead, an example of the complete msg object.
 
 ```json
 msg = {
@@ -312,8 +305,8 @@ msg = {
     previouspayload: true // Previous node payload value.
     payloadmeasureunit: "%" // Payload's measure unit.
     payloadsubtypevalue: "Start" // Subtype's decoded value, for exampe, On/Off, Ramp/NoRamp, Start/Stop, Alarm/NoAlarm
-    devicename: "Dinning table lamp" // If the node is in **universal mode**, it contains the full path (main, middle,name) of the group address name, otherwise, the node name.
-    gainfo: { // Contains the details about the group address name and number. This object is only present if the node is set in **universal mode** and with the **ETS file** been imported. If something wrong, it contains the string **unknown**.
+    devicename: "Dinning table lamp" // If the node is in **universal mode** , it contains the full path (main, middle,name) of the group address name, otherwise, the node name.
+    gainfo: { // Contains the details about the group address name and number. This object is only present if the node is set in **universal mode ** and with the**ETS file ** been imported. If something wrong, it contains the string**unknown** .
         maingroupname:"Light actuators"
         middlegroupname:"First flow lights"
         ganame:"Table Light"
@@ -331,16 +324,16 @@ msg = {
             0: 0x0 // (This is the RAW undecoded value)
     }
 }
-````
+```
 
 <br/>
 <br/>
 
 ## MESSAGE OUTPUT FROM THE NODE SET AS "Universal mode (listen to all Group Addresses)"
+
 Here you have 2 options: import ETS cvs file or not. <br/>
 Importing your ETS file is the <b>aboslute suggested method</b>. If you import your ETS file, the node will do the datapoint decoding automatically and gives you the device name as well.<br/>
 If you do not import the ETS, the node will output the RAW telegram and it tries to decode it as well.<br/>
-
 
 ```javascript
 
@@ -361,12 +354,12 @@ msg = {
     }}
  
 ```
+
 <br/>
 
-## OUTPUT MESSAGE IN VIRTUAL DEVICE 
+## OUTPUT MESSAGE IN VIRTUAL DEVICE
 
 Here you'll find a sample of [Virtual Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Virtual-Device)
-
 
 ```javascript
 
@@ -386,22 +379,23 @@ Here you'll find a sample of [Virtual Device](https://github.com/Supergiovane/no
 # INPUT FLOW MESSAGE
 
 ## CONTROLLING KNX DEVICES
+
 The node accepts msg from the flow to be sent out to KNX bus and send out msg to the flow as soon KNX message arrive from the bus.<br/>
 Supposing you provided a Group Address and a Datapoint to the node, either manually or with auto populating fields by selecting your device from the device's list after you've importet the ETS file.<br/>
 You can also override one or more parameters set in the KNX-Ultimate config window.<br/>
 All properties below are optional, except for the payload.<br/>
 
-**msg.destination**<br/>
+**msg.destination** <br/>
 For example, "0/0/1". Set the 3-level Group Address you wanna update.
 
-**msg.payload**<br/>
+**msg.payload** <br/>
 For example, true/false/21/"Hello". Set the payload you want to send to the KNX BUS.
 
-**msg.event**<br/>
-"GroupValue_Write": writes the telegram to the KNX BUS.<br/>
-"GroupValue_Response": sends a response telegram to the KNX BUS.<br/>
-"Update_NoWrite": sends nothings to the KNX BUS, just updates the internal value of the KNX-Ultimate node. This is useful if you wanna only store the value into the node and read it later with a read request.<br/>
-CAUTION: in case of *msg.event = "Update_NoWrite"* all nodes with the same group address will emit to the flow a msg like this:
+**msg.event** <br/>
+"GroupValue\_Write": writes the telegram to the KNX BUS.<br/>
+"GroupValue\_Response": sends a response telegram to the KNX BUS.<br/>
+"Update\_NoWrite": sends nothings to the KNX BUS, just updates the internal value of the KNX-Ultimate node. This is useful if you wanna only store the value into the node and read it later with a read request.<br/>
+CAUTION: in case of _msg.event = "Update\_NoWrite"_ all nodes with the same group address will emit to the flow a msg like this:
 
 ```javascript
 
@@ -415,19 +409,19 @@ CAUTION: in case of *msg.event = "Update_NoWrite"* all nodes with the same group
 }
 
 ```
+
 If you wish to issua a "read" command, please use "readstatus" instead (see below).<br/>
 
-**msg.readstatus = true**<br/>
+**msg.readstatus = true** <br/>
 Issue a "Read" command to the BUS.
 
-**msg.dpt**<br/>
+**msg.dpt** <br/>
 For example "1.001". Sets the <b>Datapoint</b>. (You can write it in these formats: 9 , "9" , "9.001" or "DPT9.001")
 
-**msg.writeraw**<br/>
-**msg.bitlenght**<br/>
+**msg.writeraw ** <br/>**msg.bitlenght** <br/>
 Writes RAW data to the KNX BUS. Please see below an example.<br/>
 
-**msg.resetRBE**<br/> pass msg.resetRBE = true to a device node, to reset both input and output RBE filter on that particular node.<br/>
+**msg.resetRBE** <br/> pass msg.resetRBE = true to a device node, to reset both input and output RBE filter on that particular node.<br/>
 
 <br/>
 
@@ -439,7 +433,6 @@ It's possible to programmatically change the KNX-Ultimate node configuration, by
 <br/>
 <br/>
 <br/>
-
 
 # QUICK HOW TO
 
@@ -489,13 +482,13 @@ return msg;
 
 **SEND RAW VALUE TO THE BUS** <br/>
 
-To send a RAW buffer value to the KNX bus, use the ***writeraw*** and ***bitlenght*** properties of the msg input.<br/>
-In this case, the *Datapoint* you set in the property window will be ignored.<br/>
+To send a RAW buffer value to the KNX bus, use the _ **writeraw ** _ and _**bitlenght** _ properties of the msg input.<br/>
+In this case, the _Datapoint_ you set in the property window will be ignored.<br/>
 Slap a function node in front of knx-ultimate and paste his code:
 
 ```javascript
 
-//  If you encode the values by yourself, you can write raw buffers with writeraw.
+// If you encode the values by yourself, you can write raw buffers with writeraw.
 // The bitlenght is necessary for datapoint types where the bitlenght does not equal the buffers bytelenght * 8. This is the case for dpt 1 (bitlength 1), 2 (bitlenght 2) and 3 (bitlenght 4).
 // Write raw buffer to a groupaddress with dpt 1 (e.g light on = value true = Buffer<01>) with a bitlength of 1
 msg.writeraw = Buffer.from('01', 'hex'); // Put '00' instead of '01' to switch off the light.
@@ -521,6 +514,7 @@ return msg;
 ```
 
 ## CONTROLLING KNX DEVICES WITH THE NODE SET TO "Universal mode (listen to all Group Addresses)"
+
 Here you have 2 options: import ETS cvs file or not. <br/>
 Importing your ETS file is the <b>aboslute suggested method</b>. If you import your ETS file, you only need to set the payload to be transmitted. The node will do the datapoint encoding automatically.<br/>
 If you do not import the ETS csv, you need to pass the datapoint type to the node as well.<br/>
@@ -563,12 +557,12 @@ return msg;
 
 ```
 
-
 ## SEE ALSO
-* [Gateway Configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration)
-* [CIRCULAR REFERENCE PROTECTION and FLOOD PROTECTION](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
-* *SAMPLES*
-  * [Samples](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
+
+- [Gateway Configuration](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration)
+- [CIRCULAR REFERENCE PROTECTION and FLOOD PROTECTION](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
+- _SAMPLES_
+  - [Samples](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
 
 <br/>
 <br/>

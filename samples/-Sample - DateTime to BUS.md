@@ -1,11 +1,8 @@
 # DATE / TIME TO THE KNX BUS
 
-
-
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/datetime.png" width="70%"><br/>
 
 **Set KNX bus Date with Datapoint 11.001**
-
 
 ```javascript
 
@@ -17,7 +14,6 @@ return msg;
 
 **Set KNX bus Time with Datapoint 10.001**
 
-
 ```javascript
 
 // This sets the time
@@ -28,7 +24,6 @@ return msg;
 
 **Set KNX bus Date/Time with Datapoint 19.001**
 
-
 ```javascript
 
 // Setting date/time using DPT 19.001
@@ -37,5 +32,3 @@ msg.payload = new Date();
 return msg;
 
 ```
-
-

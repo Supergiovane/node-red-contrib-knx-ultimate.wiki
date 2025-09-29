@@ -1,18 +1,17 @@
 # Scene actuator controller
 
 ## CONTROLLING A SCENE ACTUATOR
+
 The node is able to control a scene actuator already present and configured in your KNX installation, having group addres with Datapoint 18.001.<br/>
-This has not to be mistaken with the **SCENE CONTROLLER** node.<br/> If you're searching for **SCENE CONTROLLER** node, [click here.](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)<br/>
+This has not to be mistaken with the **SCENE CONTROLLER ** node.<br/> If you're searching for**SCENE CONTROLLER** node, [click here.](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node)<br/>
 
 <img src="https://raw.githubusercontent.com/Supergiovane/node-red-contrib-knx-ultimate/master/img/wiki/scenecontrollerdpt18.png" width="90%"><br/>
-
 
 **Copy this code and paste it into your flow**
 
 <details><summary>View code</summary>
 
 > Adjust the nodes according to your setup
-
 
 ```javascript
 
@@ -32,7 +31,7 @@ This has not to be mistaken with the **SCENE CONTROLLER** node.<br/> If you're s
         "notifyreadrequestalsorespondtobus": false,
         "notifyreadrequestalsorespondtobusdefaultvalueifnotinitialized": "0",
         "listenallga": false,
-        "name": "MDT Dinning Room  Scene Controller ",
+        "name": "MDT Dinning Room Scene Controller ",
         "outputtype": "write",
         "outputRBE": false,
         "inputRBE": false,
@@ -135,6 +134,7 @@ This has not to be mistaken with the **SCENE CONTROLLER** node.<br/> If you're s
 ]
 
 ```
+
 </details>
 
 <br/>
