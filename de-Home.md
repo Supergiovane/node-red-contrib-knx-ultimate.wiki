@@ -99,6 +99,12 @@ Diese Übersicht richtet sich nach `package.json` → `node-red.nodes`. Sobald e
 - **Konfiguration**: Mapping-Tabellen, Zielprotokolle, Acknowledge-Strategie.
 - **Einsatzfelder**: KNX ↔ Cloud/SCADA/PLC.
 
+## KNX Monitor Seitenleiste
+- **Zweck**: KNX-Gruppenadressen direkt in der Node-RED-Sidebar live beobachten.
+- **Highlights**: 1 s Auto-Refresh, Hervorhebung frischer Telegramme, Toggle-Schaltfläche für boolesche Werte, optionales Reordering.
+- **Konfiguration**: Gateway im Dropdown wählen, Auto/Neu ordnen je nach Diagnose zuschalten.
+- **Einsatzfelder**: Inbetriebnahme, schnelle Fehlersuche, Telegrammprüfung ohne Dashboard-Widgets.
+
 ## knxUltimateHATranslator
 - **Zweck**: KNX-Telegramme in Home-Assistant-Payloads umsetzen (und zurück).
 - **Highlights**: DPT→Entity-Mapping, Discovery-Hilfen, Normalisierung.

@@ -99,6 +99,12 @@ Cette page reflète `package.json` → `node-red.nodes`. Lorsqu'un node est ajou
 - **Configuration clé** : table de mapping, configuration des protocoles, stratégie d'ACK.
 - **Cas d'usage** : relier KNX à des services cloud, SCADA ou PLC.
 
+## Panneau KNX Monitor
+- **Objectif** : surveiller en temps réel les adresses de groupe KNX depuis la barre latérale de Node-RED.
+- **Points forts** : rafraîchissement automatique toutes les 1 s, surlignage des derniers télégrammes, bouton de bascule pour les booléens, réordonnancement optionnel.
+- **Configuration clé** : sélectionner le passerelle KNX dans la liste, activer/désactiver Auto et Réordonner selon le diagnostic.
+- **Cas d'usage** : mise en service, dépannage rapide, vérification des GA sans widgets dashboard.
+
 ## knxUltimateHATranslator
 - **Objectif** : traduire telegrammes KNX en payloads Home Assistant (et inversement).
 - **Points forts** : mapping DPT→entité, aides au discovery, normalisation.

@@ -103,6 +103,12 @@ Questa panoramica ricalca l'elenco dei nodi presenti in `package.json` → `node
 - **Configurazione chiave**: mappature GA↔topic, protocolli target, politiche di conferma.
 - **Casi d'uso**: integrazione KNX con cloud, SCADA, PLC.
 
+## Pannello KNX Monitor
+- **Obiettivo**: monitorare i telegrammi KNX in tempo reale direttamente dalla sidebar di Node-RED.
+- **Funzioni principali**: aggiornamento automatico ogni 1 s, evidenziazione dei valori ricevuti, pulsante di toggle per i booleani, riordino opzionale.
+- **Configurazione chiave**: scegli il gateway KNX dal menu, attiva/disattiva auto-refresh e riordino secondo necessità.
+- **Casi d'uso**: collaudi, diagnostica rapida, verifica dei GA mentre si lavora sui flow senza pannelli dashboard.
+
 ## knxUltimateHATranslator
 - **Obiettivo**: convertire telegrammi KNX in entità Home Assistant e viceversa.
 - **Funzioni principali**: mapping DPT→entity, discovery, normalizzazione booleani/numeri.

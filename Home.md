@@ -132,6 +132,12 @@ The sections below mirror the current content of `package.json` → `node-red.no
 - **Key setup**: mapping table, protocol configuration, acknowledge strategy.
 - **Use cases**: connect KNX to cloud, SCADA or PLC ecosystems.
 
+## KNX Monitor sidebar
+- **Purpose**: watch live KNX group-address traffic directly from the Node-RED sidebar.
+- **Highlights**: 1 s auto-refresh, visual highlight of fresh telegrams, inline boolean toggle button, optional reorder for fast troubleshooting.
+- **Key setup**: pick a KNX gateway from the dropdown, enable/disable auto-refresh or reorder as needed.
+- **Use cases**: commissioning sessions, rapid diagnostics, verifying telegrams while editing flows without deploying dashboard widgets.
+
 ## knxUltimateHATranslator
 - **Purpose**: translate KNX telegrams into Home Assistant payloads and back.
 - **Highlights**: DPT→entity mapping, discovery helpers, boolean/numeric normalisation.

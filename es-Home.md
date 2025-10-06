@@ -99,6 +99,12 @@ Esta guía refleja el contenido actual de `package.json` → `node-red.nodes`. C
 - **Configuración clave**: tabla de mapeo, protocolos destino, política de ACK.
 - **Casos de uso**: integrar KNX con cloud, SCADA o PLC.
 
+## Panel KNX Monitor
+- **Objetivo**: vigilar en tiempo real las direcciones de grupo KNX desde la barra lateral de Node-RED.
+- **Funciones clave**: auto-refresco cada 1 s, resaltado de telegramas recientes, botón de toggle para booleanos, ordenación opcional.
+- **Configuración clave**: selecciona el gateway KNX en el desplegable y decide si activar Auto o Reorder según la diagnosis.
+- **Casos de uso**: puesta en marcha, diagnóstico rápido, verificación de GA mientras se editan flujos sin usar dashboards.
+
 ## knxUltimateHATranslator
 - **Objetivo**: traducir telegramas KNX a cargas de Home Assistant y viceversa.
 - **Funciones clave**: mapeo DPT→entidad, discovery asistido, normalización booleanos/números.

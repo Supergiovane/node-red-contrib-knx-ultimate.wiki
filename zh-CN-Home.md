@@ -122,6 +122,12 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 - **关键配置**：为各功能对齐 GA、设置斜坡参数、决定 pin 可见性、启用状态读取。
 - **应用场景**：Hue 灯光全量整合、灯光演绎、与实体 KNX 按钮同步。
 
+## KNX Monitor 侧边栏
+- **用途**：在 Node-RED 侧边栏实时观察 KNX 群地址的收发情况。
+- **亮点**：1 秒自动刷新、高亮最新电报、布尔值可直接点击图标切换、支持可选的重新排序。
+- **关键配置**：在下拉列表选择 KNX 网关，可根据调试需要启用或关闭 Auto 与 Reorder。
+- **应用场景**：项目调试、快速故障排查、无须 Dashboard 小组件即可确认总线消息。
+
 ## knxUltimateHueLightSensor
 - **作用**：将 Hue 光照度数据引入 KNX。
 - **亮点**：自动转换为 DPT 9.004、启动读取、可配置 Node Pins。
@@ -178,4 +184,3 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 
 ## knxUltimateViewer（Hue + KNX）
 - **说明**：强调用于客户演示的 KNX/Hue 混合仪表板。
-
