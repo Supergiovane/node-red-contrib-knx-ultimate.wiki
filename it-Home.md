@@ -85,7 +85,7 @@ Contribuisci alla Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-
 **Come si configura**: compila la tabella di mapping, definisci i parametri di connessione esterni e imposta regole di ack/ritrasmissione.
 
 ## Pannello KNX Monitor
-**A cosa serve**: visualizzare dal sidebar di Node-RED il traffico KNX in tempo reale.
+**A cosa serve**: visualizzare dalla barra laterale destra di Node-RED (la zona dei TAB) il traffico KNX in tempo reale.
 **Funzioni principali**: refresh automatico a 1s, evidenziazione novità, toggle booleani rapidi, riordino elenco.
 **Come si configura**: scegli il gateway dall'elenco, abilita/disabilita auto-refresh o riordino e filtra le GA d'interesse.
 

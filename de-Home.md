@@ -82,7 +82,7 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 **Konfiguration**: Mapping-Tabelle pflegen, externe Endpunkte konfigurieren und Ack-Strategie definieren.
 
 ## KNX Monitor Seitenleiste
-**Einsatzgebiet**: zeigt KNX-Verkehr live in der Node-RED-Seitenleiste.
+**Einsatzgebiet**: zeigt KNX-Verkehr live in der rechten Node-RED-Seitenleiste bei den Tabs.
 **Kernfunktionen**: 1-s-Aktualisierung, Hervorhebung neuer Telegramme, Schnell-Toggles, optionales Sortieren.
 **Konfiguration**: Gateway auswählen, Auto-Refresh oder Sortierung schalten und GA-Filter setzen.
 

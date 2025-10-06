@@ -82,7 +82,7 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 **Comment le configurer** : renseigner la table de correspondance, configurer les endpoints externes et définir la stratégie d'ack/retry.
 
 ## Panneau KNX Monitor
-**À quoi ça sert** : afficher dans la barre latérale Node-RED le trafic KNX en direct.
+**À quoi ça sert** : afficher dans la barre latérale droite de Node-RED, là où se trouvent les onglets, le trafic KNX en direct.
 **Fonctions clés** : rafraîchissement 1 s, surlignage des nouveaux télégrammes, toggles rapides, tri optionnel.
 **Comment le configurer** : choisir le passerelle, activer/désactiver auto-refresh ou tri et filtrer les GA utiles.
 

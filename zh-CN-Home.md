@@ -105,7 +105,7 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 **配置步骤**：分配开关/状态/调光/颜色 GA，配置渐变和场景模式，并在 Bridge 上启用 EventStream。
 
 ## KNX Monitor 侧边栏
-**作用**：在 Node-RED 侧边栏实时查看 KNX 数据包。
+**作用**：在 Node-RED 右侧的侧边栏（标签区域）实时查看 KNX 数据包。
 **核心功能**：1 秒刷新、新电报高亮、布尔快速开关、可选排序。
 **配置步骤**：选择 KNX 网关，按需启用自动刷新或排序，并设置感兴趣的 GA 过滤。
 

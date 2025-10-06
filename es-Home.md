@@ -82,7 +82,7 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 **Cómo se configura**: rellena la tabla de mapeo, configura los endpoints externos y define la estrategia de ack/reintentos.
 
 ## Panel KNX Monitor
-**Para qué sirve**: mostrar en la barra lateral de Node-RED el tráfico KNX en tiempo real.
+**Para qué sirve**: mostrar en la barra lateral derecha de Node-RED, donde están las pestañas, el tráfico KNX en tiempo real.
 **Funciones clave**: refresco cada segundo, resaltado de telegramas nuevos, toggles booleanos rápidos, reordenación opcional.
 **Cómo se configura**: selecciona el gateway, activa/desactiva auto-refresh o reordenación y filtra las GA de interés.
 

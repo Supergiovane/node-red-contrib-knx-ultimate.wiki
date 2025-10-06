@@ -117,7 +117,7 @@ Thanks to that, the knx device node where you selected **Listen to all Group Add
 **Setup**: fill the mapping table, configure external endpoints and define ack/retry strategies.
 
 ## KNX Monitor sidebar
-**Purpose**: watch KNX traffic directly from the Node-RED sidebar.
+**Purpose**: watch KNX traffic directly from the right-hand Node-RED sidebar tabs panel.
 **Key features**: 1 s refresh, highlight of fresh telegrams, inline boolean toggles, optional reordering.
 **Setup**: pick the gateway, toggle auto-refresh or sorting and apply filters for the GA you care about.
 
