@@ -46,184 +46,152 @@ Thanks to that, the knx device node where you selected **Listen to all Group Add
 
 # KNX Ultimate Node Overview
 
-The sections below mirror the current content of `package.json` → `node-red.nodes`. Whenever a node is added or removed you should update this overview, the localized wiki home pages, and run the consistency script listed at the end.
-
 ## knxUltimate-config
-- **Purpose**: set KNX/IP gateway parameters (host, port, tunnelling, security) and import the ETS CSV.
-- **Highlights**: protocol selection (UDP/TCP/Secure), ETS autocomplete, bus monitor, connectivity diagnostics.
-- **Key setup**: verify gateway reachability, choose the NIC, enable KNX Secure or telegram delay, import the group-address file.
-- **Use cases**: mandatory foundation for every KNX Ultimate flow.
+**Purpose**: centralise KNX/IP gateway parameters and share them with the suite.
+**Key features**: tunnelling and KNX Secure, ETS CSV import with autocomplete, connectivity diagnostics and bus monitor.
+**Setup**: enter host/port, pick the network interface, upload the ETS file and enable Secure or monitor options as required.
 
 ## hueConfig
-- **Purpose**: connect Node-RED to the Philips Hue bridge through REST tokens and EventStream.
-- **Highlights**: guided pairing, token storage, TLS handling, polling fallback, clock sync.
-- **Key setup**: prepare an updated bridge, issue a token, decide the event delivery mode.
-- **Use cases**: enables the entire Hue node family.
+**Purpose**: store Philips Hue bridge credentials and make them available to all Hue nodes.
+**Key features**: guided pairing, persistent tokens, EventStream support, REST fallback, TLS and clock validation.
+**Setup**: press the bridge link button, run the pairing wizard, choose EventStream or polling and save the configuration name.
 
 ## knxUltimate
-- **Purpose**: universal KNX node for reading/writing telegrams with automatic DPT conversion.
-- **Highlights**: GA autocomplete, DPT recognition, priority handling, ETS filters, runtime stats.
-- **Key setup**: pick the gateway, set accurate DPTs, enable Node Pins when needed, tune ACK behaviour.
-- **Use cases**: lighting, blinds, HVAC, plant status supervision.
+**Purpose**: read and write KNX telegrams with on-the-fly DPT conversion.
+**Key features**: GA autocomplete, ETS filters, priority handling, runtime stats, optional Node Pins.
+**Setup**: select the gateway, assign the right DPT, tune ACK/retry behaviour and enable pins or filters for your flow.
 
 ## knxUltimateSceneController
-- **Purpose**: run multi-step KNX scenes with optional conditions and manual override.
-- **Highlights**: programmable steps, conditional triggers, scene memory, dashboard override.
-- **Key setup**: define target scenes, timings, Node Pins for triggers/feedback.
-- **Use cases**: advanced lighting shows, blind + light combos, HVAC interlocks.
+**Purpose**: execute multi-step KNX scenes with conditional logic and manual override.
+**Key features**: programmable steps, conditional triggers, scene memory, manual controls.
+**Setup**: list the target scenes, configure delays/conditions and wire triggers through Node Pins.
 
 ## knxUltimateWatchDog
-- **Purpose**: supervise GA/device heartbeats and raise alerts on timeout.
-- **Highlights**: periodic pings, latency tracking, automatic recovery actions.
-- **Key setup**: monitored GA list, timeout windows, escalation targets.
-- **Use cases**: KNX gateway monitoring, critical sensors, remote infrastructures.
+**Purpose**: supervise gateways, devices or GA and alert on timeouts.
+**Key features**: cyclic pings, latency tracking, automatic recovery actions, health metrics.
+**Setup**: declare the GA to watch, set intervals/timeouts and connect outputs to loggers or alerting nodes.
 
 ## knxUltimateLogger
-- **Purpose**: log KNX telegrams/values to files, dashboards or external services.
-- **Highlights**: circular buffer, GA/DPT filters, CSV/JSON exports, context integration.
-- **Key setup**: output folder, retention policy, threshold notifications, export format.
-- **Use cases**: commissioning audits, troubleshooting, customer reporting.
+**Purpose**: capture KNX telegrams and values for audit, troubleshooting or export.
+**Key features**: circular buffer, GA/DPT filters, CSV/JSON export, context integration.
+**Setup**: choose the output folder, configure retention and thresholds and enable the desired notifications or exports.
 
 ## knxUltimateGlobalContext
-- **Purpose**: synchronise KNX values with the Node-RED global context.
-- **Highlights**: automatic GA→context binding, optional bidirectional sync, DPT filters.
-- **Key setup**: naming conventions, sync direction, Node Pins for incoming updates.
-- **Use cases**: custom dashboards, API exposure, cross-flow logic.
+**Purpose**: synchronise KNX data with the Node-RED global context.
+**Key features**: GA→context bindings, optional bidirectional sync, DPT filtering.
+**Setup**: define the context key, choose the sync direction and configure Node Pins for external updates.
 
 ## knxUltimateAlerter
-- **Purpose**: fire alerts when KNX values cross thresholds or match rules.
-- **Highlights**: multiple comparators, hysteresis, outputs to email/MQTT/log.
-- **Key setup**: threshold values, time windows, auto reset, wiring of Node Pins.
-- **Use cases**: critical temperature alerts, lights left on, intrusion notifications.
+**Purpose**: raise alerts when KNX values meet thresholds or custom rules.
+**Key features**: multiple comparators, hysteresis, auto reset, email/MQTT/log outputs.
+**Setup**: describe the conditions, craft the messages and wire the outputs to your notification channels.
 
 ## knxUltimateLoadControl
-- **Purpose**: manage electrical load shedding based on measured power GA values.
-- **Highlights**: dynamic thresholds, non-essential load priority, automatic restore delays.
-- **Key setup**: measurement GA, load groups, shed/restore timers, auto-restore logic.
-- **Use cases**: avoid breaker trips, optimise consumption, demand-response strategies.
+**Purpose**: balance electrical loads and shed non-essential circuits on demand.
+**Key features**: load groups, dynamic priorities, shed/restore cycles, event buffering.
+**Setup**: map measurement GA, assign priorities to loads and configure shed/restore timing windows.
 
 ## knxUltimateViewer
-- **Purpose**: provide HTML and JSON dashboards for KNX telegram monitoring.
-- **Highlights**: live tables, JSON payloads, queue analyser, export routines.
-- **Key setup**: GA selection, table styling, refresh cadence.
-- **Use cases**: control rooms, commissioning, demos.
+**Purpose**: expose HTML/JSON dashboards for live KNX monitoring.
+**Key features**: live tables, card layouts, JSON feeds, queue analysis.
+**Setup**: select the GA to display, adjust labels and refresh cadence and publish the chosen dashboard.
 
 ## knxUltimateAutoResponder
-- **Purpose**: answer KNX read requests automatically using the last known value.
-- **Highlights**: value cache, multi-GA mapping, external flow inputs.
-- **Key setup**: listening GA, cache lifetime, external update wiring.
-- **Use cases**: touch panels, supervisory systems, KNX logic requiring instant feedback.
+**Purpose**: answer KNX read requests automatically with the last cached value.
+**Key features**: value cache, multi-GA mapping, external updates via Node Pins, activity log.
+**Setup**: configure listen/response GA, set cache retention and hook up external update inputs.
 
 ## knxUltimateStaircase
-- **Purpose**: drive staircase lighting with timers, pre-warnings and overrides.
-- **Highlights**: multiple timers, prewarning pulses, manual override, start-up read.
-- **Key setup**: command/state GA, timer duration, override pins, reset behaviour.
-- **Use cases**: shared staircase lighting, corridor warning signals.
+**Purpose**: drive staircase lighting timers with warnings, overrides and resets.
+**Key features**: multi timers, prewarning pulses, manual override, start-up readback.
+**Setup**: assign command/status GA, choose timer durations and configure override/reset pins as needed.
 
 ## knxUltimateGarage
-- **Purpose**: control sectional/tilt doors with impulse commands, hold-open and safety inputs.
-- **Highlights**: impulse output, door state tracking, block/lock, photocell, auto close.
-- **Key setup**: command/state/alarm GA, auto-close timers, movement logic.
-- **Use cases**: residential or shared garages, alarm integration.
+**Purpose**: control sectional or tilt doors with impulse commands and safety logic.
+**Key features**: impulse drive, state monitoring, safety lock, photocell handling, auto close.
+**Setup**: map command/state/alarm GA, define travel times and tune locking or reopen behaviour.
 
 ## knxUltimateIoTBridge
-- **Purpose**: bridge KNX with MQTT/REST/Modbus using bidirectional mappings.
-- **Highlights**: payload templating, value scaling, acknowledgements, offline buffer.
-- **Key setup**: mapping table, protocol configuration, acknowledge strategy.
-- **Use cases**: connect KNX to cloud, SCADA or PLC ecosystems.
+**Purpose**: bridge KNX with MQTT/REST/Modbus in both directions.
+**Key features**: table-based mapping, value scaling, custom acknowledgements, offline buffer.
+**Setup**: fill the mapping table, configure external endpoints and define ack/retry strategies.
 
 ## KNX Monitor sidebar
-- **Purpose**: watch live KNX group-address traffic directly from the Node-RED sidebar.
-- **Highlights**: 1 s auto-refresh, visual highlight of fresh telegrams, inline boolean toggle button, optional reorder for fast troubleshooting.
-- **Key setup**: pick a KNX gateway from the dropdown, enable/disable auto-refresh or reorder as needed.
-- **Use cases**: commissioning sessions, rapid diagnostics, verifying telegrams while editing flows without deploying dashboard widgets.
+**Purpose**: watch KNX traffic directly from the Node-RED sidebar.
+**Key features**: 1 s refresh, highlight of fresh telegrams, inline boolean toggles, optional reordering.
+**Setup**: pick the gateway, toggle auto-refresh or sorting and apply filters for the GA you care about.
 
 ## knxUltimateHATranslator
-- **Purpose**: translate KNX telegrams into Home Assistant payloads and back.
-- **Highlights**: DPT→entity mapping, discovery helpers, boolean/numeric normalisation.
-- **Key setup**: target entities, discovery templates, state reconciliation.
-- **Use cases**: extend Home Assistant dashboards with KNX data without duplicating logic.
+**Purpose**: translate KNX telegrams into Home Assistant payloads and vice versa.
+**Key features**: DPT→entity mapping, discovery helpers, boolean/numeric normalisation, optional acknowledgements.
+**Setup**: define target entities, configure conversions/templates and enable Node Pins for feedback paths.
 
 ## knxUltimateHueLight
-- **Purpose**: control Hue lights from KNX (on/off, dimming, colour, Kelvin, dynamic scenes).
-- **Highlights**: multi-GA mapping, day/night profiles, state feedback, optional Node Pins.
-- **Key setup**: GA assignment, ramp profiles, EventStream sync.
-- **Use cases**: scenic lighting, Hue ↔ KNX synchronisation.
+**Purpose**: control Hue lights from KNX with on/off, dimming, colour and dynamic scenes.
+**Key features**: multi-GA mapping, day/night profiles, state feedback, Node Pins.
+**Setup**: assign switch/state/dimmer/colour GA, configure ramps and scene modes and enable EventStream on the bridge.
 
 ## knxUltimateHueButton
-- **Purpose**: receive Hue button events and map them to KNX GA.
-- **Highlights**: short/long press detection, multi resource support, DPT 1.xxx/18.xxx.
-- **Key setup**: resource ID, GA per event, debounce strategy.
-- **Use cases**: reuse Hue buttons as additional KNX inputs for scenes or macros.
+**Purpose**: map Hue button events to KNX telegrams.
+**Key features**: short/long press detection, multi-resource support, DPT 1.xxx/18.xxx mapping, debounce controls.
+**Setup**: select the Hue resource, attach GA per event and tune debounce and feedback outputs.
 
 ## knxUltimateHueMotion
-- **Purpose**: integrate classic Hue motion sensors with KNX.
-- **Highlights**: boolean output, DPT filters, togglable Node Pins.
-- **Key setup**: motion GA, DPT choice, downstream debounce, behaviour tab options.
-- **Use cases**: turn lights on, presence scenarios, security logging.
+**Purpose**: integrate Hue motion sensors into KNX automation.
+**Key features**: boolean output, DPT filters, timing controls, configurable Node Pins.
+**Setup**: choose motion/status GA, set optional timeout and manage pin visibility in the Behaviour tab.
 
 ## knxUltimateHueTapDial
-- **Purpose**: use the Hue Tap Dial as a rotary KNX controller.
-- **Highlights**: positive/negative step handling, mapping to DPT 3.007/5.001/custom, configurable pins.
-- **Key setup**: target GA, sensitivity, pin visibility.
-- **Use cases**: dimming, volume or fan-speed regulation, progressive scene selection.
+**Purpose**: reuse the Hue Tap Dial as a KNX rotary controller or scene selector.
+**Key features**: incremental/decremental steps, DPT 3.007/5.001/custom mapping, optional feedback.
+**Setup**: bind the Hue device, specify target GA and sensitivity and enable the pins you need.
 
 ## knxUltimateHueLightSensor
-- **Purpose**: deliver Hue lux readings into KNX.
-- **Highlights**: automatic conversion to DPT 9.004, start-up read, smoothing options.
-- **Key setup**: lux GA, smoothing filters, range checks.
-- **Use cases**: lux-based automation, blind control, energy optimisation.
+**Purpose**: deliver Hue lux readings onto the KNX bus.
+**Key features**: auto conversion to DPT 9.004, optional smoothing, start-up readback.
+**Setup**: set the lux GA, apply filters or offsets and expose Node Pins when useful.
 
 ## knxUltimateHueTemperatureSensor
-- **Purpose**: publish Hue temperature data as DPT 9.001.
-- **Highlights**: start-up sync, offset management, optional Node Pins.
-- **Key setup**: temperature GA, optional filtering/hysteresis, pin visibility.
-- **Use cases**: HVAC integration, comfort dashboards, energy logs.
+**Purpose**: publish Hue temperature data to KNX.
+**Key features**: DPT 9.001 conversion, offset correction, start-up sync, Node Pins.
+**Setup**: assign the temperature GA, apply corrections and enable outputs for downstream flows.
 
 ## knxUltimateHueScene
-- **Purpose**: trigger Hue scenes from KNX events (single or multi-scene modes).
-- **Highlights**: DPT 1.xxx/18.xxx mapping, rule-based multi scene tab, optional feedback pins.
-- **Key setup**: trigger GA, scene configuration, status GA handling.
-- **Use cases**: day/night automation, custom touch interfaces.
+**Purpose**: trigger Hue scenes from single or multi-scene KNX events.
+**Key features**: DPT 1.xxx/18.xxx support, multi-scene rule tab, optional status feedback.
+**Setup**: select the Hue scenes, map trigger/status GA and add advanced mappings if required.
 
 ## knxUltimateHueBattery
-- **Purpose**: expose Hue wireless device battery levels.
-- **Highlights**: device_power→DPT 5.001 conversion, start-up read, threshold alerts.
-- **Key setup**: percentage GA, maintenance thresholds, Node Pins.
-- **Use cases**: proactive battery maintenance, low-battery alerts on KNX panels.
+**Purpose**: monitor Hue device battery levels inside KNX.
+**Key features**: device_power→DPT 5.001 conversion, start-up read, threshold alerts, Node Pins.
+**Setup**: define the percentage GA, configure alert thresholds and connect notifications or logs.
 
 ## knxUltimateHueZigbeeConnectivity
-- **Purpose**: monitor Hue device Zigbee connectivity via KNX.
-- **Highlights**: boolean mapping, start-up read, fallback automation.
-- **Key setup**: boolean GA/DPT, fallback strategy, alert routing.
-- **Use cases**: diagnose offline devices, trigger KNX fallbacks, maintenance alerts.
+**Purpose**: surface Hue Zigbee connectivity health on KNX.
+**Key features**: boolean mapping, start-up read, fallback strategies.
+**Setup**: set the boolean GA/DPT, plan actions for link loss and wire alert outputs.
 
 ## knxUltimateHueCameraMotion
-- **Purpose**: forward Hue Secure camera motion events to KNX.
-- **Highlights**: realtime EventStream, boolean mapping, initial state read.
-- **Key setup**: motion GA, DPT 1.001/1.004, anti-false settings.
-- **Use cases**: light-on-motion, hybrid alarm logic, security logging.
+**Purpose**: expose Hue Secure camera motion events to KNX.
+**Key features**: realtime EventStream, boolean mapping, false-positive mitigation, initial buffer.
+**Setup**: choose the camera, configure GA/DPT, adjust filters and feed the outputs into security logic.
 
 ## knxUltimateContactSensor
-- **Purpose**: synchronise Hue magnetic contact sensors (open/close) with KNX.
-- **Highlights**: `contact` resource filter, DPT 1.019 mapping, ETS-friendly labels.
-- **Key setup**: status GA, logical inversion, alerting.
-- **Use cases**: window/door monitoring, safety and HVAC interlocks.
+**Purpose**: synchronise Hue contact sensors (open/close) with KNX addresses.
+**Key features**: `contact` resource filter, DPT 1.019 mapping, optional logic inversion, ETS-friendly labels.
+**Setup**: pick the sensor, map status/alarm GA and configure alerts or delays.
 
 ## knxUltimateHueHumiditySensor
-- **Purpose**: send Hue humidity percentages to KNX.
-- **Highlights**: scaling to DPT 9.007, start-up sync, optional smoothing.
-- **Key setup**: humidity GA, filters, thresholds.
-- **Use cases**: humidity-driven ventilation, condensation alerts, climate dashboards.
+**Purpose**: send Hue relative humidity measurements to KNX.
+**Key features**: scaling to DPT 9.007, optional smoothing, start-up read, Node Pins.
+**Setup**: assign the humidity GA, set filters or thresholds and route outputs where needed.
 
 ## knxUltimateHuePlug
-- **Purpose**: control Hue smart plugs and read status/power.
-- **Highlights**: on/off commands, state feedback, power-availability channel, optional pins.
-- **Key setup**: command/state/power GA, DPT selection, read-on-start.
-- **Use cases**: auxiliary load control, standby management, plug diagnostics.
+**Purpose**: control Hue smart plugs and collect status/power feedback in KNX.
+**Key features**: on/off commands, status and power channels, power availability flag, Node Pins.
+**Setup**: map command/status/power GA, choose the appropriate DPT and enable start-up reads.
 
 ## knxUltimateHuedevice_software_update
-- **Purpose**: notify KNX clients about Hue firmware update availability.
-- **Highlights**: interprets `up_to_date` / `available` / `required`, start-up read, Node Pins.
-- **Key setup**: alert GA, threshold policy, dashboard synchronisation.
-- **Use cases**: scheduled maintenance, centralised firmware workflows, compliance tracking.
+**Purpose**: notify KNX flows about Hue firmware update availability.
+**Key features**: interpretation of `up_to_date/available/required`, event logging, schedulable alerts.
+**Setup**: configure the alert GA, define notification policy and connect dashboards or ticketing systems.

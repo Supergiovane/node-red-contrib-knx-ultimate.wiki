@@ -11,188 +11,152 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 
 # Présentation professionnelle des nodes KNX Ultimate
 
-Cette page reflète `package.json` → `node-red.nodes`. Lorsqu'un node est ajouté ou supprimé, mettez à jour ce contenu, les variantes linguistiques et exécutez le script de contrôle mentionné en bas de page.
-
----
-
 ## knxUltimate-config
-- **Objectif** : définir les paramètres du gateway KNX/IP (hôte, port, tunneling, sécurité) et importer le CSV ETS.
-- **Points forts** : choix du protocole (UDP/TCP/Secure), autocomplétion ETS, bus monitor, diagnostics.
-- **Configuration clé** : vérifier l'accès au gateway, sélectionner l'interface, activer KNX Secure ou un délai entre telegrammes, importer le fichier des adresses.
-- **Cas d'usage** : socle indispensable de tout flux KNX Ultimate.
+**À quoi ça sert** : définir les paramètres du passerelle KNX/IP et les rendre disponibles aux autres nodes.
+**Fonctions clés** : tunnelling et KNX Secure, import ETS CSV avec autocomplétion, diagnostic de connexion et moniteur de bus.
+**Comment le configurer** : saisir hôte et port, choisir l'interface réseau, importer le fichier ETS et activer au besoin les options Secure ou monitoring.
 
 ## hueConfig
-- **Objectif** : connecter Node-RED à la bridge Philips Hue via REST et EventStream.
-- **Points forts** : assistant de pairage, stockage du token, gestion TLS, fallback polling, synchronisation horaire.
-- **Configuration clé** : préparer une bridge à jour, générer le token, choisir le mode d'événement.
-- **Cas d'usage** : rend disponibles tous les nodes Hue de la suite.
+**À quoi ça sert** : gérer l'authentification avec le bridge Philips Hue et partager le token avec l'ensemble des nodes Hue.
+**Fonctions clés** : appairage guidé, tokens persistants, EventStream, fallback REST, gestion TLS/horloge.
+**Comment le configurer** : appuyer sur le bouton link du bridge, lancer l'assistant d'appairage, sélectionner EventStream ou polling et nommer la configuration.
 
 ## knxUltimate
-- **Objectif** : node KNX universel pour la lecture/écriture avec conversion DPT automatique.
-- **Points forts** : autocompletion GA, reconnaissance DPT, priorités, filtres ETS, statistiques runtime.
-- **Configuration clé** : sélectionner le gateway, définir les DPT exacts, activer les Node Pins si besoin, régler l'ACK.
-- **Cas d'usage** : éclairage, protections solaires, HVAC, supervision d'installation.
+**À quoi ça sert** : lire et écrire des télégrammes KNX avec conversion DPT automatique.
+**Fonctions clés** : autocomplétion GA, filtres ETS, gestion des priorités, statistiques runtime, Node Pins optionnels.
+**Comment le configurer** : choisir le passerelle, définir le DPT adéquat, régler ACK/retry et activer pins ou filtres selon la logique de flux.
 
 ## knxUltimateSceneController
-- **Objectif** : piloter des scènes KNX multi-étapes avec conditions et override manuel.
-- **Points forts** : séquences programmables, triggers conditionnels, interface tableau de bord.
-- **Configuration clé** : scènes cibles, temporisations, Node Pins pour triggers/feedback.
-- **Cas d'usage** : régies lumières, combinaisons lumière/volets, interlocks HVAC.
+**À quoi ça sert** : orchestrer des scènes KNX multi-étapes avec conditions et override manuel.
+**Fonctions clés** : séquences programmables, déclencheurs conditionnels, mémoire de scène, commandes manuelles.
+**Comment le configurer** : déclarer les scènes cibles, régler délais et conditions et câbler les triggers via Node Pins.
 
 ## knxUltimateWatchDog
-- **Objectif** : surveiller GA ou équipements via pings et signaler les timeouts.
-- **Points forts** : heartbeat, mesure de latence, actions de récupération.
-- **Configuration clé** : liste des GA surveillées, délais, canaux d'alerte.
-- **Cas d'usage** : surveillance gateways, capteurs critiques, sites distants.
+**À quoi ça sert** : surveiller passerelles, dispositifs et GA et alerter en cas de timeout.
+**Fonctions clés** : pings cycliques, suivi de latence, actions de reprise automatiques, métriques d'état.
+**Comment le configurer** : indiquer les GA à surveiller, fixer intervalles/timeout et relier les sorties vers logger ou notifications.
 
 ## knxUltimateLogger
-- **Objectif** : consigner telegrammes/valeurs KNX vers fichiers, dashboards ou services externes.
-- **Points forts** : buffer circulaire, filtres GA/DPT, export CSV/JSON, intégration au context.
-- **Configuration clé** : dossier de sortie, rétention, alertes par seuil, format export.
-- **Cas d'usage** : audit, diagnostic, reporting client.
+**À quoi ça sert** : journaliser télégrammes et valeurs KNX pour audit, diagnostic ou export.
+**Fonctions clés** : buffer circulaire, filtres GA/DPT, export CSV/JSON, intégration context.
+**Comment le configurer** : choisir le dossier cible, définir rétention et seuils, activer notifications ou exports désirés.
 
 ## knxUltimateGlobalContext
-- **Objectif** : synchroniser les valeurs KNX avec le context global de Node-RED.
-- **Points forts** : binding automatique GA→context, sync bidirectionnelle optionnelle, filtres DPT.
-- **Configuration clé** : conventions de nommage, direction de sync, Node Pins pour mises à jour externes.
-- **Cas d'usage** : dashboards sur mesure, APIs, logiques transverses.
+**À quoi ça sert** : synchroniser les valeurs KNX avec le context global de Node-RED.
+**Fonctions clés** : liaisons GA→context, synchronisation bidirectionnelle optionnelle, filtrage DPT.
+**Comment le configurer** : nommer la variable de context, choisir le sens de synchro et configurer les Node Pins pour mises à jour externes.
 
 ## knxUltimateAlerter
-- **Objectif** : émettre des alertes lorsque des valeurs KNX répondent à des règles.
-- **Points forts** : comparateurs multiples, hystérésis, sorties Email/MQTT/Log.
-- **Configuration clé** : seuils, fenêtres temporelles, reset automatique, câblage des pins.
-- **Cas d'usage** : alertes techniques, lumières laissées allumées, portes ouvertes.
+**À quoi ça sert** : générer des alertes quand les valeurs KNX franchissent des seuils ou règles.
+**Fonctions clés** : comparateurs multiples, hystérésis, reset automatique, sorties email/MQTT/log.
+**Comment le configurer** : poser les conditions, rédiger les messages et relier les sorties aux canaux choisis.
 
 ## knxUltimateLoadControl
-- **Objectif** : piloter le shedding des charges KNX.
-- **Points forts** : seuils dynamiques, priorité de charges, réinsertion automatique.
-- **Configuration clé** : GA de mesure, groupes de charges, timers shed/restore.
-- **Cas d'usage** : éviter les surcharges, optimiser la consommation, demand-response.
+**À quoi ça sert** : superviser la charge électrique KNX et délester les circuits non essentiels.
+**Fonctions clés** : groupes de charge, priorités dynamiques, cycles shed/restore, tampon d'événements.
+**Comment le configurer** : mapper les GA de mesure, attribuer les charges aux priorités et définir délais d'arrêt/rétablissement.
 
 ## knxUltimateViewer
-- **Objectif** : fournir des tableaux HTML/JSON pour suivre les telegrammes KNX.
-- **Points forts** : table en direct, payload JSON, analyse de queue, export.
-- **Configuration clé** : choix des GA affichées, style, cadence de refresh.
-- **Cas d'usage** : salle de contrôle, mise en service, démonstrations.
+**À quoi ça sert** : fournir des dashboards HTML/JSON pour visualiser les télégrammes KNX en direct.
+**Fonctions clés** : tableaux live, cartes responsives, export JSON, analyse de file.
+**Comment le configurer** : sélectionner les GA à afficher, personnaliser libellés et fréquence de rafraîchissement puis publier le dashboard.
 
 ## knxUltimateAutoResponder
-- **Objectif** : répondre automatiquement aux lectures KNX avec la dernière valeur connue.
-- **Points forts** : cache de valeurs, mapping multi-GA, entrées depuis les flows.
-- **Configuration clé** : GA d'écoute, durée de cache, mises à jour externes.
-- **Cas d'usage** : panneaux tactiles, supervision, logiques nécessitant feedback instantané.
+**À quoi ça sert** : répondre automatiquement aux lectures KNX avec la dernière valeur connue.
+**Fonctions clés** : cache de valeurs, mapping multi-GA, mises à jour externes via Node Pins, journal d'activité.
+**Comment le configurer** : définir GA écoute/réponse, durée de cache et connecter les entrées d'actualisation nécessaires.
 
 ## knxUltimateStaircase
-- **Objectif** : gérer l'éclairage d'escalier avec temporisation, préwarning et override.
-- **Points forts** : multiples temporisateurs, pulsations d'alerte, override manuel, lecture au démarrage.
-- **Configuration clé** : GA commande/état, durée, pins de forçage, reset.
-- **Cas d'usage** : cages d'escalier, couloirs avec avertissement final.
+**À quoi ça sert** : piloter l'éclairage temporisé avec préavis, override et reset automatique.
+**Fonctions clés** : minuteries multiples, impulsions d'avertissement, forçages manuels, lecture au démarrage.
+**Comment le configurer** : paramétrer GA commande/état, durée du timer, pins d'override et logique de reset.
 
 ## knxUltimateGarage
-- **Objectif** : piloter portes de garage (sectionnelles/basculantes) avec impulsion, maintien ouvert et sécurité.
-- **Points forts** : sortie impulsion, suivi d'état, verrouillage, photocellule, auto close.
-- **Configuration clé** : GA commande/état/alarme, temporisation de fermeture, logique de mouvement.
-- **Cas d'usage** : garages individuels ou collectifs, intégration sécurité.
+**À quoi ça sert** : gérer portes de garage avec impulsion, feedback et sécurités.
+**Fonctions clés** : commande impulsionnelle, suivi d'état, verrouillage sécurité, logique photocellule, auto-close.
+**Comment le configurer** : attribuer GA commande/état/alerte, configurer temps de course et règles de verrouillage/réouverture.
 
 ## knxUltimateIoTBridge
-- **Objectif** : assurer un pont KNX ↔ MQTT/REST/Modbus bidirectionnel.
-- **Points forts** : templates de payload, scaling, acknowledgements, buffer offline.
-- **Configuration clé** : table de mapping, configuration des protocoles, stratégie d'ACK.
-- **Cas d'usage** : relier KNX à des services cloud, SCADA ou PLC.
+**À quoi ça sert** : relier KNX bidirectionnellement à MQTT/REST/Modbus.
+**Fonctions clés** : table de mapping, mise à l'échelle, acknowledgements personnalisés, buffer offline.
+**Comment le configurer** : renseigner la table de correspondance, configurer les endpoints externes et définir la stratégie d'ack/retry.
 
 ## Panneau KNX Monitor
-- **Objectif** : surveiller en temps réel les adresses de groupe KNX depuis la barre latérale de Node-RED.
-- **Points forts** : rafraîchissement automatique toutes les 1 s, surlignage des derniers télégrammes, bouton de bascule pour les booléens, réordonnancement optionnel.
-- **Configuration clé** : sélectionner le passerelle KNX dans la liste, activer/désactiver Auto et Réordonner selon le diagnostic.
-- **Cas d'usage** : mise en service, dépannage rapide, vérification des GA sans widgets dashboard.
+**À quoi ça sert** : afficher dans la barre latérale Node-RED le trafic KNX en direct.
+**Fonctions clés** : rafraîchissement 1 s, surlignage des nouveaux télégrammes, toggles rapides, tri optionnel.
+**Comment le configurer** : choisir le passerelle, activer/désactiver auto-refresh ou tri et filtrer les GA utiles.
 
 ## knxUltimateHATranslator
-- **Objectif** : traduire telegrammes KNX en payloads Home Assistant (et inversement).
-- **Points forts** : mapping DPT→entité, aides au discovery, normalisation.
-- **Configuration clé** : entités cibles, templates, réconciliation d'état.
-- **Cas d'usage** : dashboards Home Assistant avec backend KNX.
+**À quoi ça sert** : convertir les messages KNX vers les payloads Home Assistant et inversement.
+**Fonctions clés** : mapping DPT→entité, aides au discovery, normalisation bool/numérique, ack optionnels.
+**Comment le configurer** : définir les entités cibles, régler conversions et templates et raccorder les Node Pins pour feedback.
 
 ## knxUltimateHueLight
-- **Objectif** : piloter éclairages Hue via KNX (on/off, dimming, couleur, Kelvin, scènes dynamiques).
-- **Points forts** : mapping multi-GA, profils jour/nuit, feedback d'état, pins optionnels.
-- **Configuration clé** : GA fonctionnelles, rampes, EventStream.
-- **Cas d'usage** : scénographies lumineuses, synchronisation Hue↔KNX.
+**À quoi ça sert** : contrôler les lampes Hue depuis KNX (on/off, dim, couleur, scènes dynamiques).
+**Fonctions clés** : mapping multi-GA, profils jour/nuit, feedback d'état, Node Pins.
+**Comment le configurer** : associer GA switch/état/dimmer/couleur, configurer rampes et modes de scène et activer EventStream sur le bridge.
 
 ## knxUltimateHueButton
-- **Objectif** : recevoir les événements des boutons Hue et les mapper sur des GA KNX.
-- **Points forts** : appui court/long, multi source, DPT 1.xxx/18.xxx.
-- **Configuration clé** : resource ID, GA par événement, debounce.
-- **Cas d'usage** : boutons Hue comme entrées KNX additionnelles.
+**À quoi ça sert** : recevoir les événements de boutons Hue et les traduire en télégrammes KNX.
+**Fonctions clés** : détection appui court/long, multi ressources, mapping DPT 1.xxx/18.xxx, debounce.
+**Comment le configurer** : sélectionner la ressource Hue, lier les GA par événement et régler le filtrage des rebonds et le feedback.
 
 ## knxUltimateHueMotion
-- **Objectif** : intégrer les détecteurs de mouvement Hue.
-- **Points forts** : sortie booléenne, filtres DPT 1.xx, pins commutables.
-- **Configuration clé** : GA mouvement, DPT, debounce aval.
-- **Cas d'usage** : allumage automatique, présence, logs sécurité.
+**À quoi ça sert** : intégrer les détecteurs de mouvement Hue dans KNX.
+**Fonctions clés** : sortie booléenne, filtres DPT, temporisations, Node Pins configurables.
+**Comment le configurer** : définir GA mouvement/état, ajuster le timeout et gérer la visibilité des pins dans l'onglet Behaviour.
 
 ## knxUltimateHueTapDial
-- **Objectif** : exploiter le Hue Tap Dial comme contrôleur rotatif KNX.
-- **Points forts** : pas positifs/négatifs, mapping DPT 3.007/5.001/custom, pins configurables.
-- **Configuration clé** : GA cible, sensibilité, affichage des pins.
-- **Cas d'usage** : dimmer, volume, vitesse ventilateur, scènes progressives.
+**À quoi ça sert** : exploiter le Hue Tap Dial comme contrôleur rotatif ou sélecteur de scènes KNX.
+**Fonctions clés** : pas +/- incrémentaux, mapping DPT 3.007/5.001/personnalisé, feedback optionnel.
+**Comment le configurer** : choisir la ressource Hue, fixer GA cible et sensibilité et activer les pins utiles.
 
 ## knxUltimateHueLightSensor
-- **Objectif** : transférer les lux Hue vers KNX.
-- **Points forts** : conversion DPT 9.004, lecture au démarrage, lissage.
-- **Configuration clé** : GA lux, filtres, plage de mesure.
-- **Cas d'usage** : automations basées sur la luminosité, gestion stores, optimisation énergie.
+**À quoi ça sert** : envoyer sur le bus KNX les lux mesurés par les capteurs Hue.
+**Fonctions clés** : conversion auto en DPT 9.004, lissage, lecture initiale.
+**Comment le configurer** : attribuer la GA de luminosité, définir filtres ou offsets et décider d'exposer ou non les Node Pins.
 
 ## knxUltimateHueTemperatureSensor
-- **Objectif** : publier les températures Hue sous forme DPT 9.001.
-- **Points forts** : synchronisation initiale, offset, pins optionnels.
-- **Configuration clé** : GA température, filtrage/hystérésis, visibilité pins.
-- **Cas d'usage** : HVAC, confort, logs énergétiques.
+**À quoi ça sert** : publier dans KNX les températures issues des capteurs Hue.
+**Fonctions clés** : conversion DPT 9.001, offset, synchronisation initiale, Node Pins.
+**Comment le configurer** : configurer GA température, corrections éventuelles et sorties vers d'autres flows.
 
 ## knxUltimateHueScene
-- **Objectif** : déclencher des scènes Hue via KNX (mode simple ou multi-scène).
-- **Points forts** : mapping DPT 1.xxx/18.xxx, règles multi-scène, feedback optionnel.
-- **Configuration clé** : GA de déclenchement, configuration des scènes, status GA.
-- **Cas d'usage** : automatisation jour/nuit, interfaces touch.
+**À quoi ça sert** : déclencher des scènes Hue via des événements KNX simples ou multi-scènes.
+**Fonctions clés** : support DPT 1.xxx/18.xxx, onglet de règles multi-scènes, feedback optionnel.
+**Comment le configurer** : sélectionner les scènes Hue, associer GA trigger/status et définir les mappings avancés nécessaires.
 
 ## knxUltimateHueBattery
-- **Objectif** : exposer le niveau de batterie des équipements Hue.
-- **Points forts** : conversion device_power→DPT 5.001, lecture initiale, alertes de seuil.
-- **Configuration clé** : GA pourcentage, maintenance, pins.
-- **Cas d'usage** : maintenance préventive, alertes sur panneaux KNX.
+**À quoi ça sert** : suivre l'état de batterie des dispositifs Hue dans KNX.
+**Fonctions clés** : conversion device_power→DPT 5.001, lecture au démarrage, alertes seuil, Node Pins.
+**Comment le configurer** : définir la GA pourcentage, paramétrer les seuils d'alerte et brancher notifications ou logs.
 
 ## knxUltimateHueZigbeeConnectivity
-- **Objectif** : surveiller la connectivité Zigbee des appareils Hue.
-- **Points forts** : mapping booléen, lecture initiale, fallbacks.
-- **Configuration clé** : GA booléenne/DPT, stratégie fallback, notification.
-- **Cas d'usage** : diagnostic hors-ligne, bascule KNX, alertes maintenance.
+**À quoi ça sert** : remonter sur KNX l'état de connectivité Zigbee des équipements Hue.
+**Fonctions clés** : mapping booléen, lecture initiale, stratégies de fallback.
+**Comment le configurer** : renseigner GA booléenne et DPT, prévoir l'action en cas de perte et relier les alarmes nécessaires.
 
 ## knxUltimateHueCameraMotion
-- **Objectif** : remonter les événements de mouvement des caméras Hue Secure.
-- **Points forts** : EventStream temps réel, mapping booléen, état initial.
-- **Configuration clé** : GA mouvement, DPT 1.001/1.004, anti-faux positifs.
-- **Cas d'usage** : éclairage sur mouvement, alarme mixte, journalisation.
+**À quoi ça sert** : exposer les détections de mouvement des caméras Hue Secure vers KNX.
+**Fonctions clés** : EventStream temps réel, mapping booléen, anti faux positifs, buffer initial.
+**Comment le configurer** : choisir la caméra, définir GA/DPT, régler les filtres et relier les sorties aux logiques de sécurité.
 
 ## knxUltimateContactSensor
-- **Objectif** : synchroniser les capteurs magnétiques Hue (ouvert/fermé) avec KNX.
-- **Points forts** : filtre `contact`, mapping DPT 1.019, labels ETS.
-- **Configuration clé** : GA état, inversion logique, alertes.
-- **Cas d'usage** : suivi fenêtres/portes, logique sécurité/climat.
+**À quoi ça sert** : synchroniser capteurs magnétiques Hue (ouvert/fermé) avec des adresses KNX.
+**Fonctions clés** : filtre de ressource `contact`, mapping DPT 1.019, inversion logique possible, libellés ETS.
+**Comment le configurer** : sélectionner le capteur, mapper GA état/alerte et configurer alertes ou temporisations.
 
 ## knxUltimateHueHumiditySensor
-- **Objectif** : envoyer les pourcentages d'humidité Hue vers KNX.
-- **Points forts** : scaling DPT 9.007, synchronisation initiale, lissage.
-- **Configuration clé** : GA humidité, filtres, seuils.
-- **Cas d'usage** : ventilation pilotée, alerte condensation, tableau climatique.
+**À quoi ça sert** : envoyer sur KNX l'humidité relative mesurée par Hue.
+**Fonctions clés** : scaling DPT 9.007, lissage optionnel, lecture initiale, Node Pins.
+**Comment le configurer** : définir GA humidité, fixer filtres ou seuils et câbler les sorties selon les besoins.
 
 ## knxUltimateHuePlug
-- **Objectif** : piloter les prises Hue et lire état/puissance.
-- **Points forts** : commandes on/off, retour d'état, power availability.
-- **Configuration clé** : GA commande/état/puissance, DPT, lecture initiale.
-- **Cas d'usage**: charges auxiliaires, standby, diagnostic plug.
+**À quoi ça sert** : piloter les prises Hue et lire état ainsi que puissance.
+**Fonctions clés** : commandes on/off, canaux état/puissance, power availability, Node Pins.
+**Comment le configurer** : mapper GA commande/état/puissance, choisir le DPT approprié et activer les lectures automatiques au démarrage.
 
 ## knxUltimateHuedevice_software_update
-- **Objectif** : signaler des mises à jour firmware Hue disponibles.
-- **Points forts** : états `up_to_date/available/required`, lecture initiale, Node Pins.
-- **Configuration clé** : GA alerte, seuils, synchronisation dashboard.
-- **Cas d'usage** : maintenance planifiée, workflows centralisés, conformité.
-
----
+**À quoi ça sert** : notifier via KNX la disponibilité d'updates firmware Hue.
+**Fonctions clés** : interprétation des états `up_to_date/available/required`, journalisation, alertes programmables.
+**Comment le configurer** : définir la GA d'alerte, régler la politique de notification et raccorder dashboards ou outils de ticketing.
