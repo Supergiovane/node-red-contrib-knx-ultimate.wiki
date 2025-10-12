@@ -29,6 +29,22 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 <br/>
 <br/>
 
+### Bouton de commande manuelle
+
+L’éditeur peut afficher, pour chaque nœud, un petit bouton permettant d’envoyer un télégramme KNX sans ajouter de nœud Inject supplémentaire.
+
+| Propriété | Description |
+|--|--|
+| Afficher le bouton manuel | Affiche ou masque le bouton dans l’espace de travail et dans la palette de nœuds. |
+| Action du bouton | Définit l’opération effectuée au clic. **Envoyer une lecture KNX** envoie un télégramme de lecture standard. **Basculer le booléen (écriture)** est disponible pour les datapoints 1.x et alterne les valeurs _true_/_false_. **Écrire une valeur personnalisée** envoie la valeur saisie (elle doit être compatible avec le datapoint configuré). |
+| État initial du basculement | (Datapoints booléens uniquement) Définit la valeur initiale utilisée par le mode bascule. L’état est automatiquement synchronisé avec les télégrammes reçus du BUS. |
+| Valeur personnalisée | Payload utilisé par le mode « Écrire une valeur personnalisée ». Vous pouvez saisir n’importe quel littéral JSON, par exemple `42`, `true`, `"texte"` ou `{ "red": 255 }`. |
+
+Le bouton n’est visible que si l’option est activée. En mode universel, l’action de lecture est désactivée car l’adresse de groupe ne serait pas connue.
+
+<br/>
+<br/>
+
 ## OPP OPTIONS AVANCES
 
 | Propriété | Description |

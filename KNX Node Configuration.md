@@ -30,6 +30,22 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 <br/>
 <br/>
 
+### Manual command button
+
+The editor can expose a per-node button that manually issues a KNX command without wiring an inject node.
+
+|Property|Description|
+|--|--|
+| Show manual button | When enabled the small button appears on the node tile both in the palette and in the flow editor. |
+| Button action | Choose what happens when you click the button. **Send KNX read** issues a standard read telegram. **Toggle boolean (write)** is available for datapoint type 1.x and alternates between _true_ and _false_ each time you click the button. **Write custom value** sends the value you provide (the value must be compatible with the configured datapoint). |
+| Initial toggle state | (Boolean datapoints only) Sets the starting value used by the toggle action. The state automatically keeps in sync with telegrams that the node receives from KNX. |
+| Custom value | The payload used by the custom value mode. You can enter any JSON literal: for example `42`, `true`, `"text"` or `{ "red": 255, "green": 0 }`. |
+
+The button is only displayed when the option is enabled. If the node works in universal mode the read action is disabled because the target group address would be unknown.
+
+<br/>
+<br/>
+
 ## TAB Advanced options
 
 |Property|Description|

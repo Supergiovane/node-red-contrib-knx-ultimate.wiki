@@ -30,6 +30,22 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 <br/>
 <br/>
 
+### Botón de comando manual
+
+El editor puede mostrar, para cada nodo, un pequeño botón que envía un comando KNX sin necesidad de un nodo Inject adicional.
+
+| Propiedad | Descripción |
+|--|--|
+| Mostrar botón manual | Activa o desactiva la visualización del botón en el área de trabajo y en la lista de nodos. |
+| Acción del botón | Define la operación al hacer clic. **Enviar lectura KNX** emite un telegrama de lectura estándar. **Alternar booleano (escritura)** está disponible para datapoint 1.x y alterna los valores _true_/_false_ en cada pulsación. **Escribir valor personalizado** envía el valor indicado (debe ser coherente con el datapoint configurado). |
+| Estado inicial del toggle | (Solo para datapoint booleanos) Establece el valor inicial que utiliza la acción de alternancia. El estado se sincroniza automáticamente con los telegramas recibidos desde el BUS. |
+| Valor personalizado | Payload utilizado por el modo “Escribir valor personalizado”. Se aceptan literales JSON como `42`, `true`, `"texto"` o `{ "red": 255 }`. |
+
+El botón solo aparece cuando la opción está habilitada. En modo universal la acción de lectura está deshabilitada porque el nodo no dispone de una dirección de grupo fija.
+
+<br/>
+<br/>
+
 ## Pestaña Opciones avanzadas
 
 | Propiedad | Descripción |
