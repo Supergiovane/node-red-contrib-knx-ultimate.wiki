@@ -44,8 +44,8 @@ Wenn \*autoreCovery \* aktiviert ist, wird das Gerät automatisch reaktiviert, w
 | `msg.readstatus = true` | Erzwingen Sie den KNX -Bus jedes Geräts in der Liste, um den Wert zu lesen._ **Der Knoten selbst hat alle Operationen ausgeführt** _, aber bei Bedarf können Sie diesen Befehl verwenden, um einen erneuten Lesen des aktuellen Wertes in Watt zu erzwingen.| | |
 | `msg.enable = true` | Lastkontrolle aktivieren. |
 | `msg.disable = true` | Deaktivieren Sie die Lastkontrolle. |
-| `msg.reset = true` |den Knotenstatus zurücksetzen und alle Geräte wieder eröffnen.
-| `msg.shedding` | String._ """"" Sog "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" " "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" Verwenden Sie diese Nachricht, um den Falloff -Timer zu erzwingen, um den \*\* -Monitor zu ignorieren
+| `msg.reset = true` |den Knotenstatus zurücksetzen und alle Geräte wieder eröffnen. |
+| `msg.shedding` | String._ """"" Sog "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" " "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" Verwenden Sie diese Nachricht, um den Falloff -Timer zu erzwingen, um den \*\* -Monitor zu ignorieren |
 
 ## Ausgabe
 

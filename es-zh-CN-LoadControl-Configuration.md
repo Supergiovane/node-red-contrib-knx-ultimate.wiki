@@ -44,8 +44,8 @@ Si \*Autorecovery \* está habilitado, el dispositivo se reactivará automática
 | `msg.readstatus = true` | Force el bus KNX de cada dispositivo en la lista a leer el valor._ **El nodo en sí ha realizado todas las operaciones** _, pero si es necesario, puede usar este comando para forzar un relevo del valor actual en Watt.| | |
 | `msg.enable = true` | Habilitar el control de carga. |
 | `msg.disable = true` |deshabilitar el control de carga. |
-| `msg.reset = true` | Restablecer el estado del nodo y reabrir todos los dispositivos.
-| `msg.shedding` | cadena.__ "" """"umbendo- "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" Use este mensaje para forzar el temporizador de caída a comenzar/parar, ignorando la dirección de grupo \*\* Monitor WH \*\*.
+| `msg.reset = true` | Restablecer el estado del nodo y reabrir todos los dispositivos. |
+| `msg.shedding` | cadena.__ "" """"umbendo- "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" Use este mensaje para forzar el temporizador de caída a comenzar/parar, ignorando la dirección de grupo \*\* Monitor WH \*\*. |
 
 ## Producción
 

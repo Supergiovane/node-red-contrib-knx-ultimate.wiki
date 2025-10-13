@@ -17,7 +17,7 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 |-|-|
 | KNX GW | Sélectionnez le portail KNX à utiliser |
 | Hua Bridge | Sélectionnez le pont de ton à utiliser |
-| Nom | Lampe de teinte ou la lumière groupée par Hue.Les lumières et les groupes disponibles lorsque vous tapez commencent à apparaître.
+| Nom | Lampe de teinte ou la lumière groupée par Hue.Les lumières et les groupes disponibles lorsque vous tapez commencent à apparaître. |
 
 <br/>
 
@@ -49,12 +49,13 @@ Commencez à entrer dans le champ GA, le nom ou l'adresse de groupe du périphé
 **blanc réglable**
 | Propriétés | Description |
 |-|-|
-| Contrôle DIM |Utilisez DPT 3.007 Semballage pour changer la température blanche de la lampe de ton.Vous pouvez définir la vitesse de gradation dans l'onglet \ *\* _Behavior_ \ *\*.
+| Contrôle DIM |Utilisez DPT 3.007 Semballage pour changer la température blanche de la lampe de ton.Vous pouvez définir la vitesse de gradation dans l'onglet \ *\* _Behavior_ \ *\*. |
 | Contrôle% | Utilisez DPT 5.001 pour modifier la température de couleur blanche; 0 est chaud, 100 est froid |
 | Statut% | Adresse du groupe d'état de température de couleur de lumière blanche (DPT 5.001; 0 = chaud, 100 = froid) |
 | Contrôle Kelvin | **DPT 7.600: ** Set par KNX Range 2000-6535 K (Converti à Hue Mirek). <br/>**DPT 9.002:** Set par Hue Range 2000-6535 K (l'ambiance commence à partir de 2200 K).La conversion peut entraîner de légères déviations |
 | Statut Kelvin | **DPT 7.600: ** Lire Kelvin (KNX 2000-6535, conversion).<br/>**DPT 9.002:** LIRE GAMME HUE 2000-6535 K; La conversion peut avoir de légères déviations |
-| Inverser la direction sombre | Inverser la direction sombre.| <br/>
+| Inverser la direction sombre | Inverser la direction sombre.|
+<br/>
 
 \ *\* Rgb / hsv \ *\*
 | Propriétés | Description |
@@ -66,7 +67,7 @@ Commencez à entrer dans le champ GA, le nom ou l'adresse de groupe du périphé
 | Couleur H Teamage | Boucle sur la boucle HSV Hue en utilisant DPT 3.007; Vitesse dans **Comportement** Paramètres |
 | État H% | État du cercle de couleur HSV. |
 | Contrôle S Semballage |Utilisez DPT 3.007 pour changer la saturation; Vitesse dans **Comportement** Paramètres |
-| État S% | Adresse du groupe d'état saturé léger.
+| État S% | Adresse du groupe d'état saturé léger. |
 | Vitesse sombre (ms) |vitesse miniature du bas à l'échelle la plus élevée en millisecondes.|
 
 CONSEIL: Pour le "V" (luminosité) du HSV, veuillez utiliser les contrôles standard de l'onglet **Dim** .
@@ -93,11 +94,11 @@ Dans le tableau des effets natifs **Hue** , mappez la valeur KNX aux effets pris
 **Comportement**
 
 | Propriétés | Description |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Lire l'état au démarrage | Lisez l'état de la lumière des teintes dans le démarrage de Node-Red ou le déploiement complet de Node-Red, puis envoyez ce statut au bus KNX |
 | Statut de luminosité KNX | Chaque fois que la lumière de ton est allumée / désactivée, l'état de l'adresse du groupe de luminosité KNX est mis à jour. L'option est **Envoyer 0% lorsque la teinte est désactivée. Lorsque la teinte est activée, restaurez les valeurs précédentes (comportement KNX par défaut) et ** * comme IS (comportement de la teinte par défaut)**. Si vous avez un gradateur KNX avec un statut de luminosité, tel que MDT, l'option recommandée est \* \ *\*, et lorsque la lumière de Hue est éteinte, envoyez 0%. Lorsque la tonalité est activée, restaurez la valeur précédente (comportement KNX par défaut) \ *\* \ * |
-| Comportement ouvert | En cas, il définit le comportement de la lumière.Vous pouvez choisir parmi différents comportements.<br/> \ *\* Sélectionner la couleur: \ *\* La lumière sera activée en utilisant la couleur que vous avez sélectionnée.Pour modifier la couleur, cliquez simplement sur le sélecteur de couleur (fabriqué sous "Sélectionnez la beauté". <br/> \ *\* Sélectionnez Température et luminosité: ** La température (Kelvin) et la luminosité (0-100) que vous avez sélectionnées allumera la lumière. <br/> Aucun:** Aucun État de la température définie pendant la journée.
-| Éclairage nocturne | Il permet de régler des couleurs / luminosité lumineuses spécifiques la nuit. Les options sont les mêmes que pendant la journée. Vous pouvez choisir la température / la luminosité ou la couleur. La température confortable est de 2700 Kelvin et la luminosité est de 10% ou 20%, ce qui en fait un bon choix pour les veilleuses de la salle de bain.
+| Comportement ouvert | En cas, il définit le comportement de la lumière.Vous pouvez choisir parmi différents comportements.<br/> \ *\* Sélectionner la couleur: \ *\* La lumière sera activée en utilisant la couleur que vous avez sélectionnée.Pour modifier la couleur, cliquez simplement sur le sélecteur de couleur (fabriqué sous "Sélectionnez la beauté". <br/> \ *\* Sélectionnez Température et luminosité: ** La température (Kelvin) et la luminosité (0-100) que vous avez sélectionnées allumera la lumière. <br/> Aucun:** Aucun État de la température définie pendant la journée. |
+| Éclairage nocturne | Il permet de régler des couleurs / luminosité lumineuses spécifiques la nuit. Les options sont les mêmes que pendant la journée. Vous pouvez choisir la température / la luminosité ou la couleur. La température confortable est de 2700 Kelvin et la luminosité est de 10% ou 20%, ce qui en fait un bon choix pour les veilleuses de la salle de bain. |
 | Jour / nuit | Sélectionnez l'adresse de groupe pour définir un comportement de jour / nuit. La valeur d'adresse de groupe est \ _true \ _if Daytime, \ _false \ _if Nighttime. |
 | Valeur de jour / nuit de pliage | Inversez la valeur de l'adresse du jour / de la nuit \ _GROUP. Valeur par défaut** Non sélectionné.|
 | Lire l'état au démarrage |Lire l'état au démarrage et transmettre des événements au bus KNX au démarrage / reconnecter.(Par défaut "non") |

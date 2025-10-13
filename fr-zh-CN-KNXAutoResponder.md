@@ -32,7 +32,7 @@ JSON est toujours un tableau d'objets contenant chaque instruction.Chaque instru
 | Remarque | ** Clé de note facultative** Remarque pour obtenir des rappels.Il ne sera utilisé nulle part.|
 | GA | Adresse du groupe.Vous pouvez également utiliser ".." des pièces sauvages à des groupes d'adresses spécifiques.".." ne peut être utilisé qu'avec le troisième niveau GA, par exemple: \ *\* 1/1/0..257**.Veuillez consulter l'échantillon ci-dessous.|
 | DPT | Point de données d'adresse de groupe, format "1.001".Si le fichier ETS CSV a été importé, **Facultatif \* \ *. |
-| Par défaut |Lorsque la valeur d'adresse du composant n'a pas été rappelée par le nœud, il est envoyé au bus dans une réponse de demande de lecture.| ** Commençons par une commande** Le nœud de répondeur automatique répondra à une demande de lecture à l'adresse du groupe 2/7/1.Si ce n'est pas encore en mémoire, il répondra avec _true _.
+| Par défaut |Lorsque la valeur d'adresse du composant n'a pas été rappelée par le nœud, il est envoyé au bus dans une réponse de demande de lecture.| ** Commençons par une commande** Le nœud de répondeur automatique répondra à une demande de lecture à l'adresse du groupe 2/7/1.Si ce n'est pas encore en mémoire, il répondra avec _true _. |
 Le fichier ETS CSV doit être importé, sinon vous devez également ajouter la touche __"DPT": "1.001" \ *\*.```json
 [
     {

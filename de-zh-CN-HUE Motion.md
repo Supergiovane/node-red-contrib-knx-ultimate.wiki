@@ -29,7 +29,7 @@ Geben Sie den KNX -Gerätenamen oder die Gruppenadresse in das Feld GA ein, um a
 **Verhalten**
 | Eigenschaften | Beschreibung |
 |-|-|
-| Knotenausgangsstift | Node-rote Ausgabe zeigen oder ausblenden; bleibt aktiviert, wenn KNX Gateway nicht ausgewählt ist, um sicherzustellen, dass HUE -Ereignisse weiterhin in den Prozess eingeben können
+| Knotenausgangsstift | Node-rote Ausgabe zeigen oder ausblenden; bleibt aktiviert, wenn KNX Gateway nicht ausgewählt ist, um sicherzustellen, dass HUE -Ereignisse weiterhin in den Prozess eingeben können |
 
 > ℹ️ Wenn das KNX-Gateway nicht ausgewählt ist, wird das KNX-Feld automatisch versteckt und der Knoten kann als reine Farbton → Knoten-Red-Hörer verwendet werden.
 

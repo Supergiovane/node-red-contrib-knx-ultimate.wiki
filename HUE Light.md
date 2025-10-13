@@ -23,6 +23,12 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 
 <br/>
 
+**Locate device**
+
+Use the `Locate` button (play icon) to start a Hue identify session for the selected resource. While the session is active the button switches to a stop icon and the bridge makes the light — or every light in the grouped resource — blink once per second. Press the button again to stop immediately; otherwise the session ends automatically after 10 minutes.
+
+<br/>
+
 **OPTIONS**
 
 Here you can link KNX Group Addresses to the available HUE commands/states.<br/>
@@ -56,7 +62,8 @@ Start typing in the GA field (name or Group Address); suggestions appear while y
 | Status %| Temperature status GA. DPT 5.001 absolute value: 0 = full warm, 100 = full cold.|
 | Control kelvin | **DPT 7.600: ** set temperature in Kelvin using the KNX range 2000-6535 (converted to HUE mirek).<br/>**DPT 9.002:** set temperature using HUE range 2000-6535 K (Ambiance starts at 2200 K). Conversions may introduce small deviations.|
 | Status kelvin | **DPT 7.600: ** read temperature in Kelvin using KNX range 2000-6535 (converted from HUE).<br/>**DPT 9.002:** read temperature using HUE range 2000-6535 K (Ambiance starts at 2200 K). Conversions may introduce small deviations. |
-| Invert dim direction | Inverts the DIM direction. | <br/>
+| Invert dim direction | Inverts the DIM direction. |
+<br/>
 
 **RGB/HSV**
 |Property|Description|

@@ -23,6 +23,12 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 
 <br/>
 
+**Gerät lokalisieren**
+
+Die Schaltfläche `Locate` (Play-Symbol) startet eine Hue-Identify-Sitzung für die ausgewählte Ressource. Solange die Sitzung aktiv ist, wechselt der Button auf das Stoppsymbol und die Bridge lässt die Leuchte – oder alle Leuchten der Gruppe – einmal pro Sekunde blinken. Drücke den Button erneut, um sofort zu beenden; andernfalls stoppt die Sitzung automatisch nach 10 Minuten.
+
+<br/>
+
 **Optionen**
 
 Hier verknüpfst du KNX‑Gruppenadressen mit den verfügbaren HUE‑Befehlen/Zuständen.<br/>

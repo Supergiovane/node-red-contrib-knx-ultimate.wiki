@@ -17,7 +17,7 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 |-|-|
 | KNX GW | Wählen Sie das zu verwendende KNX -Portal |
 | Hua Bridge | Wählen Sie die zu verwendende Tonbrücke aus |
-| Name | Farbtonlampe oder Licht mit Farbton gruppiert.Die Lichter und Gruppen, die erhältlich sind, wenn Sie eingeben, starten angezeigt.
+| Name | Farbtonlampe oder Licht mit Farbton gruppiert.Die Lichter und Gruppen, die erhältlich sind, wenn Sie eingeben, starten angezeigt. |
 
 <br/>
 
@@ -29,7 +29,7 @@ Starten Sie das Feld GA, den Namen oder die Gruppenadresse des KNX -Geräts, und
 **ändern**
 | Eigenschaften | Beschreibung |
 |-|-|
-| Kontrolle | Mit diesem GA wird das Tonlicht durch booleschen KNX -Wert von True/False | ein-/ausgeschaltet
+| Kontrolle | Mit diesem GA wird das Tonlicht durch booleschen KNX -Wert von True/False | ein-/ausgeschaltet |
 | Status | Verknüpfen Sie es mit der Switch -Statusgruppenadresse des Lichts |
 
 <br/>
@@ -46,12 +46,13 @@ Starten Sie das Feld GA, den Namen oder die Gruppenadresse des KNX -Geräts, und
 
 <br/> ** einstellbares Weiß** | Eigenschaften | Beschreibung |
 |-|-|
-|Kontrolle dim | Verwenden Sie DPT 3.007 Dimming, um die weiße Temperatur der Tonlampe zu ändern. Sie können die Dimmgeschwindigkeit in \*\* _behavior_ \*\* Tab einstellen.
+|Kontrolle dim | Verwenden Sie DPT 3.007 Dimming, um die weiße Temperatur der Tonlampe zu ändern. Sie können die Dimmgeschwindigkeit in \*\* _behavior_ \*\* Tab einstellen. |
 | Kontrolle % | Verwenden Sie DPT 5.001, um die weiße Farbtemperatur zu ändern. 0 ist warm, 100 ist kalt |
 | Status % | Weiße Lichtgruppe der weißen Lichttemperatur (DPT 5.001; 0 = warm, 100 = kalt) |
 | Kontrolle Kelvin | ** DPT 7.600: ** Set von KNX Range 2000-6535 K (konvertieren in Hue Mirek). <br/>**DPT 9.002:** Set von Hue Range 2000-6535 K (Ambiente beginnt ab 2200 K).Die Umwandlung kann zu leichten Abweichungen führen |
 | Status Kelvin | ** DPT 7.600: ** Kelvin lesen (KNX 2000-6535, Umwandlung).<br/>**DPT 9.002:** Hue Range 2000-6535 K; Die Konvertierung kann leichte Abweichungen haben |
-| Umgekehrt die schwache Richtung | Die schwache Richtung umkehren. |<br/>
+| Umgekehrt die schwache Richtung | Die schwache Richtung umkehren. |
+<br/>
 
 \*\*Rgb/hsv \*\*
 | Eigenschaften | Beschreibung |
@@ -63,7 +64,7 @@ Starten Sie das Feld GA, den Namen oder die Gruppenadresse des KNX -Geräts, und
 | Farbe H DIMP | Schleife auf der HSV -Hue -Schleife mit DPT 3.007; Geschwindigkeit in ** Verhalten** Einstellungen |
 | Zustand H%| Zustand des HSV -Farbkreises. |
 | Kontrolle S DIMP |Verwenden Sie DPT 3.007, um die Sättigung zu ändern. Geschwindigkeit in ** Verhalten** Einstellungen |
-| Zustand s% | Leicht gesättigte Zustandsgruppenadresse.
+| Zustand s% | Leicht gesättigte Zustandsgruppenadresse. |
 | Dunkle Geschwindigkeit (MS) |Miniaturgeschwindigkeit von unten bis zur höchsten Skala in Millisekunden. |
 
 Tipp: Für die "V" (Helligkeit) des HSV verwenden Sie bitte die Standardsteuerungen der Registerkarte ** Dim** .
@@ -82,11 +83,11 @@ In der Tabelle ** Hue native Effekte** den KNX -Wert auf die durch das Gerät un
 - (optional) Konfigurieren Sie eine Statusgruppenadresse: Wenn die Hue Bridge die Effektänderung meldet, schreibt der Knoten den Kartenwert zurück;Wenn keine Karte gefunden wird, wird der ursprüngliche Effektname gesendet (die Textklasse -DPT ist erforderlich, z. B. 16.xxx).
 
 <br/> **Verhalten** | Eigenschaften | Beschreibung |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------/ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------/ ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------/ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------/ ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Lesen Sie den Status beim Start | Lesen Sie den Status des Farbtonlichts im Start von Knotenrot oder die vollständige Bereitstellung von Knoten-Red und senden Sie diesen Status an den KNX-Bus |
-| KNX Helligkeitsstatus | Immer wenn das Tonlicht ein-/ausgeschaltet ist, wird der Status der KNX -Helligkeitsgruppe aktualisiert.Die Option ist ** 0% senden, wenn der Farbton ausgeschaltet ist.Wenn der Farbton eingeschaltet ist, stellen Sie die vorherigen Werte (Standard -KNX -Verhalten) wieder her und ** * wie ist (Standard -Hue -Verhalten)**.Wenn Sie einen KNX -Dimmer mit Helligkeitsstatus wie MDT haben, lautet die empfohlene Option \*\*\*, und wenn das Hue -Licht ausgeschaltet ist, senden Sie 0%.Wenn der Ton eingeschaltet ist, stellen Sie den vorherigen Wert (Standard -KNX -Verhalten) \*\*\*| wieder her.
-|Offenes Verhalten |Wenn eingeschaltet wird, setzt es das Verhalten des Lichts.Sie können aus verschiedenen Verhaltensweisen wählen. <br/> \*\*Wählen Sie Farbe: \*\*Das Licht wird mit der von Ihnen ausgewählten Farbe eingeschaltet.Um die Farbe zu ändern, klicken Sie einfach auf den Farbwählers (erstellt unter "Die Schönheit".
-| Nachtbeleuchtung | Es ermöglicht, dass bestimmte Lichtfarben/Helligkeit nachts festgelegt werden. Die Optionen sind die gleichen wie tagsüber. Sie können Temperatur/Helligkeit oder Farbe wählen. Die bequeme Temperatur beträgt 2700 Kelvin und die Helligkeit beträgt 10% oder 20%, was es zu einer guten Wahl für Badezimmer -Nachtlichter macht.
+| KNX Helligkeitsstatus | Immer wenn das Tonlicht ein-/ausgeschaltet ist, wird der Status der KNX -Helligkeitsgruppe aktualisiert.Die Option ist ** 0% senden, wenn der Farbton ausgeschaltet ist.Wenn der Farbton eingeschaltet ist, stellen Sie die vorherigen Werte (Standard -KNX -Verhalten) wieder her und ** * wie ist (Standard -Hue -Verhalten)**.Wenn Sie einen KNX -Dimmer mit Helligkeitsstatus wie MDT haben, lautet die empfohlene Option \*\*\*, und wenn das Hue -Licht ausgeschaltet ist, senden Sie 0%.Wenn der Ton eingeschaltet ist, stellen Sie den vorherigen Wert (Standard -KNX -Verhalten) \*\*\*| wieder her. |
+|Offenes Verhalten |Wenn eingeschaltet wird, setzt es das Verhalten des Lichts.Sie können aus verschiedenen Verhaltensweisen wählen. <br/> \*\*Wählen Sie Farbe: \*\*Das Licht wird mit der von Ihnen ausgewählten Farbe eingeschaltet.Um die Farbe zu ändern, klicken Sie einfach auf den Farbwählers (erstellt unter "Die Schönheit". |
+| Nachtbeleuchtung | Es ermöglicht, dass bestimmte Lichtfarben/Helligkeit nachts festgelegt werden. Die Optionen sind die gleichen wie tagsüber. Sie können Temperatur/Helligkeit oder Farbe wählen. Die bequeme Temperatur beträgt 2700 Kelvin und die Helligkeit beträgt 10% oder 20%, was es zu einer guten Wahl für Badezimmer -Nachtlichter macht. |
 | Tag/Nacht | Wählen Sie die Gruppenadresse aus, um ein Tag/Nacht -Verhalten festzulegen. Der Gruppenadressenwert ist \ _true \ _if DayTime, \ _false \ _if NightTime. |
 | FALT DAY/NACHT VALUE | Um invertieren den Wert von Tag/Nacht \ _group -Adresse. Standardwert **Nicht ausgewählt. |
 | Status beim Start lesen | Status beim Start lesen und Ereignisse beim KNX -Bus beim Start/Wiederverbinden übertragen. (Standard "nein") |
