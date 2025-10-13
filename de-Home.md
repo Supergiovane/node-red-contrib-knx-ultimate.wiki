@@ -86,6 +86,11 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 **Kernfunktionen**: 1-s-Aktualisierung, Hervorhebung neuer Telegramme, Schnell-Toggles, optionales Sortieren.
 **Konfiguration**: Gateway auswählen, Auto-Refresh oder Sortierung schalten und GA-Filter setzen.
 
+## KNX Debug Seitenleiste
+**Einsatzgebiet**: alle KNX-Logzeilen in Echtzeit direkt in der Sidebar ansehen, ohne auf die Serverkonsole zu wechseln.
+**Kernfunktionen**: rollierender 5 000-Zeilen-Puffer, farbliche Kennzeichnung nach Schweregrad, Auto/Manuell-Refresh, Kopieren per Klick in die Zwischenablage.
+**Konfiguration**: Tab öffnen, Auto-Refresh aktiv lassen (oder bei Bedarf auf „Aktualisieren“ klicken) und das Kopiersymbol nutzen, um den aktuellen Log-Snapshot zu exportieren.
+
 ## knxUltimateHATranslator
 **Einsatzgebiet**: übersetzt KNX-Telegramme in Home-Assistant-Payloads und zurück.
 **Kernfunktionen**: DPT→Entity-Mapping, Discovery-Helfer, Normalisierung von Bool/Number, optionale Acks.

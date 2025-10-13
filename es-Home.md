@@ -86,6 +86,11 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 **Funciones clave**: refresco cada segundo, resaltado de telegramas nuevos, toggles booleanos rápidos, reordenación opcional.
 **Cómo se configura**: selecciona el gateway, activa/desactiva auto-refresh o reordenación y filtra las GA de interés.
 
+## Panel KNX Debug
+**Para qué sirve**: inspeccionar cada línea del log KNX en tiempo real desde la barra lateral sin abrir la consola del servidor.
+**Funciones clave**: buffer circular de 5 000 líneas, colores por severidad, refresco automático/manual, copia con un clic al portapapeles.
+**Cómo se configura**: abre la pestaña, deja activado el auto refresh (o pulsa Actualizar cuando lo necesites) y usa el icono de copiar para exportar el snapshot actual.
+
 ## knxUltimateHATranslator
 **Para qué sirve**: traducir mensajes KNX a payloads de Home Assistant y al revés.
 **Funciones clave**: mapeo DPT→entidad, asistentes de discovery, normalización booleana/numérica, ack opcionales.

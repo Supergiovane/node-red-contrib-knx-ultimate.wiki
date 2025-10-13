@@ -86,6 +86,11 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 **Fonctions clés** : rafraîchissement 1 s, surlignage des nouveaux télégrammes, toggles rapides, tri optionnel.
 **Comment le configurer** : choisir le passerelle, activer/désactiver auto-refresh ou tri et filtrer les GA utiles.
 
+## Panneau KNX Debug
+**À quoi ça sert** : inspecter toutes les lignes de log KNX en temps réel depuis la barre latérale sans ouvrir la console du serveur.
+**Fonctions clés** : tampon circulaire de 5 000 lignes, couleurs par niveau de sévérité, rafraîchissement auto/manuel, copie en un clic vers le presse-papiers.
+**Comment le configurer** : ouvrir l’onglet, laisser l’auto-rafraîchissement actif (ou cliquer sur Rafraîchir au besoin) et utiliser l’icône de copie pour exporter l’instantané courant.
+
 ## knxUltimateHATranslator
 **À quoi ça sert** : convertir les messages KNX vers les payloads Home Assistant et inversement.
 **Fonctions clés** : mapping DPT→entité, aides au discovery, normalisation bool/numérique, ack optionnels.

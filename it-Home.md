@@ -89,6 +89,11 @@ Contribuisci alla Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-
 **Funzioni principali**: refresh automatico a 1s, evidenziazione novità, toggle booleani rapidi, riordino elenco.
 **Come si configura**: scegli il gateway dall'elenco, abilita/disabilita auto-refresh o riordino e filtra le GA d'interesse.
 
+## Pannello KNX Debug
+**A cosa serve**: ispezionare ogni riga di log KNX in tempo reale dalla sidebar, senza aprire la console del server.
+**Funzioni principali**: buffer circolare da 5 000 righe, colori per livello, refresh automatico/manuale, copia negli appunti con un clic.
+**Come si configura**: apri la scheda, lascia attivo l'aggiornamento automatico (o premi Aggiorna quando serve) e usa l'icona di copia per esportare lo snapshot corrente.
+
 ## knxUltimateHATranslator
 **A cosa serve**: adattare messaggi KNX ai payload attesi da Home Assistant e viceversa.
 **Funzioni principali**: mapping DPT→entità, assistente discovery, normalizzazione booleani/numeri, ack opzionali.

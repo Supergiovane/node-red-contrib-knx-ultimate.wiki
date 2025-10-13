@@ -121,6 +121,11 @@ Thanks to that, the knx device node where you selected **Listen to all Group Add
 **Key features**: 1 s refresh, highlight of fresh telegrams, inline boolean toggles, optional reordering.
 **Setup**: pick the gateway, toggle auto-refresh or sorting and apply filters for the GA you care about.
 
+## KNX Debug sidebar
+**Purpose**: inspect every KNX log line in real time from the sidebar without digging into server consoles.
+**Key features**: rolling 5 000-line buffer, severity colours, auto/manual refresh controls, one-click copy to clipboard.
+**Setup**: open the tab, keep auto refresh enabled (or click refresh when needed) and use the copy icon to export the current log snapshot.
+
 ## knxUltimateHATranslator
 **Purpose**: translate KNX telegrams into Home Assistant payloads and vice versa.
 **Key features**: DPT→entity mapping, discovery helpers, boolean/numeric normalisation, optional acknowledgements.
