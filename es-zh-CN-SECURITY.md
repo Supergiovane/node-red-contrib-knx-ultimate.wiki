@@ -1,7 +1,7 @@
 🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SECURITY) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-SECURITY) | [FR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/fr-SECURITY) | [ES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/es-SECURITY) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-SECURITY)
 <!-- NAV START -->
 Navigation: [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Home)
-Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY) • [Docs: Language bar](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Docs-Language-Bar)
+Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY)
 KNX Device: [Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration) • [Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX+Node+Configuration) • [Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 Other KNX Nodes: [Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration) • [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/WatchDog-Configuration) • [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration) • [Global Context](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable) • [Alerter](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration) • [Load Control](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration) • [Viewer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) • [Auto Responder](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNXAutoResponder) • [HA Translator](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HATranslator) • [IoT Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/IoT-Bridge-Configuration)
 HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Bridge+configuration) • [Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light) • [Battery](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Battery) • [Button](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Button) • [Contact](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Contact+sensor) • [Device SW update](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Device+software+update) • [Light sensor](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light+sensor) • [Motion](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Motion) • [Scene](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Tapdial) • [Temperature](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Temperature+sensor) • [Zigbee connectivity](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Zigbee+connectivity)
@@ -9,9 +9,7 @@ Samples: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/
 Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Manage-Wiki)
 <!-- NAV END -->
 ---
-
 # Política de seguridad
-
 La automatización del hogar no es broma.Considere todos los peligros involucrados en el uso de este repositorio para controlar su hogar o edificio.
 Por ejemplo, cuando no está en casa, una luz está encendida y **puede convertirse en un grave peligro para disparar** .<br/>
 Todos los equipos desatendidos ponen en riesgo su edificio.<br/>
@@ -20,12 +18,9 @@ Sin mencionar si es por su culpa o un error en el repositorio de KNX-Utim, la pu
 Utilice KNX-Ulimate (pero generalmente lo mismo para todos los repositorios) para controlar solo los actuadores asegurados por otros medios certificados.<br/> <br/>
 En el ejemplo anterior, la puerta del garaje debe ser asegurada por un sistema mecánico o electrónico certificado para evitar daños a las personas, los animales o las cosas.
 El desarrollador del repositorio de KNX-Utilate y todos los desarrolladores involucrados en el proyecto no son responsables de ningún daño, como se indica en la licencia MIT, puede encontrar \ [aquí](§URL0§).<br/> <br/>
-
 ## Reglas de automatización del hogar
-
 En mi experiencia, he desarrollado algunas mejores prácticas para proteger mi hogar de los riesgos de incendio, daños y riesgos en tercera persona.<br/>
 Aquí hay algunas cosas interesantes para ti.Espero que aprecies esto.<br/>
-
 - Instale uno o más interruptores de encendido principales para cortar toda la casa cuando no esté allí, dejando solo un número mínimo de equipos necesarios (como cubretos, paneles de alarma, enrutadores de Internet, etc.).Si necesita algo de automatización cuando se va, puede activar temporalmente el interruptor de alimentación principal y recuperar el acceso completo.Vale la pena evitar piratear su hogar a través de personas con acceso, como dispositivos IoT inadecuadamente seguros, siempre capaces.
 - Use otra línea WAN para instalar un enrutador de Internet redundante, como la conexión LTE.Si pierdes una WAN, tienes otra en la que confiar.
 - Incluso en un corte de energía (por ejemplo, la llave de mecánica fisical en algún lugar del jardín), incluso en su hogar, encuentre una manera.
@@ -37,5 +32,4 @@ Aquí hay algunas cosas interesantes para ti.Espero que aprecies esto.<br/>
 - Con eso en mente: no ingrese a su hogar si alguien lo obliga y lo amenaza a hacerlo, especialmente si su familia está dentro.Una vez que entra, el criminal puede hacer lo que quiera y nadie afuera puede preocuparse por usted.Instale un botón \*\* Panic \*\* cerca del departamento exterior y el garaje.
 - Si tiene sensores periféricos periféricos instalados, una vez que alguien ingresa al perímetro al anochecer o a la noche, puede iluminar la hora al menos 4 (cada ángulo de su casa) para irse a casa.
 - Incluso si está en casa, haga un anuncio a través del teclado de alerta cuando alguien abre una ventana, puerta exterior o ventana ciega.
-
 ## Recuerde: usted es responsabilidad exclusiva de la seguridad de la propiedad.Siga la ley, considere este nodo de estilo KNX solo con ayuda de automatización, confiando únicamente en equipos de automatización certificados, mecánicos o electrónicamente fijos.Considere su seguridad.Piense en que algo puede ser problemático o fallado, así que tenga una copia de seguridad y, en aras de los riesgos de curación y seguridad, tenga una respaldo de doble seguridad.¡Solo de esta manera puedes disfrutar de la vida con la ayuda y la diversión de la automatización del hogar!

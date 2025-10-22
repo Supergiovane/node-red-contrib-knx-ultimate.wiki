@@ -1,7 +1,7 @@
 🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Tapdial) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Tapdial) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Tapdial) | [FR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/fr-HUE+Tapdial) | [ES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/es-HUE+Tapdial) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Tapdial)
 <!-- NAV START -->
 Navigazione: [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Home)
-Panoramica: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-FAQ-Troubleshoot) • [Sicurezza](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SECURITY) • [Docs: Barra lingue](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Docs-Language-Bar)
+Panoramica: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-FAQ-Troubleshoot) • [Sicurezza](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SECURITY)
 Nodo KNX Dispositivo: [Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Gateway-configuration) • [Dispositivo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-KNX+Node+Configuration) • [Protezioni](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Protections)
 Altri Nodi KNX: [Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SceneController-Configuration) • [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-WatchDog-Configuration) • [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Logger-Configuration) • [Global Context](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-GlobalVariable) • [Alerter](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Alerter-Configuration) • [Controllo Carico](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-LoadControl-Configuration) • [Viewer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-knxUltimateViewer) • [Auto Responder](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-KNXAutoResponder) • [Traduttore HA](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HATranslator) • [IoT Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-IoT-Bridge-Configuration)
 HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Bridge+configuration) • [Luce](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Light) • [Batteria](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Battery) • [Pulsante](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Button) • [Contatto](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Contact+sensor) • [Aggiornamento SW](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Device+software+update) • [Sensore Luce](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Light+sensor) • [Movimento](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Motion) • [Scena](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Tapdial) • [Temperatura](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Temperature+sensor) • [Connettività Zigbee](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Zigbee+connectivity)
@@ -9,33 +9,23 @@ Esempi: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/w
 Contribuisci alla Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Manage-Wiki)
 <!-- NAV END -->
 ---
-
 **HUE TAP COMPLIO** Il nodo mappa il servizio di rotazione di tap compositura su KNX e invia l'evento HUE originale al processo rosso nodo.Dopo aver accoppiato un nuovo dispositivo, fare clic sull'icona di aggiornamento accanto al campo del dispositivo.
-
 Tab ###
-
 - **Mappatura** - Selezionare l'indirizzo del gruppo KNX e DPT corrispondente all'evento di rotazione, supportando DPT 3.007, 5.001, 232.600.
 - **Comportamento** - Controlla se viene visualizzato il pin di uscita rosso -rosso.Quando il gateway KNX non è configurato, il pin rimane abilitato in modo che gli eventi continuino ad immettere il processo.
-
 ### impostazioni generali
-
 | Proprietà | Descrizione |
 |-|-|
 | KNX GW | KNX Gateway per il completamento automatico GA.|
 | Bridge Hue | Hue Bridge fornisce il ponte Hue di Tap Dial. |
 | Quadrante tocco di tonalità |Dispositivo a manopola (supporta il completamento automatico; pulsante Aggiorna per re-elenco).|
-
 Scheda di mappatura ###
-
 | Proprietà | Descrizione |
 |-|-|
 | Rotante ga | Indirizzo del gruppo KNX che riceve eventi di rotazione (supporta DPT 3.007, 5.001, 232.600). |
 | Nome | Descrizione Nome di Ga. |
-
 ### Produzione
-
 |#| Porta | Payload |
 |-|-|-|-|
 | 1 | Output standard | `msg.payload` (oggetto) Evento di tonalità originale generato da tap compositura. |
-
 > ℹ️ I controlli relativi a KNX verranno visualizzati solo dopo aver selezionato il gateway KNX;La scheda di mappatura rimarrà nascosta fino a quando non saranno configurati sia il ponte Hue che il gateway KNX.

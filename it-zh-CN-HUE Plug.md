@@ -1,7 +1,7 @@
 🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Plug) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Plug) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Plug) | [FR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/fr-HUE+Plug) | [ES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/es-HUE+Plug) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Plug)
 <!-- NAV START -->
 Navigazione: [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Home)
-Panoramica: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-FAQ-Troubleshoot) • [Sicurezza](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SECURITY) • [Docs: Barra lingue](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Docs-Language-Bar)
+Panoramica: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-FAQ-Troubleshoot) • [Sicurezza](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SECURITY)
 Nodo KNX Dispositivo: [Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Gateway-configuration) • [Dispositivo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-KNX+Node+Configuration) • [Protezioni](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Protections)
 Altri Nodi KNX: [Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SceneController-Configuration) • [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-WatchDog-Configuration) • [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Logger-Configuration) • [Global Context](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-GlobalVariable) • [Alerter](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Alerter-Configuration) • [Controllo Carico](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-LoadControl-Configuration) • [Viewer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-knxUltimateViewer) • [Auto Responder](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-KNXAutoResponder) • [Traduttore HA](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HATranslator) • [IoT Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-IoT-Bridge-Configuration)
 HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Bridge+configuration) • [Luce](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Light) • [Batteria](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Battery) • [Pulsante](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Button) • [Contatto](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Contact+sensor) • [Aggiornamento SW](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Device+software+update) • [Sensore Luce](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Light+sensor) • [Movimento](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Motion) • [Scena](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Tapdial) • [Temperatura](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Temperature+sensor) • [Connettività Zigbee](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Zigbee+connectivity)
@@ -9,19 +9,13 @@ Esempi: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/w
 Contribuisci alla Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Manage-Wiki)
 <!-- NAV END -->
 ---
-
 # Presa / spina Hue
-
 Panoramica ##
-
 Il nodo plug Hue maps Philips Hue Smart Sockets to KNX Group Indirizzati da implementare:
-
 - Controllo on/off sul bus;
 - Feedback di stato dalla piattaforma Hue;
 - Monitoraggio opzionale `Power_state` (ON/STANDBY).
-
 ## configurazione
-
 |Fields | Descrizione |
 |-|-|
 | KNX GW | Gateway KNX usati |
@@ -32,20 +26,13 @@ Il nodo plug Hue maps Philips Hue Smart Sockets to KNX Group Indirizzati da impl
 | Stato di potere | Indirizzo di gruppo opzionale per la mappatura della tonalità `power_state` |
 | Leggi lo stato all'avvio | Invia immediatamente lo stato corrente durante la distribuzione |
 | Pin | Abilita il pin di ingresso/output rosso nodo per controllo avanzato o inoltro eventi |
-
 Consigli ## KNX
-
 - Si consiglia di controllo e stato per utilizzare DPT 1.xxx.
 - `power_state` può essere mappato su un valore booleano (true = on, false = standby) o utilizzare la classe di testo dpt per visualizzare la stringa originale.
 - Quando viene ricevuto una lettura KNX (`GroupValue_Read`), il nodo ritorna allo stato della tonalità memorizzata nella cache.
-
 ## integrazione del flusso
-
 Quando i pin sono abilitati:
-
 - **Input** : Invia payload Hue v2 (come `{on: {on: true}}`).
 - **output** : output `{payload, on, power_state, rawevent}` ogni volta che evento Hue.
-
 ## API HUE
-
 Il nodo chiama `/risorsa/plug/{id}`.I flussi di eventi HUE vengono utilizzati per acquisire i cambiamenti dello stato e sincronizzare a KNX.

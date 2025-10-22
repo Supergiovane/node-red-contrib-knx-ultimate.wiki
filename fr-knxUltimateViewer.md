@@ -1,7 +1,7 @@
 🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-knxUltimateViewer) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-knxUltimateViewer) | [FR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/fr-knxUltimateViewer) | [ES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/es-knxUltimateViewer) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-knxUltimateViewer)
 <!-- NAV START -->
 Navigation: [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Home)
-Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY) • [Docs: Language bar](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Docs-Language-Bar)
+Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY)
 KNX Device: [Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration) • [Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX+Node+Configuration) • [Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 Other KNX Nodes: [Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration) • [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/WatchDog-Configuration) • [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration) • [Global Context](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable) • [Alerter](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration) • [Load Control](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration) • [Viewer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) • [Auto Responder](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNXAutoResponder) • [HA Translator](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HATranslator) • [IoT Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/IoT-Bridge-Configuration)
 HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Bridge+configuration) • [Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light) • [Battery](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Battery) • [Button](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Button) • [Contact](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Contact+sensor) • [Device SW update](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Device+software+update) • [Light sensor](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light+sensor) • [Motion](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Motion) • [Scene](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Tapdial) • [Temperature](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Temperature+sensor) • [Zigbee connectivity](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Zigbee+connectivity)
@@ -9,20 +9,15 @@ Samples: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/
 Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Manage-Wiki)
 <!-- NAV END -->
 ---
-
 <p> Ce nœud fonctionne en conjonction avec le nœud de modèle de modèle de tableau de bord rouge du nœud.<br />
 Affichez toutes les adresses de groupe et leurs valeurs dans un widget de tableau de bord.<br />
 </p>
-
 # Nœud de la visionneuse KNX
-
 | Propriété | Description |
 |-|-|
 |Passerelle |La passerelle KNX.|
 |Nom |Le nom du nœud.|
-
 # Broches de sortie
-
 1. Adresses du groupe de tableau de bord
 : Télélé utile (HTML): Connectez-le directement avec le nœud d'interface utilisateur du modèle.Il crée une table avec toutes les adresses de groupe et leur
 valeurs.
@@ -31,27 +26,17 @@ valeurs.
 3. Fitre de télégrammes de tableau de bord
 : Télélé utile (HTML): Connectez-le directement avec le nœud d'interface utilisateur du modèle.Il crée une table avec la file d'attente de transmission KNX pour
 Surveillance de la congestion des bus.
-
 # ÉCHANTILLON
-
 width = "90%"> <br />
-
 Dans cet exemple, vous pouvez voir comment fonctionne le spectateur. <Br />
 Mettez simplement un nœud de la visionneuse dans votre flux et attachez un nœud d'interface utilisateur de modèle. <Br />
 Le nœud **modèle** (Template du tableau de bord UI) contient le texte par défaut: <br />```
-
 <div ng-bind-html="msg.payload"></div>
-
 ```La sortie est quelque chose comme suit: <br />
-
 width = "90%"> <br />
-
 <br />
-
 **Copiez ce code et collez-le dans votre flux**
-
 > Ajustez les nœuds en fonction de votre configuration````json
-
 [{"id":"6736561775d8ee88","type":"knxUltimateViewer","z":"54c299048a6c5b6b","server":"a01c5d80.1bbb78","name":"KNXViewer","x":260,"y":240,"wires":[["b239b31adb87d250"],["aafd0f4cde22f225"]]},{"id":"b239b31adb87d250","type":"ui_template","z":"54c299048a6c5b6b","group":"6cbdc633e478e65a","name":"","order":0,"width":"12","height":"6","format":"
 <div ng-bind-html=\"msg.payload\"></div>
 ","storeOutMessages":true,"fwdInMessages":true,"resendOnRefresh":true,"templateScope":"local","x":460,"y":220,"wires":[[]]},{"id":"7fe6d46036fe5fc2","type":"comment","z":"54c299048a6c5b6b","name":"KNX
@@ -447,5 +432,4 @@ taverna\"\t\"3/0/25\"\t\"\"\t\"\"\t\"\"\t\"DPST-1-1\"\t\"Auto\"\n\"_Pala soggior
     Corlo\"\t\"4/2/11\"\t\"\"\t\"\"\t\"\"\t\"DPST-232-600\"\t\"Auto\"\n","KNXEthInterface":"Auto","KNXEthInterfaceManuallyInput":"","statusDisplayLastUpdate":true,"statusDisplayDeviceNameWhenALL":true,"statusDisplayDataPoint":false,"stopETSImportIfNoDatapoint":"fake","loglevel":"warn","name":"Enertex
     Unicast","localEchoInTunneling":true,"delaybetweentelegrams":"50","delaybetweentelegramsfurtherdelayREAD":"1","ignoreTelegramsWithRepeatedFlag":true,"keyringFileXML":"","autoReconnect":"yes"},{"id":"6cbdc633e478e65a","type":"ui_group","name":"KNX-Ultimate
     Viewer","tab":"02c465fe930c0e1c","order":1,"disp":true,"width":"12","collapse":false},{"id":"02c465fe930c0e1c","type":"ui_tab","name":"Home","icon":"dashboard","disabled":false,"hidden":false}]
-
     ````` ''

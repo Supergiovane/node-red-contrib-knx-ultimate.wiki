@@ -1,7 +1,7 @@
 🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Device+software+update) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Device+software+update) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Device+software+update) | [FR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/fr-HUE+Device+software+update) | [ES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/es-HUE+Device+software+update) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Device+software+update)
 <!-- NAV START -->
 Navigation: [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Home)
-Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY) • [Docs: Language bar](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Docs-Language-Bar)
+Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY)
 KNX Device: [Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration) • [Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX+Node+Configuration) • [Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 Other KNX Nodes: [Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration) • [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/WatchDog-Configuration) • [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration) • [Global Context](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable) • [Alerter](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration) • [Load Control](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration) • [Viewer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) • [Auto Responder](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNXAutoResponder) • [HA Translator](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HATranslator) • [IoT Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/IoT-Bridge-Configuration)
 HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Bridge+configuration) • [Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light) • [Battery](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Battery) • [Button](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Button) • [Contact](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Contact+sensor) • [Device SW update](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Device+software+update) • [Light sensor](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light+sensor) • [Motion](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Motion) • [Scene](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Tapdial) • [Temperature](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Temperature+sensor) • [Zigbee connectivity](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Zigbee+connectivity)
@@ -9,27 +9,21 @@ Samples: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/
 Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Manage-Wiki)
 <!-- NAV END -->
 ---
-
 <p> Ce nœud surveille l'état de mise à jour du logiciel du périphérique Hue et le publie à KNX.</p>
-
 Commencez à taper le nom ou l'adresse de groupe du périphérique KNX dans le champ GA, et les appareils disponibles commencent à afficher
 Vous tapez.
-
 **Général**
 | Propriétés | Description |
 |-|-|
 | KNX GW | Sélectionnez le portail KNX à utiliser |
 | Hua Bridge | Sélectionnez le pont de ton à utiliser |
 | Dispositif Hue | Dispositif de teinte à surveiller (assureur automatique) |
-
 **Mappage**
 | Propriétés | Description |
 |-|-|
 | Statut | Adresse du groupe KNX pour le mappage des mises à jour du logiciel: _true_ Disponible / préparation / installation, sinon _false_ |
 | Lire l'état au démarrage | Lire et publier sur KNX pendant le démarrage / reconnexion (par défaut "Oui") |
-
 ### Sortir
-
 1. Sortie standard
 : charge utile (booléen): mettent à jour le drapeau.
 : Status (String): **Non \ _update, Update \ _Pending, Ready \ _To \ _install, Installation** .

@@ -1,7 +1,7 @@
 🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Home) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Home) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Home) | [FR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/fr-Home) | [ES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/es-Home) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-Home)
 <!-- NAV START -->
 Navigazione: [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Home)
-Panoramica: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-FAQ-Troubleshoot) • [Sicurezza](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SECURITY) • [Docs: Barra lingue](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Docs-Language-Bar)
+Panoramica: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-FAQ-Troubleshoot) • [Sicurezza](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SECURITY)
 Nodo KNX Dispositivo: [Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Gateway-configuration) • [Dispositivo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-KNX+Node+Configuration) • [Protezioni](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Protections)
 Altri Nodi KNX: [Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SceneController-Configuration) • [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-WatchDog-Configuration) • [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Logger-Configuration) • [Global Context](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-GlobalVariable) • [Alerter](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Alerter-Configuration) • [Controllo Carico](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-LoadControl-Configuration) • [Viewer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-knxUltimateViewer) • [Auto Responder](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-KNXAutoResponder) • [Traduttore HA](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HATranslator) • [IoT Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-IoT-Bridge-Configuration)
 HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Bridge+configuration) • [Luce](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Light) • [Batteria](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Battery) • [Pulsante](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Button) • [Contatto](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Contact+sensor) • [Aggiornamento SW](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Device+software+update) • [Sensore Luce](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Light+sensor) • [Movimento](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Motion) • [Scena](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Tapdial) • [Temperatura](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Temperature+sensor) • [Connettività Zigbee](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Zigbee+connectivity)
@@ -9,16 +9,11 @@ Esempi: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/w
 Contribuisci alla Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Manage-Wiki)
 <!-- NAV END -->
 ---
-
 <h1> <p align = 'Center'> knx ultimate - cinese semplificato </p> </h1>
-
 Benvenuti nella documentazione cinese Ultimate KNX.
-
 - Utilizzare la barra laterale per accedere ai nodi KNX, nodi di tonalità, esempi e guide.
 - Se la pagina non ha ancora una cultura cinese, puoi fare riferimento al testo inglese originale.
-
 Contenuto principale
-
 - KNX: configurazione del gateway, nodo del dispositivo, protezione, registro
 - Hue: ponte, luce, scena, vari sensori (movimento/contatto/luce/temperatura), composizione del tap, ecc.
 - Esempi: switch, Dimming, RGB/HSV, Integrazione (Assistente di casa, Alexa, Google)

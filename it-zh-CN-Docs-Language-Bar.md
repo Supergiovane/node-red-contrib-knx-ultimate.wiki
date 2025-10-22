@@ -1,7 +1,7 @@
 🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Docs-Language-Bar) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Docs-Language-Bar) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Docs-Language-Bar) | [FR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/fr-Docs-Language-Bar) | [ES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/es-Docs-Language-Bar) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-Docs-Language-Bar)
 <!-- NAV START -->
 Navigazione: [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Home)
-Panoramica: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-FAQ-Troubleshoot) • [Sicurezza](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SECURITY) • [Docs: Barra lingue](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Docs-Language-Bar)
+Panoramica: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-FAQ-Troubleshoot) • [Sicurezza](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SECURITY)
 Nodo KNX Dispositivo: [Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Gateway-configuration) • [Dispositivo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-KNX+Node+Configuration) • [Protezioni](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Protections)
 Altri Nodi KNX: [Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-SceneController-Configuration) • [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-WatchDog-Configuration) • [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Logger-Configuration) • [Global Context](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-GlobalVariable) • [Alerter](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Alerter-Configuration) • [Controllo Carico](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-LoadControl-Configuration) • [Viewer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-knxUltimateViewer) • [Auto Responder](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-KNXAutoResponder) • [Traduttore HA](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HATranslator) • [IoT Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-IoT-Bridge-Configuration)
 HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Bridge+configuration) • [Luce](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Light) • [Batteria](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Battery) • [Pulsante](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Button) • [Contatto](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Contact+sensor) • [Aggiornamento SW](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Device+software+update) • [Sensore Luce](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Light+sensor) • [Movimento](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Motion) • [Scena](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Tapdial) • [Temperatura](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Temperature+sensor) • [Connettività Zigbee](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Zigbee+connectivity)
@@ -9,33 +9,23 @@ Esempi: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/w
 Contribuisci alla Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Manage-Wiki)
 <!-- NAV END -->
 ---
-
 <h1> <P align = 'Center'> Barra linguistica wiki - Come </p> </h1>
-
 Utilizzare questa modalità per aggiungere interruttori linguistici alla pagina wiki e mantenere una denominazione coerente nella traduzione.
-
 guida
-
 -Nome file: pagina di base, quindi prefissi per altre lingue: `` it- ', `de-,` zh-cn-- (per esempio, `` hue light.md.md \ `, it-hue light.md' ').
 - Prima riga (richiesta): aggiungi la barra linguistica con l'icona della Terra e collega a quattro varianti.
 -Segmentar: Aggiungi `---` Nella riga successiva, quindi la riga vuota, quindi il contenuto della pagina.
 - Link: usa l'URL wiki assoluto.Cambia spazio in '+`+` in URL
 - Nuova pagina: se non hai tradotto, è possibile mantenere temporaneamente la pagina en;Aggiungi altri file quando sei pronto.
-
 Frammento
-
 - Posizionarlo nella parte superiore di ogni pagina, sostituendo il "titolo della pagina" con il nome del file wiki senza estensione:
 - `🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Page+Title) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Page+Title) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Page+Title) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-Page+Title)`
 -`---`
-
 Incontro
-
 - Pagina del nodo Hue: le parti dovrebbero seguire \ `\` germal ', \ `\` \ `mappa', 'uptuffs', \`
 - Usa notazione DPT coerente (ad es. `Dpt 3.007`,` dpt 5.001`, `dpt 9.001`).
 - Mantieni il nome del prodotto e il marchio invariati (ad es. Hue, KNX).
-
 Manutentore
-
 - Verifica tutte le pagine: \ `npm run wiki: validate '
 - Barra linguistica fissa automatica per URL assoluto: \ `npm run wiki: fix-langbar \` \ `
 - Nota: le pagine sotto `_sidebar.md`, '\ _footer.md \`, \ `\` campioni/' sono escluse dalla verifica.

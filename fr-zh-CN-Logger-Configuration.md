@@ -1,7 +1,7 @@
 🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-Logger-Configuration) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-Logger-Configuration) | [FR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/fr-Logger-Configuration) | [ES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/es-Logger-Configuration) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-Logger-Configuration)
 <!-- NAV START -->
 Navigation: [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Home)
-Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY) • [Docs: Language bar](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Docs-Language-Bar)
+Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY)
 KNX Device: [Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration) • [Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX+Node+Configuration) • [Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 Other KNX Nodes: [Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration) • [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/WatchDog-Configuration) • [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration) • [Global Context](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable) • [Alerter](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration) • [Load Control](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration) • [Viewer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) • [Auto Responder](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNXAutoResponder) • [HA Translator](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HATranslator) • [IoT Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/IoT-Bridge-Configuration)
 HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Bridge+configuration) • [Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light) • [Battery](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Battery) • [Button](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Button) • [Contact](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Contact+sensor) • [Device SW update](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Device+software+update) • [Light sensor](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light+sensor) • [Motion](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Motion) • [Scene](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Tapdial) • [Temperature](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Temperature+sensor) • [Zigbee connectivity](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Zigbee+connectivity)
@@ -9,51 +9,36 @@ Samples: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/
 Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Manage-Wiki)
 <!-- NAV END -->
 ---
-
-
 # Logger (journal)
-
 Le nœud d'enregistrement enregistre tous les messages et publie un fichier XML compatible avec ETS Bus Monitor.
-
 Vous pouvez l'enregistrer sur le disque avec le nœud de fichier, ou l'envoyer à FTP, etc.Ce fichier peut être utilisé dans ETS pour diagnostiquer ou lire des messages.
 Ce nœud peut également compter le nombre de messages (par seconde ou intervalle personnalisé).<br/> <a href = "https://github.com/supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-sample" Target = "_ Blank"> L'exemple est ici </a>
-
 ## installation
-
 | Propriétés | Description |
 |-|-|
 | Passerelle | KNX Gateway. |
 | Sujet | Le sujet du nœud. |
 | Nom | Nom du nœud. |
-
 ## fichiers de diagnostic de bus compatibles ETS
-
 |Propriétés |Description |
 |-|-|
 | Timer de démarrage automatique | Démarrez automatiquement la minuterie lors du déploiement ou du démarrage.|
 | Sortir de nouveaux XML chaque (en minutes) | Combien de minutes la sortie XML compatible ETS?|
 | Nombre maximum de lignes dans XML (0 = aucune limite) | Le nombre maximal de lignes de XML dans cette fenêtre temporelle; 0 signifie aucune limite.|
-
 ## compteur de messages KNX
-
 | Propriétés | Description |
 |-|-|
 | Timer de démarrage automatique | Démarrez automatiquement la minuterie lors du déploiement ou du démarrage.|
 | Intervalle de comptage (en quelques secondes) | L'intervalle pour la sortie du compte dans le processus en secondes.|
-
 ---
-
 #NODE SORTIE
-
 **broche 1: ETS compatible XML**
-
 Utilisez le nœud de fichier pour enregistrer `msg.payload`, ou envoyez-le à FTP, etc.```javascript
 msg = {
   topic: "MyLogger",
   payload: "CommunicationLog xmlns=http://knx.org/xml/telegrams/01 Telegram Timestamp=2020-03-27T07:32:39.470Z Service=L_Data.ind...." // XML 字符串
 }
 ``` **PIN 2: Nombre de messages KNX**
-
 Sortie par cycle de comptage:```javascript
 msg = {
   topic: "",
@@ -62,11 +47,8 @@ msg = {
   currentTime: "25/10/2021, 11:11:44"
 }
 ```---
-
 # Entrez le message (entrée)
-
 Contrôle XML compatible ETS
-
 **Démarrer la minuterie** ```javascript
 msg.etsstarttimer = true; return msg;
 ``` **Stop Timer** ```javascript
@@ -75,7 +57,6 @@ msg.etsstarttimer = false; return msg;
 // 立刻输出 XML；若计时器在运行，则一并重启
 msg.etsoutputnow = true; return msg;
 ```Counter Control Control
-
 **Démarrer la minuterie** ```javascript
 msg.telegramcounterstarttimer = true; return msg;
 ``` **Stop Timer** ```javascript
@@ -83,5 +64,4 @@ msg.telegramcounterstarttimer = false; return msg;
 ``` **Compte de sortie immédiatement** ```javascript
 msg.telegramcounteroutputnow = true; return msg;
 ```## Voir
-
 - [Exemple d'enregistreur](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample)

@@ -1,7 +1,7 @@
 🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX+Node+Configuration) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-KNX+Node+Configuration) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-KNX+Node+Configuration) | [FR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/fr-KNX+Node+Configuration) | [ES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/es-KNX+Node+Configuration) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-KNX+Node+Configuration)
 <!-- NAV START -->
 Navigation: [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Home)
-Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY) • [Docs: Language bar](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Docs-Language-Bar)
+Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY)
 KNX Device: [Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration) • [Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX+Node+Configuration) • [Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 Other KNX Nodes: [Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration) • [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/WatchDog-Configuration) • [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration) • [Global Context](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable) • [Alerter](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration) • [Load Control](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration) • [Viewer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) • [Auto Responder](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNXAutoResponder) • [HA Translator](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HATranslator) • [IoT Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/IoT-Bridge-Configuration)
 HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Bridge+configuration) • [Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light) • [Battery](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Battery) • [Button](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Button) • [Contact](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Contact+sensor) • [Device SW update](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Device+software+update) • [Light sensor](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light+sensor) • [Motion](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Motion) • [Scene](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Tapdial) • [Temperature](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Temperature+sensor) • [Zigbee connectivity](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Zigbee+connectivity)
@@ -9,15 +9,10 @@ Samples: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/
 Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Manage-Wiki)
 <!-- NAV END -->
 ---
-
 <
-
 ## Configuración del nodo de dispositivo KNX
-
 Este nodo se utiliza para controlar la dirección del grupo KNX y es el nodo más utilizado.
-
 [<i class="fa fa-código"> </i> Por favor, vea aquí para un ejemplo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
-
 **Configuración**
 | Propiedades | Descripción |
 |-|-|
@@ -25,12 +20,9 @@ Este nodo se utiliza para controlar la dirección del grupo KNX y es el nodo má
 | Tipo GA | Tipo de dirección de grupo. Predeterminado **3 -Hierarquía ** (puede ingresar la dirección o nombre de grupo de nivel tres si se importa ETS);**Global ** Leer de variables globales en el inicio;**flujo ** Leer en el alcance del proceso;**$ Env Variable ** Leer de las variables de entorno;**Modo general (escuche todas las direcciones de grupo)** Responda a todo el gas. |
 |ADR DE GRUPO. | Dirección de grupo para controlar. Si se ha importado ETS, puede ingresar directamente el nombre del dispositivo para que coincida. También puede dejarlo en blanco y luego configurarlo ingresando el mensaje `msg.setconfig`. |
 | DataPoint | DataPoint asociado con el nodo. |
-
 <br/>
 <br/>
-
 ## Pestaña Opciones avanzadas
-
 | Propiedades |Descripción |
 |-|-|
 || **General** |
@@ -47,21 +39,15 @@ Este nodo se utiliza para controlar la dirección del grupo KNX y es el nodo má
 | Respuesta Mensaje de respuesta |Salida al proceso cuando se recibe el mensaje de respuesta. |
 | Respuesta para leer mensaje |Salida al proceso cuando se recibe el mensaje de lectura (se utiliza para personalizar el valor de retorno).|
 | Multiplicar/decimales/negativos | Escala numérica, redondeo, procesamiento de valor decimal y negativo (solo numérico).|
-
 <br/>
 <br/>
-
 ## Función Tab Knx
-
 Puede usar JavaScript para personalizar: procesar la lógica para los mensajes de entrada del proceso y los mensajes enviados al bus.El editor proporciona varios objetos/funciones para leer los valores de cualquier GA: DPT no se puede especificar al importar ETS, y DPT debe especificarse si no se importa.
 El script se ejecuta cada vez que se recibe un mensaje de entrada o mensaje de bus.Cuando está habilitado, el nombre del nodo se mostrará "f (x)".
-
 | Propiedades | Descripción |
 |-|-|
 | Buscar ga | Disponible solo cuando se ha importado ETS: ingrese y seleccione GA, y pegue el campo completo en `getGavalue '.|
-
 ### Objetos/funciones disponibles
-
 | Objeto/función | Descripción |
 |-|-|
 | `Msg` | Objeto de mensaje actual. |
@@ -70,12 +56,10 @@ El script se ejecuta cada vez que se recibe un mensaje de entrada o mensaje de b
 | `Self (valor)` | Establezca el valor del nodo actual y envíelo al bus (tenga en cuenta el bucle). |
 | `toggle ()` | Alterne el valor actual y envíe al bus. |
 | `node`,` rojo`, `return (msg)` | Objeto de nodo, objeto rojo, mensaje de retorno para continuar fluyendo. |
-
 ### Ejemplo (proceso → bus)```javascript
 const statusGA = getGAValue('0/0/09','1.001');
 if (msg.payload !== statusGA){ return msg; } else { return; }
 ```
-
 ```javascript
 if (msg.payload){
   setGAValue('0/1/8', true)
@@ -86,26 +70,20 @@ return msg;
 msg.externalTemperature = getGAValue('0/0/10'); // 未导入 ETS：getGAValue('0/0/10','9.001')
 return msg;
 ```
-
 ```javascript
 if (msg.payload === false && getGAValue('0/0/11','1.001') === false){ return; } else { return msg; }
 ```### entradas
-
 **Destino (cadena) ** : Dirección de grupo de capa 3, como `1/1/0`.**carga útil (cualquiera) ** : el valor que se enviará.**Event (String) ** : `GroupValue_Write` /` GroupValue_Response` / `update_nowrite` (solo actualizar valores internos, no enviar).**ReadStatus (boolean) ** : Inicie una lectura al autobús.**dpt (cadena) ** : como `1.001`.**Writeraw (buffer) ** ,**bitlenght (int) ** : Enviar bruto, `bitlenght` es la longitud de bits.**ResetrBe (booleano) ** : Restablecer filtrado interno de RBE.**SetConfig (JSON)** : Modifique el GA y el DPT del nodo a través de un mensaje.
-
 ### Detalles de SetConfig```javascript
 var config= { setGroupAddress: "0/1/2", setDPT: "1.001" };
 msg.setConfig = config; return msg;
 ```
-
 ```javascript
 var config= { setGroupAddress: "0/1/2", setDPT: "auto" };
 msg.setConfig = config; return msg;
 ```### salidas
-
 1. Salida estándar: `carga útil 'en PIN1.
 2. Error: `Error` en PIN2 (error detallado).
-
 ### Ejemplo de mensaje de salida```json
 msg = {
   topic: "0/1/2",
@@ -133,29 +111,17 @@ msg = {
   }
 }
 ```---
-
 # Mensaje de flujo de entrada
-
 ## Control de dispositivos KNX
-
 El nodo enviará mensajes desde el proceso al bus KNX;Cuando llegue un mensaje, también se emitirá al proceso.A excepción de la 'carga útil', las siguientes propiedades son opcionales.
-
 **Msg. Destinación ** : Por ejemplo `0/0/1`.**msg.payload ** : como `verdadero/falso/21/" hola "`.**msg.event** : `Write`/` Response`/`update_nowrite`.Cuando `update_nowrite`, todos los nodos con el mismo GA emiten un mensaje que contiene` Evento: 'update_nowrite' 'al proceso.
-
 Utilice `msg.readstatus = true` cuando" lea ".
-
 **msg.readstatus = true ** : inicie una lectura al bus.**msg.dpt ** : por ejemplo `1.001` (también acepta` 9`, `9" `,` "dpt9.001" `).**msg.writeraw ** ,**msg.bitlenght ** : enviar raw; El conjunto DPT en el nodo será ignorado.**msg.resetrbe = true** : restablecer el filtrado RBE.
-
 ## modificar la configuración a través del mensaje
-
 [Consulte aquí para la página de ejemplo](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
-
 ---
-
 # Empiece rápidamente (rápido cómo hacerlo)
-
 Ver más ejemplos: [SampleSeshome](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-SamplesHome)
-
 **Abra la luz** ```javascript
 msg.payload = true; return msg;
 ``` **ABLEZA ABSOLUTA** ```javascript

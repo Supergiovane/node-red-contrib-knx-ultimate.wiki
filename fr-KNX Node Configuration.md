@@ -1,23 +1,17 @@
 🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX+Node+Configuration) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-KNX+Node+Configuration) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-KNX+Node+Configuration) | [FR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/fr-KNX+Node+Configuration) | [ES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/es-KNX+Node+Configuration) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-KNX+Node+Configuration)
 <!-- NAV START -->
 Navigation: [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Home)
-Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY) • [Docs: Language bar](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Docs-Language-Bar)
+Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY)
 KNX Device: [Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration) • [Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX+Node+Configuration) • [Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 Other KNX Nodes: [Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration) • [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/WatchDog-Configuration) • [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration) • [Global Context](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable) • [Alerter](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration) • [Load Control](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration) • [Viewer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) • [Auto Responder](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNXAutoResponder) • [HA Translator](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HATranslator) • [IoT Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/IoT-Bridge-Configuration)
 HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Bridge+configuration) • [Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light) • [Battery](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Battery) • [Button](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Button) • [Contact](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Contact+sensor) • [Device SW update](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Device+software+update) • [Light sensor](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light+sensor) • [Motion](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Motion) • [Scene](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Tapdial) • [Temperature](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Temperature+sensor) • [Zigbee connectivity](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Zigbee+connectivity)
 Samples: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Sample) • [Switch Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Switch-light) • [Dimming](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Dimming) • [RGB color](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---RGB-Color) • [RGBW color + White](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---RGBW-Color-plus-White) • [Command a scene actuator](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Control-a-scene-actuator) • [Datapoint 213.x 4x Setpoint](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DPT213) • [Datapoint 222.x 3x Setpoint](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DPT222) • [Datapoint 237.x DALI diags](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DPT237) • [Datapoint 2.x 1 bit proprity](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DPT2) • [Datapoint 22.x RCHH Status](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DPT22) • [Datetime to BUS](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---DateTime-to-BUS) • [Read Status](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Read-value-from-Device) • [Virtual Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Virtual-Device) • [Subtype decoded](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Subtype) • [Alexa](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Alexa) • [Apple Homekit](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Apple-Homekit) • [Google Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---Google-Assistant) • [Switch on/off POE port of Unifi switch](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---UnifiPOE) • [Set configuration by msg](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample-setConfig) • [Scene Controller node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-Scene-Node) • [WatchDog node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog) • [Global Context node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleGlobalContextNode) • [Alerter node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleAlerter) • [Load control node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SampleLoadControl) • [Viewer node](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) • [MySQL, InfluxDB, MQTT Sample](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Sample-KNX2MQTT-KNX2MySQL-KNX2InfluxDB)
 Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Manage-Wiki)
 <!-- NAV END -->
-
 ---
-
-
 ## Paramètres de nœud de périphérique KNX-ultimate
-
 <p> Ce nœud vous permet de contrôler une adresse de groupe KNX, c'est le nœud le plus utilisé.
-
 [<i class="fa fa-code"> </i> Ici, vous trouverez quelques échantillons](https://github.com/supergiovane/node-red-contrib-knx-ultimate/wiki/-Sampleshome)
-
 **Configuration**
 | Propriété | Description |
 |-|-|
@@ -25,28 +19,20 @@ Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-
 | Liste déroulante de type GA | Le type d'adresse de groupe. **3 niveaux ** est la valeur par défaut, où vous pouvez saisir l'adresse du groupe de niveau _3 ou le nom d'adresse _group (si vous avez téléchargé le fichier ETS), ou**global ** , pour lire le GA au démarrage à partir d'une variable globale, ou**flux ** qui font la même chose que le _Global_, mais au niveau du flux. Sélectionnez**$ Env Variable ** Pour lire l'adresse de groupe à partir d'une variable d'environnement. Sélectionnez**Mode universel (écoutez toutes les adresses de groupe)** pour réagir à toutes les adresses de groupe. |
 | Groupe addr. | L'adresse du groupe KNX que vous souhaitez contrôler. Si vous avez importé le fichier d'adresses du groupe ETS, vous pouvez simplement commencer à saisir le nom de votre appareil. Vous pouvez le laisser vide si vous souhaitez le définir avec le message d'entrée _msg.setConfig_. |
 | DataPoint | Le point de données appartenant à votre nœud. |
-
 <br/>
 <br/>
-
 ### Bouton de commande manuelle
-
 L’éditeur peut afficher, pour chaque nœud, un petit bouton permettant d’envoyer un télégramme KNX sans ajouter de nœud Inject supplémentaire.
-
 | Propriété | Description |
 |--|--|
 | Afficher le bouton manuel | Affiche ou masque le bouton dans l’espace de travail et dans la palette de nœuds. |
 | Action du bouton | Définit l’opération effectuée au clic. **Envoyer une lecture KNX** envoie un télégramme de lecture standard. **Basculer le booléen (écriture)** est disponible pour les datapoints 1.x et alterne les valeurs _true_/_false_. **Écrire une valeur personnalisée** envoie la valeur saisie (elle doit être compatible avec le datapoint configuré). |
 | État initial du basculement | (Datapoints booléens uniquement) Définit la valeur initiale utilisée par le mode bascule. L’état est automatiquement synchronisé avec les télégrammes reçus du BUS. |
 | Valeur personnalisée | Payload utilisé par le mode « Écrire une valeur personnalisée ». Vous pouvez saisir n’importe quel littéral JSON, par exemple `42`, `true`, `"texte"` ou `{ "red": 255 }`. |
-
 Le bouton n’est visible que si l’option est activée. En mode universel, l’action de lecture est désactivée car l’adresse de groupe ne serait pas connue.
-
 <br/>
 <br/>
-
 ## OPP OPTIONS AVANCES
-
 | Propriété | Description |
 |-|-|
 || **Propriétés générales** |
@@ -65,25 +51,18 @@ Le bouton n’est visible que si l’option est activée. En mode universel, l�
 | Multiplier | Multiplie ou divise la valeur de charge utile. Ne fonctionne que si la valeur est un nombre. |
 | Décimales | Des décimales rondes ou manipulées de quelque manière que ce soit. Ne fonctionne que si la valeur est un nombre. |
 | Négatifs | Gère les valeurs négatives. Ne fonctionne que si la valeur est un nombre. |
-
 <br/>
 <br/>
-
 Fonction ## Tab KNX
-
 Vous pouvez utiliser JavaScript pour modifier le comportement du msg d'entrée provenant du flux et du télégramme de sortie envoyé au bus KNX. \
 L'éditeur de code intégré fournit des objets et des fonctions utiles pour récupérer la valeur de toutes les adresses de groupe, à la fois avec le fichier ETS importé et sans (spécifiant le point de données). \
 Le script s'appelle à chaque fois que le nœud reçoit un msg du flux ou un télégramme du bus KNX. \
 S'il est activé, l'indication "f (x)" sera ajoutée au nom du nœud.
-
 | Propriété | Description |
 |-|-|
 | Recherche GA | C'est un assistant uniquement si le fichier ETS a été importé. Commencez à taper et sélectionnez l'adresse de groupe que vous souhaitez ajouter au code. Copiez ensuite le champ complet et collez-le dans la fonction GetGavalue. <br/> **getGavalue ('0/0/1 Table Nord Lamp')** |
-
 <br/>
-
 ### Liste d'objets et de fonctions communes que vous pouvez utiliser dans le code
-
 | Objet ou fonction | Description |
 |-|-|
 | msg (objet) | L'objet MSG actuel reçu par le nœud. |
@@ -94,12 +73,9 @@ S'il est activé, l'indication "f (x)" sera ajoutée au nom du nœud.
 | Node (objet) | L'objet nœud. |
 | Red (objet Node-Red) | L'objet rouge du nœud-rouge. |
 | return (msg) | `Retour MSG obligatoire;`, si vous souhaitez émettre le message. Sinon, l'utilisation de `retour; 'n'émettra aucun message. |
-
 ### du bus KNX à la broche de sortie du nœud
-
 Dans cet échantillon, nous enverrons le msg d'entrée au bus KNX uniquement si un autre GA a une valeur opposée. \
 Nous allons allumer la lumière uniquement si son statut GA est éteint, et vice versa.
-
 ```javascript
 const statusGA = getGAValue('0/0/09','1.001');
 if (msg.payload !== statusGA){ // "!==" means "not equal"
@@ -109,11 +85,9 @@ if (msg.payload !== statusGA){ // "!==" means "not equal"
     return;
 }
 ```
-
 Ici, si quelqu'un allume la lumière, nous allumons une autre lumière 0/1/8 et après 2 secondes, nous éteignons la lampe connectée au nœud.
-
 ```javascript
-if (msg.payload){ 
+if (msg.payload){
     setGAValue('0/1/8',true)
     setTimeout(function() {
         self(off);
@@ -121,20 +95,15 @@ if (msg.payload){
 }
 return msg;
 ```
-
 ### De KNX Bus à la broche ouput de Node
-
 Dans cet échantillon, nous émettons l'objet MSG à l'écoulement, en ajoutant la valeur d'un autre GA à la sortie msg. \
 Le msg ouput au flux aura également la température externe dans la propriété «msg.externaltemperature»
-
 ```javascript
 // The current msg contains the internal temperature in the "msg.payload" property, but we want to emit the external temperature as well.
 msg.externalTemperature = getGAValue('0/0/10'); // In case the ETS file is missing, you must specify the dpt as well: getGAValue('0/0/10','9.001')
 return msg;
 ```
-
 Dans cet autre échantillon, nous n'émettons pas de msg au flux, au cas où msg.payload et une autre valeur GA sont tous deux faux.
-
 ```javascript
 if (msg.payload === false && getGAValue('0/0/11','1.001') === false){
     // Both false, don't emit the msg to the flow.
@@ -144,26 +113,18 @@ if (msg.payload === false && getGAValue('0/0/11','1.001') === false){
     return msg;
 }
 ```
-
 <br/>
 <br/>
-
 ## onglet Échantillon de charge utile
-
 | Propriété | Description |
 |-|-|
 | Échantillon | Cela lui donnera un indice sur ce qu'il faut écrire dans un nœud de fonction externe, si vous souhaitez contrôler le nœud via un nœud de fonction Node-Red. |
-
 <br/>
 <br/>
 <br/>
-
 ### entrées
-
 <br/> ** destination (chaîne) ** : l'adresse du groupe de destination, par exemple 1/1/0. Seul le niveau 3 est autorisé. <br/>**charge utile (any) ** : La charge utile à envoyer. Peut être par exemple vrai ou faux, ou un objet. <br/>**Événement (chaîne) ** : Peut être _GroupValue \ _Write_ pour écrire le télégramme dans le bus KNX, _GroupValue \ _Response_ pour envoyer un télégramme de réponse au bus KNX, _update \ _nowrite_. _Update \ _nowrite_ envoie des rien au bus KNX, met à jour la valeur interne du nœud KNX-ultime. Ceci est utile si vous voulez seulement stocker la valeur dans le nœud et le lire plus tard avec une demande de lecture. <br/>**readStatus (boolean) ** : émettez une demande de lecture au bus KNX. Passer _true_ à chaque fois (msg.readstatus = true). <br/>**DPT (String) ** : Par exemple "1.001". Définit le point de données. <br/>**Writeraw (tampon) ** : est utilisé pour envoyer une valeur au bus KNX, en tant que tampon. Utilisez en conjonction avec _Bitlenght_. <br/>**bitlenght (int) ** : Spécifie le long du tampon _writeraw_. Utilisez en conjonction avec _WriteRaw_. <br/>**restrbe (boolean) ** : réinitialise les filtres RBE internes (_USE msg.resetrbe = true_). <br/>**SetConfig (JSON)** : Modifiez par programme l'adresse de groupe de nœuds de périphérique KNX-ultimate et DataPoint. Voir les détails.
-
 ### Détails
-
 `msg.setConfig`: Il est possible de modifier par programme la configuration du nœud KNX-ultime, en envoyant l'objet msg.setConfig au nœud.
 La nouvelle configuration sera conservée jusqu'au prochain msg.setconfig ou jusqu'à redémarrage / redéployer.
 Toutes les propriétés (_setGroupAddress_ et _setDpt_) ** sont obligatoires** .. \
@@ -188,24 +149,18 @@ var config= {
 msg.setConfig = config;
 return msg;
 ```
-
 ### sorties
-
 1. Sortie standard
    : charge utile (chaîne | numéro | objet) \ *\*: la broche 1 est la sortie standard de la commande.
-
 2. Erreurs
    : erreur (objet) \ *\*: PIN 2 contient le message d'erreur détaillé.
-
 ### Détails
-
 `msg.payload` est utilisé comme charge utile de l'adresse du groupe (la valeur d'adresse du groupe).
 Il s'agit plutôt d'un exemple de l'objet MSG complet.
-
 ```json
 msg = {
     topic: "0/1/2" // (Contains the node's topic, for example "MyTopic". If the node's topic is not set, contains the Group Address, for example "0/1/2")
-    payload: false 
+    payload: false
     previouspayload: true // Previous node payload value.
     payloadmeasureunit: "%" // Payload's measure unit.
     payloadsubtypevalue: "Start" // Subtype's decoded value, for exampe, On/Off, Ramp/NoRamp, Start/Stop, Alarm/NoAlarm
@@ -230,20 +185,15 @@ msg = {
     }
 }
 ```
-
 <br/>
-
 <br/>
 <br/> ** Exemple de charge utile** | Propriété | Description |
 |-|-|
 | Échantillon | Cela lui donnera un indice sur ce qu'il faut écrire dans un nœud de fonction externe, si vous souhaitez contrôler le nœud via un nœud de fonction Node-Red. |
-
 <br/>
 <br/>
 <br/>
-
 ### entrées
-
 : destination (chaîne) \ *\*: l'adresse du groupe de destination, par exemple le 1/1/0. Seul le niveau 3 est autorisé. \
 : charge utile (any) \ *\*: la charge utile à envoyer. Peut être par exemple vrai ou faux, ou un objet.
 : événement (String) \ *\*: peut être _GroupValue \ _Write_ pour écrire le télégramme dans le bus KNX, _GroupValue \ _Response_ pour envoyer un télégramme de réponse au bus KNX, _update \ _NowRite_. _Update \ _nowrite_ envoie des rien au bus KNX, met à jour la valeur interne du nœud KNX-ultime. Ceci est utile si vous voulez seulement stocker la valeur dans le nœud et le lire plus tard avec une demande de lecture.
@@ -253,9 +203,7 @@ msg = {
 : bitlenght (int): spécifie le long du tampon _writeraw_. Utilisez en conjonction avec _WriteRaw_.
 : ressetrbe (boolean) \ *\*: réinitialise les filtres RBE internes (_USE msg.resetrbe = true_).
 : setConfig (JSON) \ *\*: modifier par programme l'adresse de groupe de nœuds de périphérique KNX-ultimate et le point de données. Voir les détails.
-
 ### Détails
-
 `msg.setConfig`: Il est possible de modifier par programme la configuration du nœud KNX-ultime, en envoyant l'objet msg.setConfig au nœud.
 La nouvelle configuration sera conservée jusqu'au prochain msg.setconfig ou jusqu'à redémarrage / redéployer.
 Toutes les propriétés (_setGroupAddress_ et _setDpt_) ** sont obligatoires** .. \
@@ -280,24 +228,18 @@ var config= {
 msg.setConfig = config;
 return msg;
 ```
-
 ### sorties
-
 1. Sortie standard
    : charge utile (chaîne | numéro | objet) \ *\*: la broche 1 est la sortie standard de la commande.
-
 2. Erreurs
    : erreur (objet) \ *\*: PIN 2 contient le message d'erreur détaillé.
-
 ### Détails
-
 `msg.payload` est utilisé comme charge utile de l'adresse du groupe (la valeur d'adresse du groupe).
 Il s'agit plutôt d'un exemple de l'objet MSG complet.
-
 ```json
 msg = {
     topic: "0/1/2" // (Contains the node's topic, for example "MyTopic". If the node's topic is not set, contains the Group Address, for example "0/1/2")
-    payload: false 
+    payload: false
     previouspayload: true // Previous node payload value.
     payloadmeasureunit: "%" // Payload's measure unit.
     payloadsubtypevalue: "Start" // Subtype's decoded value, for exampe, On/Off, Ramp/NoRamp, Start/Stop, Alarm/NoAlarm
@@ -321,25 +263,20 @@ msg = {
     }
 }
 ```
-
 <br/>
 <br/>
-
 ## Sortie du message de l'ensemble de nœuds comme "Mode universel (écoutez toutes les adresses de groupe)"
-
 Ici, vous avez 2 options: Importer le fichier CVS ETS ou non. <br/>
 L'importation de votre fichier ETS est la méthode <b> Aboslute suggérée </b>. Si vous importez votre fichier ETS, le nœud fera automatiquement le décodage de points de données et vous donnera également le nom de l'appareil. <br/>
 Si vous n'importez pas l'ETS, le nœud sortira le télégramme brut et il essaie également de le décoder. <br/>
-
 ```javascript
-
 msg = {
     topic: "0/1/2" // (Contains the Group Address of the incoming telegram)
     payload: false // (Automatically decoded telegram. If you've <b>not imported the ETS file</b>, the node will try to decode the telegram <b>but you can obtain an erroneus value</b>)
     payloadmeasureunit: "%" // (payload's measure unit)
     payloadsubtypevalue: "Start" // (Subtype's decoded value, for exampe, On/Off, Ramp/NoRamp, Start/Stop, Alarm/NoAlarm.)
-    devicename: "(First Floor->Dinning Room) Dinning table lamp" // (the node will output the complete path of your house, including the device name, or the node's name in case you've <b>not imported the ETS file</b> )) 
-    knx: 
+    devicename: "(First Floor->Dinning Room) Dinning table lamp" // (the node will output the complete path of your house, including the device name, or the node's name in case you've <b>not imported the ETS file</b> ))
+    knx:
         event: "GroupValue_Write" // (or "GroupValue_Response", or "GroupValue_Read")
         dpt: "1.001" // (If you've <b>not imported the ETS file</b>, this represents the datapoint used to try to decode the telegram)
         dptdesc: "Humidity" // (payload's measure unit description)
@@ -348,17 +285,11 @@ msg = {
         rawValue: buffer[1]raw // (or null, if "GroupValue_Read")
             0: 0x0 // (This is the RAW undecoded value)
     }}
- 
 ```
-
 <br/>
-
 ## Message de sortie dans l'appareil virtuel
-
 Ici, vous trouverez un échantillon de [Virtual Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-sample---virtual-device)
-
 ```javascript
-
  {
    topic: '5/0/1',
    payload: true,
@@ -367,15 +298,10 @@ Ici, vous trouverez un échantillon de [Virtual Device](https://github.com/Super
    eventdesc: "The value has been updated from another node and hasn't been received from KNX BUS",
    previouspayload: true
  }
- 
 ```
-
 ---
-
 # Message de flux d'entrée
-
 ## Contrôle des appareils KNX
-
 Le nœud accepte le MSG de l'écoulement à envoyer au bus KNX et envoie MSG au flux dès que le message KNX arrive du bus. <br/>
 En supposant que vous avez fourni une adresse de groupe et un point de données au nœud, soit manuellement ou avec des champs de population automatique en sélectionnant votre appareil dans la liste de l'appareil après avoir importé le fichier ETS. <br/>
 Vous pouvez également remplacer un ou plusieurs paramètres définis dans la fenêtre de configuration KNX-ultimate. <br/>
@@ -386,9 +312,7 @@ Par exemple, true / false / 21 / "Bonjour". Définissez la charge utile que vous
 "GroupValue \ _Response": envoie un télégramme de réponse au bus KNX. <br/>
 "Update \ _Nowrite": envoie des rien au bus KNX, met à jour la valeur interne du nœud KNX-ultime. Ceci est utile si vous ne voulez stocker la valeur que dans le nœud et le lire plus tard avec une demande de lecture. <br/>
 ATTENTION: Dans le cas de _msg.event = "Update \ _Nowrite" _ Tous les nœuds avec la même adresse de groupe émettra à l'écoulement un msg comme ceci:
-
 ```javascript
-
 {
   topic: '5/0/1',
   payload: true,
@@ -397,137 +321,95 @@ ATTENTION: Dans le cas de _msg.event = "Update \ _Nowrite" _ Tous les nœuds ave
   eventdesc: "The value has been updated from another node and hasn't been received from KNX BUS",
   previouspayload: true
 }
-
 ```
-
 Si vous souhaitez émettre une commande "lire", veuillez utiliser "ReadStatus" à la place (voir ci-dessous). <br/> ** msg.readstatus = true** <br/>
 Émettez une commande "lire" au bus. ** msg.dpt** <br/>
 Par exemple "1.001". Définit le <b> datapoint </b>. (Vous pouvez l'écrire dans ces formats: 9, "9", "9.001" ou "DPT9.001") ** msg.writeraw ** <br/>**msg.bitlenght** <br/>
 Écrit des données brutes au bus KNX. Veuillez voir ci-dessous un exemple. <br/> ** MSG.RESETRBE** <BR/> PASS MSG.RESETRBE = VRAI À un nœud de périphérique, pour réinitialiser à la fois l'entrée et la sortie du filtre RBE sur ce nœud particulier. <br/>
-
 <br/>
-
 ## modifier par programme la configuration du nœud via MSG
-
 Il est possible de modifier par programme la configuration du nœud KNX-ultimate, en envoyant un objet msg.setConfig au nœud. <br/>
 [Veuillez consulter ici l'exemple de page.](Https://github.com/supergiovane/node-red-contrib-knx-ultimate/wiki/-sample-setconfig)
-
 <br/>
 <br/>
 <br/>
-
 # Quick comment faire
-
 Vous pouvez plus d'échantillons [ici](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-sampleshome) ** Allumez une lampe** <br/>
-
 ```javascript
-
 // Example of a function that sends a message to the KNX-Ultimate
 msg.payload = true; // issues a write or response (based on the options <b>Telegram type</b> above) to the KNX bus
 return msg;
-
 ``` ** Absolute dim a lampe** <br/>
-
 ```javascript
-
 // Example of a function that sends a message to the KNX-Ultimate
 msg.payload = 30; // issues a write or response (based on the options <b>Telegram type</b> above) to the KNX bus
 return msg;
-
 ``` ** Envoyer du texte à un affichage** <br/>
-
 ```javascript
-
 // Example of a function that sends a message to the KNX-Ultimate
 msg.payload = "Output Tem. 35°C"; // issues a write or response (based on the options <b>Telegram type</b> above) to the KNX bus
 return msg;
-
 ``` ** Lisez l'état de la machine à laver** <br/>
-
 ```javascript
-
 // Example of a function that sends a read status message to the KNX-Ultimate
 // Issues a read request to the KNX bus. You'll expect a 'response' from the bus. You need to select the **React to response telegrams** option.
 // The node will react to the KNX Response telegram coming from the BUS.
 msg.readstatus = true; // issues a write or response (based on the options <b>Telegram type</b> above) to the KNX bus
 return msg;
-
 ``` ** Envoyez la valeur brute au bus** <br/>
-
 Pour envoyer une valeur de tampon brute au bus KNX, utilisez les propriétés _ ** writerraw ** _ et _**bitlenght** _ de l'entrée msg. <br/>
 Dans ce cas, le _datapoint_ que vous définissez dans la fenêtre de propriété sera ignoré. <br/>
 Grapez un nœud de fonction devant KNX-ultime et collez son code:
-
 ```javascript
-
 // If you encode the values by yourself, you can write raw buffers with writeraw.
 // The bitlenght is necessary for datapoint types where the bitlenght does not equal the buffers bytelenght * 8. This is the case for dpt 1 (bitlength 1), 2 (bitlenght 2) and 3 (bitlenght 4).
 // Write raw buffer to a groupaddress with dpt 1 (e.g light on = value true = Buffer<01>) with a bitlength of 1
 msg.writeraw = Buffer.from('01', 'hex'); // Put '00' instead of '01' to switch off the light.
 msg.bitlenght = 1;
 return msg;
-
 // Temperature sample (uncomment below and comment above)
 // Write raw buffer to a groupaddress with dpt 9 (e.g temperature 18.4 °C = Buffer<0730>) without bitlength
 // msg.writeraw = Buffer.from('0730', 'hex');
 // msg.bitlenght = 1;
 // return msg;
-
 ``` ** Mettez à jour la valeur du nœud sans l'envoyer au bus** <br/>
-
 ```javascript
-
 msg.event = "Update_NoWrite";
 msg.payload = true;
 return msg;
-
 ```
-
 ## Contrôle des périphériques KNX avec le nœud réglé sur "Mode universel (écoutez toutes les adresses de groupe)"
-
 Ici, vous avez 2 options: Importer le fichier CVS ETS ou non. <br/>
 L'importation de votre fichier ETS est la méthode <b> Aboslute suggérée </b>. Si vous importez votre fichier ETS, il vous suffit de définir la charge utile pour être transmise. Le nœud fera automatiquement le codage de DataPoint. <br/>
 Si vous n'importez pas l'ETS CSV, vous devez également passer le type de point de données au nœud. <br/> ** Éteignez une lampe <u> avec le fichier </u> ets importé** <br/>
-
 ```javascript
-
 // Example of a function that sends a message to the KNX-Ultimate
 msg.event = "GroupValue_Write";
-msg.destination = "0/0/1"; // Set the destination 
+msg.destination = "0/0/1"; // Set the destination
 msg.payload = false; // issues a write or response (based on the options <b>Telegram type</b> above) to the KNX bus
 return msg;
-
 ``` ** Éteignez une lampe <u> sans </u> ets Fichier importé** <br/>
-
 ```javascript
-
 // Example of a function that sends a message to the KNX-Ultimate
 msg.event = "GroupValue_Write";
-msg.destination = "0/0/1"; // Set the destination 
-msg.dpt = "1.001"; 
+msg.destination = "0/0/1"; // Set the destination
+msg.dpt = "1.001";
 msg.payload = false; // issues a write or response (based on the options <b>Telegram type</b> above) to the KNX bus
 return msg;
-
 ``` ** Lisez l'état de tous les périphériques KNX <u> avec </u> ets Fichier importé** <br/>
 Vous ne pouvez pas émettre une demande de lecture à tous les groupes si vous n'importez pas votre fichier ETS, car le nœud ne peut pas savoir sur les appareils pour envoyer la demande de lecture.
-
 ```javascript
-
 // Example of a function that sends a read status message to the KNX-Ultimate
 // Issues a read request to the KNX bus. You'll expect a 'response' from the bus. You need to select the **React to response telegrams** option.
 // The node will react to the KNX Response telegram coming from the BUS.
 msg.readstatus = true; // issues a write or response (based on the options <b>Telegram type</b> above) to the KNX bus
 return msg;
-
 ```
-
 ## Voir aussi
-
 - [Configuration de la passerelle](https://github.com/supergiovane/node-red-contrib-knx-ultimate/wiki/gateway-configuration)
 - [Protection des références circulaires et protection contre les inondations](https://github.com/supergiovane/node-red-contrib-knx-ultimate/wiki/protections)
 - _Sample_
   - [Échantillons](https://github.com/supergiovane/node-red-constrib-knx-ultimate/wiki/-samplehome)
-
 <br/>
 <br/>
 <p>

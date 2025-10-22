@@ -1,7 +1,7 @@
 🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Scene) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Scene) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Scene) | [FR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/fr-HUE+Scene) | [ES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/es-HUE+Scene) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Scene)
 <!-- NAV START -->
 Navigation: [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Home)
-Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY) • [Docs: Language bar](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Docs-Language-Bar)
+Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY)
 KNX Device: [Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration) • [Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX+Node+Configuration) • [Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 Other KNX Nodes: [Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration) • [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/WatchDog-Configuration) • [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration) • [Global Context](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable) • [Alerter](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration) • [Load Control](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration) • [Viewer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) • [Auto Responder](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNXAutoResponder) • [HA Translator](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HATranslator) • [IoT Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/IoT-Bridge-Configuration)
 HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Bridge+configuration) • [Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light) • [Battery](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Battery) • [Button](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Button) • [Contact](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Contact+sensor) • [Device SW update](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Device+software+update) • [Light sensor](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light+sensor) • [Motion](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Motion) • [Scene](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Tapdial) • [Temperature](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Temperature+sensor) • [Zigbee connectivity](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Zigbee+connectivity)
@@ -9,25 +9,18 @@ Samples: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/
 Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Manage-Wiki)
 <!-- NAV END -->
 ---
-
 Le nœud **Hue Scene** publie la scène Hue à KNX et peut envoyer les événements originaux de Hue au processus de Node-Red. Les champs de scène prennent en charge l'achèvement automatique;Après avoir ajouté de nouvelles scènes au pont, veuillez cliquer sur l'icône d'actualisation pour mettre à jour la liste.
-
 ### Aperçu de l'onglet
-
 - **Mapping** - Associer l'adresse du groupe KNX à la scène de teinte sélectionnée.DPT 1.xxx est utilisé pour le contrôle booléen, et DPT 18.xxx est utilisé pour envoyer des numéros de scène KNX.
 - **Scénarios multiples** - Créez une liste de règles, mappez différents numéros de scène KNX dans les scènes de teinte et sélectionnez la méthode d'appel de _active_ / _dynamic \ _palette_ / _static_.
 - **comportement** - contrôle si la broche de sortie du nœud-rouge s'affiche.Lorsque la passerelle KNX n'est pas configurée, la broche reste activée afin que l'événement de pont continue d'entrer dans le processus.
-
 ### Paramètres généraux
-
 | Propriétés | Description |
 |-|-|
 | KNX GW | Une passerelle KNX qui fournit un répertoire d'adresse d'achèvement automatique.|
 | Hue Bridge | Hue Bridge qui héberge la scène. |
 | Scène de la teinte |Scène à appeler (la complétion automatique est prise en charge; le bouton de rafraîchissement reprendra la liste).|
-
 Onglet de mappage ###
-
 | Propriétés | Description |
 |-|-|
 | Rappelons GA | Appelez l'adresse du groupe KNX de la scène.Utilisez DPT 1.xxx pour envoyer une valeur booléenne, ou utilisez DPT 18.xxx pour envoyer un numéro de scène KNX.|
@@ -35,12 +28,9 @@ Onglet de mappage ###
 | Nom | Nom de l'instruction pour rappeler GA.|
 | # | Affiché lorsque KNX Scene DPT est sélectionné, utilisé pour sélectionner le numéro de scène à envoyer.|
 | Statut GA | Boolean GA en option pour faire des commentaires si la scène est active.|
-
 Onglet Multi-Scene ###
-
 | Propriétés | Description |
 |-|-|
 | Rappelons GA | Utilisez GA de DPT 18.001 pour sélectionner une scène par le numéro de scène KNX. |
 | Liste des scènes |Liste modifiable pour correspondre au numéro de scène KNX à la scène Hue et à son mode d'appel.Faites glisser des barres pour réorganiser.|
-
 > ℹ️ Les commandes liées au KNX ne seront affichées qu'après avoir sélectionné la passerelle KNX; L'onglet Mappage restera caché jusqu'à la configuration du pont Hue et de la passerelle KNX.

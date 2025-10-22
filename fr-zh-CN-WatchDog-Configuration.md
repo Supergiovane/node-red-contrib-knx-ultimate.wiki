@@ -1,7 +1,7 @@
 🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/WatchDog-Configuration) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-WatchDog-Configuration) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-WatchDog-Configuration) | [FR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/fr-WatchDog-Configuration) | [ES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/es-WatchDog-Configuration) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-WatchDog-Configuration)
 <!-- NAV START -->
 Navigation: [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Home)
-Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY) • [Docs: Language bar](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Docs-Language-Bar)
+Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY)
 KNX Device: [Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration) • [Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX+Node+Configuration) • [Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 Other KNX Nodes: [Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration) • [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/WatchDog-Configuration) • [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration) • [Global Context](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable) • [Alerter](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration) • [Load Control](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration) • [Viewer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) • [Auto Responder](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNXAutoResponder) • [HA Translator](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HATranslator) • [IoT Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/IoT-Bridge-Configuration)
 HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Bridge+configuration) • [Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light) • [Battery](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Battery) • [Button](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Button) • [Contact](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Contact+sensor) • [Device SW update](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Device+software+update) • [Light sensor](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light+sensor) • [Motion](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Motion) • [Scene](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Tapdial) • [Temperature](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Temperature+sensor) • [Zigbee connectivity](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Zigbee+connectivity)
@@ -9,28 +9,18 @@ Samples: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/
 Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Manage-Wiki)
 <!-- NAV END -->
 ---
-
 # Watchdog (Watchdog)
-
 Utilisé pour détecter l'état de connexion avec une passerelle ou un appareil KNX spécifique et effectuer des opérations automatisées en cas de défaillance.
-
 **Fonction**
-
 1. Envoyez des messages périodiquement et attendez une réponse. Si la connexion du bus est anormale, diffusez les messages au processus.Deux niveaux de détection sont disponibles (voir ci-dessous).
 2. Modifiez les paramètres de passerelle du nœud de configuration (config-node) via le message pour réaliser la commutation du routeur / interface KNX / IP (tel que la commutation de support maître).
 3. Force l'établissement / déconnexion du bus KNX.
-
 ## Détection de couche de couche Ethernet et KNX
-
 Watchdog fournit des tests à deux niveaux:
-
 - Niveau Ethernet: détecter uniquement la connectivité entre KNX-ultimate et l'interface KNX / IP (unicast).
 - Ethernet + KNX - TP: vérifiez l'intégralité du lien (Ethernet → TP).Un appareil physique qui répond aux demandes de lecture est requis.
-
 Convient pour les alarmes d'erreur d'erreur / connexion (notifications par e-mail, commutation automatique de passerelle de sauvegarde, etc.).
-
 ## Paramètres (paramètres)
-
 | Propriétés | Description |
 |-|-|
 | Passerelle | Gateway KNX sélectionné. |
@@ -38,28 +28,17 @@ Convient pour les alarmes d'erreur d'erreur / connexion (notifications par e-mai
 | Nom | Nom du nœud. |
 |Démarrer automatiquement la minuterie de chien de garde | Démarrez automatiquement la minuterie sur le déploiement / démarrage. |
 | Niveau de contrôle |Voir ci-dessus. |
-
 **Vérifier le niveau**
-
 > Ethernet: détecter les connexions entre KNX-ultimate (unicast) et l'interface KNX / IP. <br/>
-
-
 > Ethernet + KNX TP: détection complète (prend en charge le routeur / interface).Envoyer lire à l'appareil physique et attendre la réponse;Toute échec sur Ethernet ou TP sera signalée.Veuillez configurer un **État** GA dans ETS pour un actionneur qui répond à la lecture. <br/>
-
-
 ## Options avancées
-
 | Propriétés | Description |
 |-|-|
 | Intervalle de réception (en secondes) | Intervalle de détection en secondes. |
 | Nombre de réessayer avant de donner une erreur |Combien d'échecs consécutifs sont signalés. |
-
 # Sortie de chien de garde
-
 Watchdog publie un message lorsque la détection interne trouve un défaut, ou qu'un nœud ultime KNX signale une erreur dans le processus.
-
 **Problème de connexion de Watchdog**
-
 <a href = "https://github.com/supergiovane/node-red-constrib-knx-ultimate/wiki/watchdog-configuration" cible = "_ Blank"> Voir ici pour les détails </a>```javascript
 msg = {
   type: "BUSError",
@@ -101,17 +80,13 @@ msg = {
   completeError: ""
 }
 ```---
-
 # Entrez le message (entrée)
-
 ## start / stop watddog```javascript
 msg.start = true; return msg; // 启动
 ```
-
 ```javascript
 msg.start = false; return msg; // 停止
 ```## Modifier les paramètres de passerelle KNX / IP pendant l'exécution
-
 Modifier IP / Port / PhysicalAddress / Protocol, etc. via `msg.setgatewayconfig`; Le nœud de configuration s'appliquera à la reconnexion.Node - Red se restaure aux paramètres du nœud de configuration après le redémarrage.Tous les paramètres sont facultatifs.```javascript
 msg.setGatewayConfig = { IP:"224.0.23.12", Port:3671, PhysicalAddress:"15.15.1", BindToEthernetInterface:"Auto",
   Protocol:"Multicast", importCSV:`"Group name" "Address" "Central" "Unfiltered" "Description" "DatapointType" "Security"
@@ -126,5 +101,4 @@ msg.connectGateway = false; return msg;
 ``` **Connexion forcée et activer la reconnexion automatique** ```javascript
 msg.connectGateway = true; return msg;
 ```## Voir
-
 [Exemple de chien de garde](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/-Sample---WatchDog)

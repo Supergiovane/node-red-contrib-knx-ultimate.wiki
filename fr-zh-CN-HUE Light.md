@@ -1,7 +1,7 @@
 🌐 Language: [EN](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light) | [IT](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/it-HUE+Light) | [DE](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/de-HUE+Light) | [FR](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/fr-HUE+Light) | [ES](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/es-HUE+Light) | [简体中文](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/zh-CN-HUE+Light)
 <!-- NAV START -->
 Navigation: [Home](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Home)
-Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY) • [Docs: Language bar](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Docs-Language-Bar)
+Overview: [Changelog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/blob/master/CHANGELOG.md) • [FAQ](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/FAQ-Troubleshoot) • [Security](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SECURITY)
 KNX Device: [Gateway](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Gateway-configuration) • [Device](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNX+Node+Configuration) • [Protections](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Protections)
 Other KNX Nodes: [Scene Controller](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/SceneController-Configuration) • [WatchDog](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/WatchDog-Configuration) • [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Logger-Configuration) • [Global Context](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/GlobalVariable) • [Alerter](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Alerter-Configuration) • [Load Control](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/LoadControl-Configuration) • [Viewer](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/knxUltimateViewer) • [Auto Responder](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/KNXAutoResponder) • [HA Translator](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HATranslator) • [IoT Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/IoT-Bridge-Configuration)
 HUE: [Bridge](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Bridge+configuration) • [Light](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light) • [Battery](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Battery) • [Button](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Button) • [Contact](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Contact+sensor) • [Device SW update](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Device+software+update) • [Light sensor](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Light+sensor) • [Motion](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Motion) • [Scene](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Scene) • [Tap Dial](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Tapdial) • [Temperature](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Temperature+sensor) • [Zigbee connectivity](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/HUE+Zigbee+connectivity)
@@ -9,31 +9,23 @@ Samples: [Logger](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/
 Contribute to Wiki: [Link](https://github.com/Supergiovane/node-red-contrib-knx-ultimate/wiki/Manage-Wiki)
 <!-- NAV END -->
 ---
-
 <p> Ce nœud vous permet de contrôler les lumières de tonalité Philips et les lumières groupées, et d'envoyer également l'état de cette lumière dans le bus KNX.</p>
-
 **Général**
 | Propriétés | Description |
 |-|-|
 | KNX GW | Sélectionnez le portail KNX à utiliser |
 | Hua Bridge | Sélectionnez le pont de ton à utiliser |
 | Nom | Lampe de teinte ou la lumière groupée par Hue.Les lumières et les groupes disponibles lorsque vous tapez commencent à apparaître. |
-
 <br/>
-
 **Options**
-
 Ici, vous pouvez sélectionner l'adresse KNX que vous souhaitez lier aux lumières / statuts de tonalité disponibles.<br/>
 Commencez à entrer dans le champ GA, le nom ou l'adresse de groupe du périphérique KNX et le périphérique disponible commence à s'afficher lors de l'entrée.
-
 **changement**
 | Propriétés | Description |
 |-|-|
 | Contrôle | Ce GA est utilisé pour allumer / éteindre la lumière de ton par la valeur booléenne KNX de True / False |
 | Statut | Le lier à l'adresse du groupe d'état du commutateur de la lumière |
-
 <br/>
-
 **faible**
 | Propriétés | Description |
 |-|-|
@@ -43,9 +35,7 @@ Commencez à entrer dans le champ GA, le nom ou l'adresse de groupe du périphé
 | Vitesse sombre (ms) | Petite vitesse en millisecondes.Cela fonctionne pour ** Light ** , ainsi que pour**Réglable White \* \ * Points de données planifiés.Il est calculé de 0% à 100%.|
 | La dernière luminosité sombre | La luminosité la plus basse que la lumière peut atteindre.Par exemple, si vous souhaitez refuser la lumière, la lumière cesse de gradir à la luminosité spécifiée%.|
 | Luminosité maximale DIM |Luminosité maximale que la lampe peut atteindre.Par exemple, si vous souhaitez ajuster la lumière, la lumière cessera de gradier à la luminosité spécifiée%. |
-
 <br/>
-
 **blanc réglable**
 | Propriétés | Description |
 |-|-|
@@ -56,7 +46,6 @@ Commencez à entrer dans le champ GA, le nom ou l'adresse de groupe du périphé
 | Statut Kelvin | **DPT 7.600: ** Lire Kelvin (KNX 2000-6535, conversion).<br/>**DPT 9.002:** LIRE GAMME HUE 2000-6535 K; La conversion peut avoir de légères déviations |
 | Inverser la direction sombre | Inverser la direction sombre.|
 <br/>
-
 \ *\* Rgb / hsv \ *\*
 | Propriétés | Description |
 |-|-|
@@ -69,30 +58,20 @@ Commencez à entrer dans le champ GA, le nom ou l'adresse de groupe du périphé
 | Contrôle S Semballage |Utilisez DPT 3.007 pour changer la saturation; Vitesse dans **Comportement** Paramètres |
 | État S% | Adresse du groupe d'état saturé léger. |
 | Vitesse sombre (ms) |vitesse miniature du bas à l'échelle la plus élevée en millisecondes.|
-
 CONSEIL: Pour le "V" (luminosité) du HSV, veuillez utiliser les contrôles standard de l'onglet **Dim** .
-
 <br/>
-
 **Effet**
-
 _NE-HUE BASIC EFFETS_
 | Propriétés | Description |
 |-|-|
 | Blink | _true_ clignote la lumière, _false_ arrête de clignoter. Des interrupteurs alternatifs, adaptés aux invites.Prend en charge toutes les lumières de la teinte.|
 |Boucle de couleur | _true_ démarre la boucle, _false_ arrête la boucle.Changez la couleur au hasard à intervalles fixes, uniquement pour les lumières de teinte qui prennent en charge la lumière de la couleur.L'effet commence environ 10 secondes après la publication de la commande. |
-
 _Hue Effet natif_
-
 Dans le tableau des effets natifs **Hue** , mappez la valeur KNX aux effets pris en charge par le luminaire (par exemple, «bougie», `foyer», «prisme»).Chaque ligne associe une valeur KNX (booléen, numérique ou texte, selon le point de données sélectionné) avec un effet renvoyé par le pont.Ce sera:
-
 - Envoyer des valeurs KNX mappées pour déclencher l'effet correspondant;
 - (Facultatif) Configurer une adresse de groupe d'état: Lorsque le pont de teinte rapporte l'effet change, le nœud écrit la valeur de la carte; Si aucune carte n'est trouvée, le nom d'effet d'origine est envoyé (la classe de texte DPT est requise, par exemple 16.xxx).
-
 <br/>
-
 **Comportement**
-
 | Propriétés | Description |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Lire l'état au démarrage | Lisez l'état de la lumière des teintes dans le démarrage de Node-Red ou le déploiement complet de Node-Red, puis envoyez ce statut au bus KNX |
@@ -104,11 +83,7 @@ Dans le tableau des effets natifs **Hue** , mappez la valeur KNX aux effets pris
 | Lire l'état au démarrage |Lire l'état au démarrage et transmettre des événements au bus KNX au démarrage / reconnecter.(Par défaut "non") |
 |Couvrir le mode nuit |Vous pouvez écraser le mode nocturne en changeant manuellement les lumières décrites ici: \ *\* Passez au mode jour en éteignant rapidement la ligth puis (cette lumière uniquement) (cette lumière uniquement) \ *\* effectuez l'action décrite et ne fonctionne que sur ce mode de la lumière pour passer au mode jour.\ *\* Passez en mode quotidien en fermant rapidement la ligth, puis en allumant (appliquant tous les nœuds lumineux).|
 | Pin d'entrée / sortie de nœud | Masquer ou afficher la broche d'entrée / sortie.La broche d'entrée / sortie permet au nœud d'accepter l'entrée de trafic et d'envoyer la sortie MSG au trafic.Le MSG d'entrée doit se conformer à la norme API V.2 Hue.Voici un exemple de msg qui allume la lumière: <code> msg.on = {"on": true} </code>. Voir \ [Page officielle de l'API Hue](§Url0§) |
-
 ### Notes
-
 La fonction de dégagements fonctionne en mode \ *\* knx \ `start \` \ `'' 'et st off' **. Pour commencer à graver, envoyez simplement un télégramme KNX "start".Pour arrêter de tuer, envoyez un télégramme KNX "stop".S'il vous plaît** N'oubliez pas \* \ *, lorsque vous configurez le mur, n'oubliez pas.
-
 <br/>
-
 <br/>
